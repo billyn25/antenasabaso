@@ -47,7 +47,7 @@
       ["¿Es necesario entrar en todas las viviendas?","Depende del fallo y de las comprobaciones necesarias. Al concertar la visita se acuerda qué accesos harán falta; no conviene prometer un diagnóstico completo desde un único punto."],
       ["¿Cambiar la cabecera garantiza que todas las tomas funcionen?","No si existe un problema adicional en la distribución o en una toma. El alcance debe incluir las comprobaciones que permitan evaluar la recepción tras el trabajo."]
     ],
-    "related": ["amplificadores-antena", "reparacion-antenas-tdt", "porteros-automaticos"],
+    "related": ["amplificadores-antena", "reparacion-antenas-tdt", "averias-electricas", "control-accesos-rfid-mifare"],
     "sources": [["Televés: amplificación según la instalación del edificio", "https://blogcorporation.televes.com/qu%C3%A9-amplificador-de-se%C3%B1al-necesitas-seg%C3%BAn-el-tipo-de-edificio"]]
   },
   {
@@ -119,7 +119,7 @@
       ["¿Se puede reparar sin cambiar la placa de la calle?","Puede ser posible si el defecto está en otro componente. El diagnóstico debe delimitarlo; no se garantiza una reparación concreta sin comprobar la instalación."],
       ["¿Una foto exterior ayuda a preparar el aviso?","Sí, si muestra la marca o el equipo y puede tomarse sin desmontar nada. No sustituye la revisión de conexiones ni acredita por sí sola la compatibilidad."]
     ],
-    "related": ["videoporteros", "antenas-colectivas", "reparacion-antenas-tdt"],
+    "related": ["videoporteros", "control-accesos-rfid-mifare", "averias-electricas"],
     "sources": [["FERMAX: compatibilidad de telefonillos con otras marcas", "https://soporte.fermax.com/portal/es/kb/articles/telefonos-fermax-compatibles-con-otras-marcas"], ["FERMAX: documentación técnica por equipo", "https://fermax.com/spain/documentacion/documentacion-tecnica"]]
   },
   {
@@ -143,7 +143,162 @@
       ["¿Se puede conservar el cableado al pasar a vídeo?","Puede aprovecharse cuando cumple los requisitos de la solución elegida. La posibilidad debe comprobarse en la instalación; no se asegura por el número de hilos visto desde fuera."],
       ["¿Un videoportero con aplicación sustituye a todos los anteriores?","No. Tecnología, compatibilidad y conectividad condicionan la elección. Describe las funciones que necesitas para valorar el alcance sin dar por incluida cualquier prestación."]
     ],
-    "related": ["porteros-automaticos", "antenas-colectivas", "reparacion-antenas-tdt"],
+    "related": ["porteros-automaticos", "control-accesos-rfid-mifare", "averias-electricas"],
     "sources": [["FERMAX: sistemas de videoportero y funciones disponibles", "https://fermax.com/spain"], ["FERMAX: manuales y requisitos de cada modelo", "https://fermax.com/spain/documentacion/documentacion-tecnica"]]
+  },
+  {
+    "slug": "averias-electricas",
+    "name": "Averías eléctricas, apagones y cambio de diferenciales",
+    "title": "Averías eléctricas, apagones y diferenciales | 670 042 626",
+    "description": "Reparación de averías eléctricas, apagones, diferenciales que saltan y cambio de automáticos en viviendas y comunidades. Antenas Abaso: 670 042 626.",
+    "intro": "Localizamos y reparamos averías eléctricas en viviendas, comercios y comunidades: falta de luz, diferenciales que bajan solos, automáticos que saltan, enchufes sin corriente y fallos de iluminación. Identificamos el circuito y la causa antes de cambiar protecciones, para que la reparación responda al problema de la instalación.",
+    "image": "electricidad-original.webp",
+    "imageAlt": "Comprobación de una instalación eléctrica en una vivienda",
+    "sections": [
+      {
+        "id": "apagones",
+        "heading": "Apagón en casa: sin luz en toda la vivienda o solo en una zona",
+        "paragraphs": [
+          "Atendemos cortes de luz que afectan a toda la vivienda, una habitación, la cocina o un grupo de enchufes. Al preparar el aviso distinguimos si falta suministro también en otros pisos o en la calle, si ha bajado alguna protección y si el corte empezó al utilizar un aparato. Esos datos ayudan a orientar la revisión sin atribuir de antemano el fallo al cuadro.",
+          "Una avería interior requiere localizar el punto afectado; una incidencia en la red se comunica a la distribuidora que corresponda al suministro. Si el corte es general, consulta sus avisos. Cuando vuelve la luz pero una parte de la instalación sigue sin funcionar, revisamos ese fallo concreto y los elementos que han quedado fuera de servicio."
+        ]
+      },
+      {
+        "id": "diferencial",
+        "heading": "El diferencial baja solo, salta por la noche o no se mantiene arriba",
+        "paragraphs": [
+          "Que el diferencial se dispare puede indicar una fuga de corriente, humedad, un problema de aislamiento o un aparato conectado con una avería. También puede fallar la propia protección. Revisamos cuándo sucede, qué circuitos están implicados y si coincide con lluvia, funcionamiento del termo, lavadora, horno u otros equipos. El diagnóstico permite distinguir la protección que actúa de la causa que la hace actuar.",
+          "Si lo subes y vuelve a bajar, no lo fuerces ni lo anules. Indica si el corte es inmediato o aparece al cabo de un tiempo. Ante olor a quemado, chispas o agua cerca del cuadro, aléjate y solicita asistencia; si hay humo o fuego, llama al 112. No hace falta abrir el cuadro para contarnos el síntoma."
+        ]
+      },
+      {
+        "id": "cambio-diferencial",
+        "heading": "Cambio de diferencial averiado y revisión de la protección",
+        "paragraphs": [
+          "Cuando las comprobaciones confirman que el diferencial está averiado, planteamos su sustitución por una protección adecuada a la instalación. Se identifican sus características y se comprueba el funcionamiento después del cambio. Un disparo repetido no basta por sí solo para decidir que el diferencial está roto.",
+          "Si existe una fuga en un circuito o un equipo, cambiar únicamente el diferencial puede dejar la causa pendiente. Tampoco se elige uno menos sensible para evitar cortes. La propuesta explica qué se ha localizado, qué protección se sustituye y qué reparación adicional necesita el circuito afectado."
+        ]
+      },
+      {
+        "id": "automaticos",
+        "heading": "Cambio de automático o magnetotérmico que salta o está dañado",
+        "paragraphs": [
+          "El automático o magnetotérmico protege frente a sobrecargas y cortocircuitos; el diferencial responde a fugas de corriente. Aunque ambos puedan dejar una zona sin luz, la comprobación es diferente. Revisamos qué protección ha actuado, el circuito al que corresponde y las condiciones en las que se produce el corte.",
+          "Sustituimos automáticos cuando se confirma su deterioro o la necesidad de adecuarlos dentro de la reparación. El recambio se elige según el circuito y la instalación, no simplemente por encajar en el hueco del cuadro. Poner uno de más amperios para que deje de saltar puede dejar el cableado sin la protección adecuada."
+        ]
+      },
+      {
+        "id": "enchufes-alumbrado",
+        "heading": "Enchufes sin corriente, luces que fallan y averías intermitentes",
+        "paragraphs": [
+          "Reparamos fallos en enchufes, interruptores, puntos de luz y circuitos de alumbrado. Si solo falla una estancia, varias tomas o una luminaria, delimitamos el alcance antes de sustituir mecanismos. También revisamos cortes intermitentes y pérdidas de alimentación que afectan a equipos como la antena, el portero o el videoportero.",
+          "Una toma ennegrecida, un mecanismo que se calienta o un zumbido anormal necesitan revisión. Deja de utilizar el punto afectado y comunica dónde ocurre, sin desmontarlo ni tocar conexiones. Una fotografía exterior tomada desde un lugar seguro puede ayudarnos a preparar el material para la visita."
+        ]
+      },
+      {
+        "id": "comunidades",
+        "heading": "Averías eléctricas en comunidades: portal, escalera y garaje",
+        "paragraphs": [
+          "Revisamos falta de luz en zonas comunes, alumbrado de escalera, temporizadores, detectores de presencia y protecciones que se disparan en el cuadro comunitario. Si también dejan de funcionar el portero o los accesos, comprobamos si comparten un problema de alimentación o presentan averías distintas.",
+          "Coordinamos el acceso con el presidente, administrador o persona responsable. Indica qué portales o plantas están afectados y desde cuándo; el presupuesto concreta la intervención comunitaria y las pruebas de funcionamiento. Si la incidencia corresponde a un equipo con mantenedor específico, como un ascensor, su intervención se coordina con ese servicio."
+        ]
+      }
+    ],
+    "intake": [
+      "Municipio, vivienda o comunidad y zonas que se han quedado sin luz.",
+      "Qué protección baja, si se conoce, y cuándo ocurre; sin abrir el cuadro.",
+      "Si afecta a más vecinos y persona que facilita el acceso a las zonas comunes."
+    ],
+    "budget": "Concretamos desplazamiento, diagnóstico, mano de obra y materiales necesarios. Si hay que cambiar un diferencial, automático o mecanismo, se identifica el recambio y el circuito atendido. Las reparaciones adicionales se explican antes de ejecutarlas; se indican los impuestos aplicables y se acuerdan las condiciones de urgencia cuando procedan y las pruebas finales. Una descripción o fotografía orienta la visita, pero el alcance definitivo depende de localizar la avería.",
+    "faq": [
+      ["¿Por qué baja solo el diferencial aunque no haya nada encendido?", "Puede haber equipos en espera, circuitos con alimentación o un defecto de aislamiento. También hay que comprobar la protección. Que no estés usando aparatos no permite descartar una fuga ni confirma que el diferencial esté roto."],
+      ["¿Qué hago si subo el diferencial y vuelve a bajar?", "No lo fuerces ni lo puentes. Deja la instalación afectada fuera de uso y solicita revisión, indicando si el disparo es inmediato o tarda en aparecer. La reparación debe localizar la causa antes de restablecer el servicio."],
+      ["¿Puede irse la luz con todos los automáticos subidos?", "Sí. El corte puede estar relacionado con la alimentación o el suministro, entre otras causas. Comprueba si hay una incidencia general comunicada por la distribuidora e indica si tus vecinos tienen luz; no manipules el contador ni sus conexiones."],
+      ["¿Hay que cambiar todo el cuadro por un automático o diferencial averiado?", "No se decide solo por ese síntoma. Una reparación puede ser puntual si el resto es adecuado, o requerir otras actuaciones si la revisión detecta problemas. Te explicamos qué elementos necesitan intervención y por qué."],
+      ["¿Reparáis la luz de la escalera o del garaje de una comunidad?", "Sí, revisamos alumbrado, mecanismos de control y alimentación de zonas comunes. La persona responsable de la comunidad coordina el aviso, el acceso y la autorización del trabajo. Indica si falla todo el edificio o una zona concreta."]
+    ],
+    "related": ["control-accesos-rfid-mifare", "porteros-automaticos", "amplificadores-antena"],
+    "sources": [
+      ["e-distribución: funciones de las protecciones del cuadro eléctrico", "https://www.edistribucion.com/es/averias/cuadro-electrico-vivienda-consejos.html"],
+      ["Schneider Electric: protección mediante automáticos y magnetotérmicos", "https://www.se.com/es/es/faqs/FAQ000262703/"]
+    ]
+  },
+  {
+    "slug": "control-accesos-rfid-mifare",
+    "name": "Control de accesos con llaveros RFID y MIFARE para comunidades",
+    "title": "Control de accesos RFID y MIFARE en comunidades | 670 042 626",
+    "description": "Instalación de controles de acceso RFID y MIFARE para comunidades. Llaveros, altas y bajas, integración con porteros y opciones DESFire. 670 042 626.",
+    "intro": "Instalamos y reparamos controles de acceso para comunidades con llaveros de proximidad RFID y MIFARE (MF). Preparamos el sistema para los portales y puertas acordados, la gestión de altas y bajas y la integración con el portero o videoportero. Para reforzar la seguridad valoramos soluciones con autenticación cifrada y equipos compatibles.",
+    "image": "videoportero-original.webp",
+    "imageAlt": "Equipo de videoportero como referencia de integración del acceso comunitario",
+    "sections": [
+      {
+        "id": "instalacion",
+        "heading": "Instalación de llaveros de acceso en portales y zonas comunes",
+        "paragraphs": [
+          "Un control de proximidad permite abrir la puerta acercando un llavero autorizado al lector. Estudiamos los accesos de la comunidad, el número de usuarios y la cerradura existente para definir lectores, controladores, alimentación y credenciales. Puede plantearse para el portal, un acceso peatonal al garaje, trasteros u otras puertas comunes, según las necesidades y características de cada instalación.",
+          "Antes del montaje se acuerda qué puertas debe abrir cada grupo de llaveros. Una comunidad con varios portales puede necesitar permisos distintos para vecinos y servicios de mantenimiento. También se revisa el estado del cierre: una puerta que no encaja o queda abierta necesita resolver ese problema para que el control de acceso resulte útil."
+        ]
+      },
+      {
+        "id": "seguridad",
+        "heading": "RFID, MIFARE y DESFire: qué hace más seguro el acceso",
+        "paragraphs": [
+          "RFID describe la identificación por radiofrecuencia; MIFARE es una familia de tecnologías de proximidad que también puede aparecer anunciada como MF. Esas etiquetas no bastan para saber cómo protege una instalación sus credenciales. Revisamos el modelo del llavero, el lector y el modo de validación antes de proponer una renovación.",
+          "Para una solución con mayor protección frente a la copia, valoramos MIFARE DESFire con autenticación cifrada, lector y controlador compatibles y una configuración adecuada de sus claves. Usar un llavero DESFire en un lector que solo comprueba su identificador público UID no aprovecha esa protección. La protección frente a copias se evalúa en el conjunto instalado y en la gestión de las credenciales."
+        ]
+      },
+      {
+        "id": "llaveros",
+        "heading": "Alta de llaveros nuevos y baja de un llavero perdido",
+        "paragraphs": [
+          "Preparamos un sistema de identificación de credenciales que permita saber qué llavero se entrega y qué permisos recibe. Así se pueden tramitar nuevas altas, sustituciones y bajas con la persona responsable de la comunidad. La cantidad inicial de llaveros y el procedimiento para pedir unidades adicionales quedan concretados en el presupuesto.",
+          "Cuando se pierde uno, un sistema con gestión individual permite revocar su autorización sin cambiar todos los llaveros. La baja debe aplicarse a las puertas correspondientes y comprobarse. Si la instalación existente no permite identificar o cancelar esa credencial por separado, revisamos sus limitaciones y las opciones de actualización antes de prometer una baja individual."
+        ]
+      },
+      {
+        "id": "compatibilidad",
+        "heading": "Integración con portero, videoportero y cerradura eléctrica",
+        "paragraphs": [
+          "El lector puede instalarse junto a la placa o integrarse en un sistema que admita el módulo correspondiente. Estudiamos la compatibilidad con el portero, videoportero, abrepuertas y alimentación, además del recorrido de cableado. Añadir acceso con llavero no exige automáticamente renovar todos los monitores; la solución depende de lo que ya haya instalado.",
+          "Comprobamos la apertura desde los dispositivos previstos, el cierre de la puerta y el funcionamiento del conjunto. También se define cómo salir desde el interior y qué sucede ante una pérdida de alimentación. El lector, la fuente y la cerradura se eligen como un sistema; no se da por válida una combinación solo porque sus piezas sean de la misma marca."
+        ]
+      },
+      {
+        "id": "averias",
+        "heading": "El llavero no abre, el lector no responde o la puerta queda abierta",
+        "paragraphs": [
+          "Si un llavero deja de abrir, distinguimos un fallo de esa credencial de una avería que afecta a todos los vecinos. Revisamos autorización, lector, controlador, alimentación y apertura. Si el lector reconoce el llavero pero la puerta no se desbloquea, también hay que comprobar el abrepuertas y el ajuste mecánico.",
+          "Explica si se enciende alguna señal en el lector, si se oye actuar la cerradura y si la apertura desde el telefonillo sigue funcionando. Esos síntomas ayudan a preparar la revisión. No abras el equipo ni compartas claves de administración; una foto exterior y la referencia visible suelen ser suficientes para identificar inicialmente el sistema."
+        ]
+      },
+      {
+        "id": "entrega",
+        "heading": "Gestión para presidentes y administradores de fincas",
+        "paragraphs": [
+          "Acordamos quién solicita y autoriza las altas y bajas, cómo se registran las entregas y quién conserva la documentación de administración. Si el sistema permite permisos por puerta u horarios, se configura el alcance solicitado y se explica su gestión. Las funciones disponibles se concretan por modelo, tanto en instalaciones nuevas como al ampliar una existente.",
+          "La entrega incluye la identificación de los equipos instalados y las indicaciones de uso acordadas. Se comprueban credenciales autorizadas y dadas de baja, puertas incluidas y funcionamiento con el portero cuando esté integrado. La comunidad debe conocer cómo pedir soporte y qué costes corresponden a nuevas credenciales, mantenimiento o servicios adicionales."
+        ]
+      }
+    ],
+    "intake": [
+      "Municipio, número de portales o puertas y cantidad aproximada de llaveros.",
+      "Marca visible del portero o lector actual y si se solicita instalación, ampliación o reparación.",
+      "Puertas que debe abrir cada grupo de usuarios y persona responsable de gestionar las altas y bajas."
+    ],
+    "budget": "Detallamos lectores, controlador, alimentación, cerraduras que se conservan o sustituyen, cableado y número de llaveros. Se identifica la tecnología de credencial y el modo de autenticación del sistema propuesto, junto con programación, entrega y pruebas. También concretamos quién gestiona altas y bajas, costes de unidades adicionales y cualquier función o servicio externo que tenga un coste separado.",
+    "faq": [
+      ["¿RFID y MIFARE son lo mismo?", "RFID es un término general para identificación por radiofrecuencia y MIFARE es una familia de tecnologías. Hay distintos tipos de credenciales y lectores; que ambos indiquen proximidad no garantiza compatibilidad ni el mismo nivel de seguridad."],
+      ["¿Qué hace más seguro un control de acceso MIFARE DESFire?", "La autenticación cifrada entre equipos compatibles, la configuración adecuada y la gestión de las credenciales permiten aprovechar las funciones de seguridad de DESFire. Si el lector solo usa el UID público, cambiar el llavero no proporciona por sí solo esa protección."],
+      ["¿Se puede anular un llavero perdido sin cambiar los de todos los vecinos?", "Sí, cuando el sistema admite bajas individuales y se puede identificar la credencial perdida. Se revocan sus permisos en los accesos que corresponda; revisamos esa posibilidad si el equipo ya estaba instalado."],
+      ["¿Un solo llavero puede abrir el portal y otras puertas de la comunidad?", "Puede configurarse así si las credenciales, lectores y gestión son compatibles. Se decide qué puertas puede abrir cada usuario; no todos los vecinos o servicios tienen por qué disponer de los mismos permisos."],
+      ["¿Hay que cambiar el videoportero para instalar un lector de llaveros?", "No siempre. Podemos valorar un control independiente o un módulo compatible con el sistema existente. Primero revisamos placa, alimentación, cableado y cerradura para definir qué se conserva y qué se necesita añadir."]
+    ],
+    "related": ["videoporteros", "porteros-automaticos", "averias-electricas"],
+    "sources": [
+      ["FERMAX: lectura UID y uso de lectores DESFire con cifrado", "https://soporte.fermax.com/portal/es/kb/articles/permalink-1731490926069"],
+      ["NXP: funciones de autenticación y seguridad de MIFARE DESFire EV3", "https://www.nxp.com/products/MF3DHx3"],
+      ["FERMAX: acceso por proximidad y gestión de identificadores", "https://fermax.com/spain/productos/control-accesos-y-abrepuertas/control-accesos/proximidad"]
+    ]
   }
 ]

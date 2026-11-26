@@ -8,7 +8,7 @@ const build=JSON.parse(fs.readFileSync(root+'/build-manifest.json'));
 const towns=JSON.parse(fs.readFileSync(root+'/local-pages-manifest.json'));
 const htmlFor=route=>fs.readFileSync(path.join(root,route.slice(1),'index.html'),'utf8');
 const hrefs=h=>[...h.matchAll(/href="([^"]+)"/g)].map(m=>m[1].replaceAll('&amp;','&'));
-assert.equal(guides.length,6);assert.equal(new Set(extraRoutes).size,7);assert.equal(build.htmlCount,1645);
+assert.equal(guides.length,8);assert.equal(new Set(extraRoutes).size,9);assert.equal(build.htmlCount,1647);
 const report={domain:base,mode:build.mode,checkedAt:new Date().toISOString(),guides:[],towns:towns.length,townGuideLinks:0,allPagesAtMostTwoClicks:true,ok:false};
 for(const g of guides){
  const h=htmlFor(guideRoute(g));assert(h.includes('<h1>'+g.name+'</h1>'));
@@ -28,12 +28,12 @@ for(const t of towns){
  const displayName=getPriorityLocalContent(t.path)?.displayName||t.name;
  assert(h.includes('Antenas, porteros y otros servicios en '+displayName));
  let count=0;
- for(const id of ['tdt','parabolicas','amplificacion','porteros','videoporteros']){
+ for(const id of ['tdt','parabolicas','amplificacion','porteros','videoporteros','electricidad','control-accesos']){
   const block=h.match(new RegExp('<article[^>]*id="servicio-'+id+'"[^>]*>([\\s\\S]*?)</article>'))?.[1]||'';
   assert(block.includes(serviceGuideLinks(id)),t.path+' '+id);
   count+=(block.match(/class="abaso-guide-link"/g)||[]).length;
  }
- assert.equal(count,6);report.townGuideLinks+=count;
+ assert.equal(count,8);report.townGuideLinks+=count;
 }
 // Independent breadth-first traversal of actual HTML links, not the sitemap.
 const routes=['/',...new Set(towns.map(t=>'/'+t.provinceSlug+'/')),...towns.map(t=>t.path),...extraRoutes];
@@ -41,6 +41,6 @@ const set=new Set(routes),links=new Map(routes.map(route=>[route,hrefs(htmlFor(r
 const distance=new Map([['/',0]]),queue=['/'];
 for(let i=0;i<queue.length;i++){const p=queue[i];for(const next of links.get(p)||[]){if(distance.has(next))continue;distance.set(next,distance.get(p)+1);queue.push(next);}}
 for(const r of routes)assert(distance.has(r)&&distance.get(r)<=2,'Ruta huérfana o lejana '+r);
-report.indexableRouteCount=routes.length;assert.equal(routes.length,1641);report.maxDepth=Math.max(...distance.values());report.ok=true;
+report.indexableRouteCount=routes.length;assert.equal(routes.length,1643);report.maxDepth=Math.max(...distance.values());report.ok=true;
 fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/service-guides-build.json',JSON.stringify(report,null,2));
 console.log('GUÍAS ABASO OK:',JSON.stringify(report));

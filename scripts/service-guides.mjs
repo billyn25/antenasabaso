@@ -8,7 +8,7 @@ export const guideRoute=g=>`${GUIDE_INDEX}${g.slug}/`;
 export const extraRoutes=[GUIDE_INDEX,...guides.map(guideRoute)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const bySlug=new Map(guides.map(g=>[g.slug,g]));
-const serviceMap={tdt:['reparacion-antenas-tdt','antenas-colectivas'],parabolicas:['antenas-parabolicas'],amplificacion:['amplificadores-antena'],porteros:['porteros-automaticos'],videoporteros:['videoporteros']};
+const serviceMap={tdt:['reparacion-antenas-tdt','antenas-colectivas'],parabolicas:['antenas-parabolicas'],amplificacion:['amplificadores-antena'],porteros:['porteros-automaticos'],videoporteros:['videoporteros'],electricidad:['averias-electricas'],'control-accesos':['control-accesos-rfid-mifare']};
 export function serviceGuideLinks(id){
  return (serviceMap[id]||[]).map(slug=>`<a class="abaso-guide-link" href="${guideRoute(bySlug.get(slug))}">${esc(bySlug.get(slug).name)} <span aria-hidden="true">→</span></a>`).join('');
 }
@@ -42,10 +42,10 @@ export function renderGuide(g,app){
  return `${app.head(g.title,g.description,route,graph(g.title,g.description,route,g,app))}<body>${app.header()}<main class="abaso-guide-page" id="contenido" data-abaso-guide="${GUIDE_VERSION}">${body}</main>${app.footer()}</body></html>`;
 }
 export function renderGuideIndex(app){
- const title=`Antenas y porteros: guías de servicios | ${app.phone}`;
- const description=`Consulta reparación de TDT, antenas colectivas, amplificación, parabólicas, porteros y videoporteros. Guías y contacto de Antenas Abaso: ${app.phone}.`;
+ const title=`Antenas, electricidad y control de accesos | ${app.phone}`;
+ const description=`Antenas, porteros y videoporteros, averías eléctricas y controles de acceso RFID y MIFARE para viviendas y comunidades. Antenas Abaso: ${app.phone}.`;
  const cards=guides.map(g=>`<article><h2><a href="${guideRoute(g)}">${esc(g.name)}</a></h2><p>${esc(g.intro)}</p><a class="abaso-guide-link" href="${guideRoute(g)}">Ver diagnóstico, instalación y presupuesto →</a></article>`).join('');
- return `${app.head(title,description,GUIDE_INDEX,graph(title,description,GUIDE_INDEX,null,app))}<body>${app.header()}<main class="abaso-guide-page" id="contenido" data-abaso-guide="${GUIDE_VERSION}">${breadcrumbs()}<section class="abaso-guide-hero"><div class="wrap"><span class="eyebrow">Servicios técnicos</span><h1>Antenas y porteros: diagnóstico, instalación y reparación</h1><p class="abaso-guide-lead">Encuentra la explicación del servicio que necesitas: qué información facilita el aviso, qué revisa el técnico y qué conviene concretar antes de aceptar un presupuesto.</p></div></section><div class="wrap abaso-guide-catalogue">${cards}</div>${coverage(app)}${contact(null,app)}</main>${app.footer()}</body></html>`;
+ return `${app.head(title,description,GUIDE_INDEX,graph(title,description,GUIDE_INDEX,null,app))}<body>${app.header()}<main class="abaso-guide-page" id="contenido" data-abaso-guide="${GUIDE_VERSION}">${breadcrumbs()}<section class="abaso-guide-hero"><div class="wrap"><span class="eyebrow">Servicios técnicos</span><h1>Antenas, porteros, averías eléctricas y control de accesos</h1><p class="abaso-guide-lead">Instalación y reparación para viviendas, comercios y comunidades: televisión, comunicación con el portal, cortes de luz y accesos con llaveros. Consulta los síntomas que revisamos y cómo preparar tu aviso o presupuesto.</p></div></section><div class="wrap abaso-guide-catalogue">${cards}</div>${coverage(app)}${contact(null,app)}</main>${app.footer()}</body></html>`;
 }
 export const GUIDE_CSS=`/* Only the new guide pages and their contextual links. No masthead overrides. */
 .service-card .abaso-guide-link{display:block;min-height:44px;margin-top:12px;padding:10px 0 0;border-top:1px solid var(--line);font-weight:750;color:var(--blue);line-height:1.45;overflow-wrap:anywhere}

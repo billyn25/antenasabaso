@@ -1,6 +1,6 @@
 # Antenas Abaso
 
-Renovación de antenasabaso.com. Misma marca, teléfono 670 042 626, estrellas decorativas y galería aprobada. 1.624 páginas de localidad en 9 provincias (Bizkaia, Gipuzkoa, Álava, Burgos, Cantabria, Palencia, León, Navarra y Valladolid), portada, 9 directorios provinciales, 6 guías, índice de servicios, 3 páginas legales y 404.
+Renovación de antenasabaso.com. Misma marca, teléfono 670 042 626, estrellas decorativas y galería aprobada. 1.624 páginas de localidad en 9 provincias (Bizkaia, Gipuzkoa, Álava, Burgos, Cantabria, Palencia, León, Navarra y Valladolid), portada, 9 directorios provinciales, 8 guías, índice de servicios, 3 páginas legales y 404.
 
 ## Construcción y pruebas
 
@@ -16,7 +16,7 @@ La preview devuelve `noindex,nofollow` en el HTML y en cabeceras, permite el ras
 4. Comprobar HTTPS, portada, `/bizkaia/zalla/`, las tres páginas legales, `/favicon.svg`, `/favicon.png`, `/robots.txt` y `/sitemap.xml` en el dominio definitivo. Comprobar una dirección inventada: debe responder 404, no la portada con 200.
 5. Enviar el sitemap a Search Console y revisar algunas páginas representativas. Conservar cualquier verificación DNS/HTML previa de Search Console. No se ha verificado el acceso a esa propiedad desde este repositorio.
 
-Producción publica **1.641 URLs indexables repartidas en un índice de sitemaps**: `sitemap.xml` enlaza `sitemaps/principal.xml` y un sitemap por cada una de las 9 provincias; en conjunto incluyen portada + 9 provincias + 1.624 localidades + 6 guías + índice de servicios. Legal y 404 quedan fuera del índice de búsqueda, pero siguen accesibles. Se conserva una canonical propia por página. Se normalizan HTTP/sin www e index.html con redirecciones permanentes, sin reescrituras SPA. Se preservan las anclas principales de la portada antigua y las tres URLs antiguas de fotos utilizadas se redirigen a sus copias locales.
+Producción publica **1.643 URLs indexables repartidas en un índice de sitemaps**: `sitemap.xml` enlaza `sitemaps/principal.xml` y un sitemap por cada una de las 9 provincias; en conjunto incluyen portada + 9 provincias + 1.624 localidades + 8 guías + índice de servicios. Legal y 404 quedan fuera del índice de búsqueda, pero siguen accesibles. Se conserva una canonical propia por página. Se normalizan HTTP/sin www e index.html con redirecciones permanentes, sin reescrituras SPA. Se preservan las anclas principales de la portada antigua y las tres URLs antiguas de fotos utilizadas se redirigen a sus copias locales.
 
 ## Navegación y contenido local
 
@@ -27,6 +27,8 @@ Producción publica **1.641 URLs indexables repartidas en un índice de sitemaps
 La portada conserva el título y encabezado generales originales. El refuerzo del País Vasco solicitado se presenta en `scripts/basque-coverage.mjs`, con el mismo espacio para Bizkaia, Gipuzkoa y Álava, junto al directorio completo de las nueve provincias. `scripts/community-provinces.mjs` añade contenido sobre instalación y reparación para comunidades en esos tres directorios.
 
 La sección de comunidades de la portada enlaza a las guías de antenas colectivas y videoporteros. Sus accesos al presupuesto preseleccionan el servicio y «Comunidad de vecinos», sin borrar los datos escritos ni enviar el formulario. Las dos guías detallan instalación, renovación, reparación y alcance del presupuesto comunitario.
+
+Las guías `/servicios/averias-electricas/` y `/servicios/control-accesos-rfid-mifare/` desarrollan apagones, diferenciales, automáticos, alumbrado comunitario y acceso con llaveros. Cada una contiene seis apartados y cinco preguntas frecuentes, con fuentes de fabricantes y distribuidoras. La portada incorpora consultas eléctricas por síntoma y dos tarjetas comunitarias; los formularios permiten seleccionar averías eléctricas y altas, bajas o reparación de llaveros. Las fichas existentes enlazan estas guías desde sus tarjetas de servicio, sin crear rutas municipales adicionales. El contenido distingue un diferencial que actúa de uno averiado y la lectura de UID de la autenticación cifrada DESFire.
 
 Las 1.624 fichas permiten consultar una cadena y obtener su MUX, canal UHF y MHz, o consultar la cobertura cuando no existe una frecuencia confirmada. El selector lee las filas de su tabla local; no mantiene una copia de frecuencias ni consulta servicios externos. `content/regional-television.json` añade ETB, Navarra Televisión, CyLTV y referencias locales por municipio, con fuentes y revisión propias. Las cadenas se identifican por servicio, no solo por el nombre MAUT: se respetan las fronteras autonómicas y las emisiones locales no se extienden a toda la provincia. Las frecuencias de CyLTV procedentes del plan se señalan como planificadas; Popular TV Cantabria, Tele7 y TeleBilbao remiten a consulta cuando no hay un canal actual contrastado. Las tablas y los seis pueblos próximos siguen al final de cada ficha. La revisión del plan nacional procede de `content/local-reception.json` y no cambia por una modificación de diseño.
 

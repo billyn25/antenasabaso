@@ -43,8 +43,14 @@
   },
   {
     "id": "electricidad",
-    "name": "Reparaciones eléctricas",
-    "short": "Averías y pequeñas reparaciones",
-    "text": "Averías y pequeñas reparaciones eléctricas en viviendas, comercios y comunidades."
+    "name": "Averías eléctricas y apagones",
+    "short": "Diferenciales, automáticos y falta de luz",
+    "text": "Localización de averías eléctricas, apagones interiores, diferenciales que saltan y automáticos averiados. Revisión de enchufes, alumbrado y cuadros en viviendas, comercios y comunidades."
+  },
+  {
+    "id": "control-accesos",
+    "name": "Controles de acceso RFID y MIFARE",
+    "short": "Llaveros para portales y comunidades",
+    "text": "Instalación y reparación de controles de acceso con llaveros RFID y MIFARE (MF), altas y bajas de usuarios e integración con porteros. Opciones DESFire con autenticación cifrada según el sistema."
   }
 ]

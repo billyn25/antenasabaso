@@ -68,7 +68,7 @@ function assertEnteredDetailsRemain(fields) {
   assert.equal(fields.problem.value, 'El portal 2 no recibe imagen; el resto funciona.');
 }
 
-for (const service of ['Antenas TDT', 'Videoportero']) {
+for (const service of ['Antenas TDT', 'Videoportero', 'Control de acceso RFID y MIFARE', 'Avería eléctrica o apagón']) {
   test(`community CTA selects ${service} and community without clearing details or sending`, () => {
     const {fields, links, outbound} = harness();
     const matches = links.filter(link => link.getAttribute('data-home-service') === service &&
@@ -99,7 +99,7 @@ test('existing service links preserve the manually chosen property and entered d
 test('community links still select a service when the optional property field is absent', () => {
   const {fields, links, outbound} = harness({withProperty: false});
   const communityLinks = links.filter(link => link.getAttribute('data-home-property') === 'Comunidad de vecinos');
-  assert.equal(communityLinks.length, 2);
+  assert.equal(communityLinks.length, 4);
   for (const link of communityLinks) {
     assert.doesNotThrow(() => link.dispatch('click'));
     assert.equal(fields.service.value, link.getAttribute('data-home-service'));

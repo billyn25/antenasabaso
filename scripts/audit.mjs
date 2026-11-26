@@ -270,7 +270,7 @@ if(/<script\s+src="\/script\.js"/i.test(home)) errors.push('Portada: queda JS de
 
 if(/SERVICIO \+ PUEBLO|\+ pueblo|Antenista en pueblos|Busca tu pueblo/i.test(home)) errors.push('Portada: texto SEO artificial');
 for(const province of provinces) if(!home.includes(`href="/${province.slug}/"`)) errors.push(`Portada: falta ${province.slug}`);
-for(const target of ['#servicio-tdt','#servicio-parabolicas','#servicio-porteros','#servicio-cobertura-movil','#servicio-electricidad']){
+for(const target of ['#servicio-tdt','#servicio-parabolicas','#servicio-porteros','#servicio-cobertura-movil','#averias-electricas','#servicio-control-accesos']){
   if(!home.includes(`href="${target}"`)) errors.push(`Hero: falta acceso ${target}`);
 }
 const featuredBlocks=[...home.matchAll(/<article class="town-province" data-province="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
@@ -329,9 +329,9 @@ for(const [,family,block] of brandFamilies){
 if(!brandSection.includes('Porteros automáticos y videoporteros')) errors.push('Marcas: denominación de porteros incompleta');
 if(/<a\b|<button\b|<img\b|servicio (?:t[eé]cnico )?oficial|distribuidor oficial|partner oficial|aggregateRating|reviewCount/i.test(brandSection)) errors.push('Marcas: enlaces o afiliación no autorizada');
 if(home.indexOf('id="marcas"')<home.indexOf('id="servicios"')) errors.push('Marcas antes de servicios');
-for(const title of ['Instalación y reparación de antenas','Porteros automáticos','Reparaciones eléctricas en viviendas','Pide presupuesto sin compromiso']) if(!home.includes(title)) errors.push(`Portada: falta contenido ${title}`);
+for(const title of ['Instalación y reparación de antenas','Porteros automáticos','Averías eléctricas, apagones y diferenciales','Controles de acceso RFID y MIFARE','Pide presupuesto sin compromiso']) if(!home.includes(title)) errors.push(`Portada: falta contenido ${title}`);
 if(!home.includes('data-budget-form')||!home.includes('name="service"')||!home.includes('name="province"')||!home.includes('name="town"')||!home.includes('name="problem"')) errors.push('Portada: formulario de presupuesto WhatsApp incompleto');
-for(const option of ['HDMI largo para bar u oficina','Distribución COFDM HD','Wi-Fi con puntos de acceso','Cerradura eléctrica de portero','Motor para puerta de portal']) if(!home.includes(`<option value="${option}">`)) errors.push(`Portada: formulario sin servicio ${option}`);
+for(const option of ['HDMI largo para bar u oficina','Distribución COFDM HD','Wi-Fi con puntos de acceso','Cerradura eléctrica de portero','Motor para puerta de portal','Avería eléctrica o apagón','Diferencial que salta o no sube','Cambio de automático o diferencial','Control de acceso RFID y MIFARE','Llaveros: alta, baja o avería']) if(!home.includes(`<option value="${option}">`)) errors.push(`Portada: formulario sin servicio ${option}`);
 const homeFooter=home.match(/<footer class="footer">([\s\S]*?)<\/footer>/)?.[1]||'';
 for(const province of provinces) if(!homeFooter.includes(`href="/${province.slug}/"`)) errors.push(`Pie: falta provincia ${province.name}`);
 if(!homeFooter.includes('Antes de llamar')||!homeFooter.includes('Preparar presupuesto por WhatsApp')) errors.push('Pie: falta ayuda práctica o acceso a presupuesto');

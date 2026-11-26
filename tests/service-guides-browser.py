@@ -19,7 +19,7 @@ try:
     page.locator('link[href*="abaso-guides."]').wait_for(state='attached')
     assert page.locator('h1').count()==1,route
     assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth+1'),(route,width)
-    boxes=page.evaluate('''()=>[...document.querySelectorAll('.abaso-guide-links,.abaso-guide-catalogue,.abaso-guide-toc')].map(el=>({box:el.getBoundingClientRect().toJSON(),children:[...el.children].map(c=>c.getBoundingClientRect().toJSON())}))''')
+    boxes=page.evaluate('''()=>[...document.querySelectorAll('.abaso-guide-links,.abaso-guide-catalogue,.abaso-guide-toc,.home-electrical-issues,.community-services-grid')].map(el=>({box:el.getBoundingClientRect().toJSON(),children:[...el.children].map(c=>c.getBoundingClientRect().toJSON())}))''')
     for grid in boxes:
      box=grid['box'];children=grid['children']
      for child in children:
@@ -29,14 +29,15 @@ try:
       for b in children[i+1:]:assert min(a['right'],b['right'])-max(a['left'],b['left'])<=1 or min(a['bottom'],b['bottom'])-max(a['top'],b['top'])<=1,(route,width,'overlap')
     assert page.locator('a[href="tel:+34670042626"]').count()>0
     if route in ['/bizkaia/balmaseda/','/bizkaia/zalla/','/burgos/lerma/']:
-     assert page.locator('.service-card .abaso-guide-link').count()==6
+     assert page.locator('.service-card .abaso-guide-link').count()==8
      assert page.locator('.services h2').inner_text().startswith('Antenas, porteros y otros servicios en ')
     if route.startswith('/servicios/') and route!='/servicios/':
-     assert page.locator('.abaso-guide-faq details').count()==3
+     expected=next(g for g in guides if route=='/servicios/'+g['slug']+'/')
+     assert page.locator('.abaso-guide-faq details').count()==len(expected['faq'])
      faq=page.locator('.abaso-guide-faq details').first
      faq.locator('summary').click();assert faq.locator('p').is_visible()
     result['checks'].append({'route':route,'width':width,'javascript':js,'noOverflow':True,'noOverlap':True,'phoneCorrect':True})
-    if js and width in [390,1440] and route in ['/servicios/reparacion-antenas-tdt/','/servicios/porteros-automaticos/']:
+    if js and width in [390,1440] and route in ['/servicios/reparacion-antenas-tdt/','/servicios/porteros-automaticos/','/servicios/averias-electricas/','/servicios/control-accesos-rfid-mifare/']:
      page.evaluate('window.scrollTo(0,0)');page.screenshot(path=str(out/(route.strip('/').replace('/','-')+'-'+str(width)+'.png')))
     if js and width in [390,1440] and route=='/bizkaia/balmaseda/':page.locator('.services').screenshot(path=str(out/('balmaseda-servicios-'+str(width)+'.png')))
    context.close()

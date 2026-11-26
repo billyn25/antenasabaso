@@ -808,6 +808,21 @@ h1,h2,h3,.breadcrumb,.legal-copy{overflow-wrap:anywhere}
 .hero-service-links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px}
 .hero-service-links a{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-size:14px;font-weight:750;text-decoration:underline;text-underline-offset:4px}
 .hero-service-links a:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+.home-electrical{padding:44px 0;background:#eef4f8;border-block:1px solid var(--line);scroll-margin-top:105px}
+.home-electrical-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:center}
+.home-electrical-intro{min-width:0}
+.home-electrical-intro h2{margin:8px 0 16px;color:var(--navy);font-size:clamp(28px,3.3vw,39px);line-height:1.16;letter-spacing:-.025em}
+.home-electrical-intro p{margin:0 0 20px;color:var(--muted);font-size:16px;line-height:1.7}
+.home-electrical-intro .btn{max-width:100%;white-space:normal;text-align:center;line-height:1.45}
+.home-electrical-guide{display:block;width:fit-content;min-height:44px;margin-top:8px;padding:10px 0;color:var(--blue);font-size:15px;line-height:1.5;font-weight:750}
+.home-electrical-issues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.home-electrical-issues a{min-width:0;padding:22px;background:#fff;border:1px solid #c5d5e1;border-top:3px solid var(--amber);border-radius:8px;transition:border-color .15s,box-shadow .15s}
+.home-electrical-issues a:hover{border-color:var(--blue);box-shadow:0 4px 14px #18324a12}
+.home-electrical-issues strong{display:block;margin-bottom:10px;font-size:19px;line-height:1.35;color:var(--navy)}
+.home-electrical-issues span{display:block;font-size:16px;line-height:1.6;color:var(--muted)}
+.home-electrical a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+@media(max-width:1000px){.home-electrical-layout{grid-template-columns:minmax(0,1fr);gap:24px}.home-electrical-intro{max-width:760px}}
+@media(max-width:640px){.home-electrical{padding:32px 0}.home-electrical-issues{grid-template-columns:minmax(0,1fr);gap:12px}.home-electrical-issues a{padding:18px}.home-electrical-issues strong{margin-bottom:6px}}
 .community-services{padding:48px 0;background:var(--paper);border-bottom:1px solid var(--line);scroll-margin-top:105px}
 .community-services-heading{max-width:940px;margin-bottom:24px}
 .community-services-heading h2{margin:8px 0 16px;font-size:clamp(28px,3.5vw,40px);line-height:1.15;letter-spacing:-.025em;color:var(--navy)}
@@ -815,7 +830,7 @@ h1,h2,h3,.breadcrumb,.legal-copy{overflow-wrap:anywhere}
 .community-services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .community-service-card{min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:26px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--amber);border-radius:10px}
 .community-service-card h3{margin:0 0 12px;color:var(--navy);font-size:24px;line-height:1.25}
-.community-service-card p,.community-service-card li{color:var(--muted);font-size:15px;line-height:1.7}
+.community-service-card p,.community-service-card li{color:var(--muted);font-size:16px;line-height:1.7}
 .community-service-card p{margin:0 0 12px}
 .community-service-card ul{margin:0 0 12px;padding-left:20px}
 .community-service-card li+li{margin-top:8px}
