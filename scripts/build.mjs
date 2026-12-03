@@ -19,6 +19,18 @@ const TEL = '+34670042626';
 const WA = '34670042626';
 const PHRASE = 'Técnico en instalación, reparación y mantenimiento de antenas, porteros automáticos y videoporteros';
 const CONTENT_UPDATED_ON = '2026-11-26';
+// Only URLs with editorial/link changes in the December release get a new lastmod.
+const EDITORIAL_UPDATE_ON = '2026-12-03';
+const editorialUpdatedRoutes = new Set([
+  '/', '/servicios/', '/servicios/antenas-colectivas/',
+  '/servicios/averias-electricas/', '/servicios/danos-antena-portero-seguro/',
+  '/gipuzkoa/irun/', ...provinces.map(p=>`/${p.slug}/`)
+]);
+function pageLastmod(route){
+  if(editorialUpdatedRoutes.has(route)) return EDITORIAL_UPDATE_ON;
+  if(['/','/servicios/','/servicios/antenas-colectivas/','/servicios/videoporteros/'].includes(route)||provinces.some(p=>route.startsWith(`/${p.slug}/`))) return CONTENT_UPDATED_ON;
+  return '';
+}
 
 // La preview sigue siendo la opción por defecto. SITE_MODE=production se activa
 // expresamente el día de la conexión; las previews de rama nunca se indexan.
@@ -758,7 +770,7 @@ function renderTown(province,town,index){
   const title=localContent?.title || fitTitle(town,province.name);
   const description=localContent?.description || metaDescription(town,province.name);
   const h=hash(`${province.slug}|${town}`);
-  const pageHtml=`${head(title,description,route,localStructured(title,description,route,town,province))}<body>${header()}<main class="local-page" id="contenido"><nav class="wrap breadcrumb" aria-label="Ruta"><a href="/">Inicio</a><span>/</span><a href="/${province.slug}/">${esc(province.name)}</a><span>/</span><span aria-current="page">${esc(town)}</span></nav><section class="local-hero"><div class="wrap local-hero-grid"><div><span class="eyebrow">Servicio técnico en ${esc(town)}</span><h1>Antenista en ${esc(town)}, ${esc(province.name)}</h1><p class="hero-statement">${PHRASE}</p><p class="local-lead">${esc(localContent?.intro || introVariants[h%introVariants.length](town,province.name))}</p><nav class="local-shortcuts" aria-label="Información local">${localContent?'<a href="#ayuda-local">Instalación y reparación</a>':''}<a href="#frecuencias-tdt">Canales y frecuencias TDT</a><a href="#pueblos-cercanos">Pueblos cercanos y km</a></nav><div class="hero-actions"><a class="btn btn-primary" href="${tel()}">Llamar</a><a class="btn btn-whatsapp" href="${wa(`Hola, necesito un servicio en ${town}.`)}">WhatsApp</a></div></div><aside class="local-contact"><small>Para preparar la visita</small><strong>Cuéntanos qué falla</strong><p>Indica si afecta a una vivienda o a varios vecinos y desde cuándo ocurre.</p><a href="#contacto">Preparar consulta →</a></aside></div></section>${localTrustStrip(town)}<section class="section services"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Servicios en ${esc(town)}</span><h2>Antenas, porteros y otros servicios en ${esc(town)}</h2></div><p>${esc(adviceVariants[(h>>>7)%adviceVariants.length](town))}</p></div><div class="service-grid">${serviceCards(town,h)}</div></div></section>${localContent?renderPriorityLocalContent(route):''}${localEquipmentShowcase(town)}${localContent?'':localTechnicalNotes(town,province,h,index)}${localBrands(town)}${localContent?'':localIntentSections(town,h)}${localProcess(town,h)}${localContent?'':localPrep(town)}${localBudgetForm(province,town)}${localTerritory(province,town)}${renderTownReception(province,town)}${renderNearby(province,town)}${renderSecondaryCoverage(province,town)}</main>${footer(town)}</body></html>`;
+  const pageHtml=`${head(title,description,route,localStructured(title,description,route,town,province))}<body>${header()}<main class="local-page" id="contenido"><nav class="wrap breadcrumb" aria-label="Ruta"><a href="/">Inicio</a><span>/</span><a href="/${province.slug}/">${esc(province.name)}</a><span>/</span><span aria-current="page">${esc(town)}</span></nav><section class="local-hero"><div class="wrap local-hero-grid"><div><span class="eyebrow">Servicio técnico en ${esc(town)}</span><h1>Antenista en ${esc(town)}, ${esc(province.name)}</h1><p class="hero-statement">${PHRASE}</p><p class="local-lead">${esc(localContent?.intro || introVariants[h%introVariants.length](town,province.name))}</p><nav class="local-shortcuts" aria-label="Información local">${localContent?'<a href="#ayuda-local">Instalación y reparación</a>':''}${localContent?.special?`<a href="#${esc(localContent.special.id)}">${esc(localContent.special.shortcut)}</a>`:''}<a href="#frecuencias-tdt">Canales y frecuencias TDT</a><a href="#pueblos-cercanos">Pueblos cercanos y km</a></nav><div class="hero-actions"><a class="btn btn-primary" href="${tel()}">Llamar</a><a class="btn btn-whatsapp" href="${wa(`Hola, necesito un servicio en ${town}.`)}">WhatsApp</a></div></div><aside class="local-contact"><small>Para preparar la visita</small><strong>Cuéntanos qué falla</strong><p>Indica si afecta a una vivienda o a varios vecinos y desde cuándo ocurre.</p><a href="#contacto">Preparar consulta →</a></aside></div></section>${localTrustStrip(town)}<section class="section services"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Servicios en ${esc(town)}</span><h2>Antenas, porteros y otros servicios en ${esc(town)}</h2></div><p>${esc(adviceVariants[(h>>>7)%adviceVariants.length](town))}</p></div><div class="service-grid">${serviceCards(town,h)}</div></div></section>${localContent?renderPriorityLocalContent(route):''}${localEquipmentShowcase(town)}${localContent?'':localTechnicalNotes(town,province,h,index)}${localBrands(town)}${localContent?'':localIntentSections(town,h)}${localProcess(town,h)}${localContent?'':localPrep(town)}${localBudgetForm(province,town)}${localTerritory(province,town)}${renderTownReception(province,town)}${renderNearby(province,town)}${renderSecondaryCoverage(province,town)}</main>${footer(town)}</body></html>`;
   return localContent?.displayName && localContent.displayName!==town ? pageHtml.replaceAll(esc(town),esc(localContent.displayName)) : pageHtml;
 }
 
@@ -945,7 +957,7 @@ if(production){
     }))
   ];
   for(const group of sitemapGroups){
-    const xml=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${group.routes.map(route=>`  <url><loc>${esc(canonical(route))}</loc>${route==='/'||['/servicios/','/servicios/antenas-colectivas/','/servicios/videoporteros/'].includes(route)||provinces.some(p=>route.startsWith(`/${p.slug}/`))?`<lastmod>${CONTENT_UPDATED_ON}</lastmod>`:''}</url>`).join('\n')}\n</urlset>\n`;
+    const xml=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${group.routes.map(route=>`  <url><loc>${esc(canonical(route))}</loc>${pageLastmod(route)?`<lastmod>${pageLastmod(route)}</lastmod>`:''}</url>`).join('\n')}\n</urlset>\n`;
     fs.writeFileSync(path.join(sitemapDir,group.file),xml);
   }
   const sitemapIndex=`<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapGroups.map(group=>`  <sitemap><loc>${DOMAIN}/sitemaps/${group.file}</loc></sitemap>`).join('\n')}\n</sitemapindex>\n`;

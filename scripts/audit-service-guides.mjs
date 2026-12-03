@@ -8,7 +8,7 @@ const build=JSON.parse(fs.readFileSync(root+'/build-manifest.json'));
 const towns=JSON.parse(fs.readFileSync(root+'/local-pages-manifest.json'));
 const htmlFor=route=>fs.readFileSync(path.join(root,route.slice(1),'index.html'),'utf8');
 const hrefs=h=>[...h.matchAll(/href="([^"]+)"/g)].map(m=>m[1].replaceAll('&amp;','&'));
-assert.equal(guides.length,8);assert.equal(new Set(extraRoutes).size,9);assert.equal(build.htmlCount,1647);
+assert.equal(guides.length,9);assert.equal(new Set(extraRoutes).size,10);assert.equal(build.htmlCount,1648);
 const report={domain:base,mode:build.mode,checkedAt:new Date().toISOString(),guides:[],towns:towns.length,townGuideLinks:0,allPagesAtMostTwoClicks:true,ok:false};
 for(const g of guides){
  const h=htmlFor(guideRoute(g));assert(h.includes('<h1>'+g.name+'</h1>'));
@@ -35,12 +35,20 @@ for(const t of towns){
  }
  assert.equal(count,8);report.townGuideLinks+=count;
 }
+const irun=htmlFor('/gipuzkoa/irun/');assert(irun.includes('id="tdt-francesa"'));assert(irun.includes('href="#tdt-francesa"'));
+assert(htmlFor('/').includes('href="/servicios/danos-antena-portero-seguro/"'));
+assert(!htmlFor('/gipuzkoa/eibar/').includes('id="tdt-francesa"'));
+if(build.mode==='production'){
+ const gpx=fs.readFileSync(root+'/sitemaps/gipuzkoa.xml','utf8');
+ assert(gpx.includes('<loc>'+base+'/gipuzkoa/irun/</loc><lastmod>2026-12-03</lastmod>'));
+ assert(gpx.includes('<loc>'+base+'/gipuzkoa/eibar/</loc><lastmod>2026-11-26</lastmod>'));
+}
 // Independent breadth-first traversal of actual HTML links, not the sitemap.
 const routes=['/',...new Set(towns.map(t=>'/'+t.provinceSlug+'/')),...towns.map(t=>t.path),...extraRoutes];
 const set=new Set(routes),links=new Map(routes.map(route=>[route,hrefs(htmlFor(route)).map(h=>new URL(h,base+route)).filter(u=>u.origin===base).map(u=>u.pathname).filter(p=>set.has(p))]));
 const distance=new Map([['/',0]]),queue=['/'];
 for(let i=0;i<queue.length;i++){const p=queue[i];for(const next of links.get(p)||[]){if(distance.has(next))continue;distance.set(next,distance.get(p)+1);queue.push(next);}}
 for(const r of routes)assert(distance.has(r)&&distance.get(r)<=2,'Ruta huérfana o lejana '+r);
-report.indexableRouteCount=routes.length;assert.equal(routes.length,1643);report.maxDepth=Math.max(...distance.values());report.ok=true;
+report.indexableRouteCount=routes.length;assert.equal(routes.length,1644);report.maxDepth=Math.max(...distance.values());report.ok=true;
 fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/service-guides-build.json',JSON.stringify(report,null,2));
 console.log('GUÍAS ABASO OK:',JSON.stringify(report));

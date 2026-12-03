@@ -566,6 +566,26 @@
         "text": "Si hay varias entradas, identifica desde cuál falla la llamada o la imagen y comprueba si afecta a los mismos vecinos. Incluye el resultado desde las otras placas. Este detalle permite orientar la reparación sin confundir un problema de acceso con uno de un terminal concreto."
       }
     ],
+    "special": {
+      "id": "tdt-francesa",
+      "shortcut": "Canales franceses",
+      "heading": "¿Por qué se ven canales franceses en Donostia y no en mi casa de Irun?",
+      "paragraphs": [
+        "Vivir cerca de Francia no garantiza recibir la TNT francesa por la antena. Importan el punto exacto del inmueble, los obstáculos del terreno, la dirección de la señal y la instalación que distribuye la televisión. Dos edificios próximos pueden tener resultados diferentes, especialmente si sus antenas colectivas están configuradas para recibir señales distintas.",
+        "Si los canales españoles funcionan, pero los franceses nunca han aparecido o han desaparecido, no cambies la orientación de la antena por tu cuenta. Comprueba si algún vecino los recibe por la misma antena colectiva y apunta las cadenas que te faltan. Indica también si antes podías verlas por esa toma o si solo las recibes en una aplicación.",
+        "Para valorar si es posible añadir recepción francesa sin perder los canales españoles, el técnico debe comprobar la señal disponible en la dirección concreta y estudiar la antena y la distribución. No se puede garantizar qué cadenas llegarán a todas las viviendas de Irun."
+      ],
+      "links": [
+        {
+          "label": "Qué revisar en una antena colectiva",
+          "href": "/servicios/antenas-colectivas/"
+        },
+        {
+          "label": "Consultar mi recepción de televisión",
+          "href": "#contacto"
+        }
+      ]
+    },
     "preparation": [
       "Relación de accesos, viviendas y locales incluidos en el presupuesto o afectados por la avería.",
       "Fotos frontales de las placas y referencias de los monitores, junto con un contacto de la comunidad."
@@ -581,7 +601,8 @@
       }
     ],
     "source_urls": [
-      "https://www.irun.org/es/turismo-ciudad/demografia-estadistica/poblacion-hoy/analisis-habitantes-zonas"
+      "https://www.irun.org/es/turismo-ciudad/demografia-estadistica/poblacion-hoy/analisis-habitantes-zonas",
+      "https://www.arcom.fr/television-et-video-la-demande/que-faire-si-je-capte-mal-la-tnt"
     ]
   },
   "/gipuzkoa/eibar/": {

@@ -47,7 +47,7 @@
       ["¿Es necesario entrar en todas las viviendas?","Depende del fallo y de las comprobaciones necesarias. Al concertar la visita se acuerda qué accesos harán falta; no conviene prometer un diagnóstico completo desde un único punto."],
       ["¿Cambiar la cabecera garantiza que todas las tomas funcionen?","No si existe un problema adicional en la distribución o en una toma. El alcance debe incluir las comprobaciones que permitan evaluar la recepción tras el trabajo."]
     ],
-    "related": ["amplificadores-antena", "reparacion-antenas-tdt", "averias-electricas", "control-accesos-rfid-mifare"],
+    "related": ["amplificadores-antena", "reparacion-antenas-tdt", "averias-electricas", "control-accesos-rfid-mifare", "danos-antena-portero-seguro"],
     "sources": [["Televés: amplificación según la instalación del edificio", "https://blogcorporation.televes.com/qu%C3%A9-amplificador-de-se%C3%B1al-necesitas-seg%C3%BAn-el-tipo-de-edificio"]]
   },
   {
@@ -196,6 +196,15 @@
         ]
       },
       {
+        "id": "tras-apagon",
+        "heading": "Vuelve la luz, pero la antena o el portero siguen sin funcionar",
+        "paragraphs": [
+          "Cuando se restablece el suministro y las luces del portal vuelven a encender, puede quedar sin servicio un equipo concreto que necesite revisión. Antes de pedir distintos técnicos, anota si se han recuperado la televisión, la llamada del portero y la apertura de las puertas; indica qué función sigue fallando y si lo hace en todos los pisos.",
+          "La alimentación de una cabecera de televisión, el alimentador de un portero y el control de acceso pueden depender de circuitos o equipos diferentes. Comprobamos si la alimentación llega a cada instalación y si el equipo responde, sin dar por averiado un monitor o una central solo porque no se encienden. No fuerces protecciones ni abras cuadros o alimentadores.",
+          "Si la comunidad tiene un ascensor o una puerta motorizada que también falla, avisa a su mantenedor autorizado. Si detectas olor a quemado, chispas o humedad cerca de los equipos, deja de utilizarlos y solicita asistencia."
+        ]
+      },
+      {
         "id": "comunidades",
         "heading": "Averías eléctricas en comunidades: portal, escalera y garaje",
         "paragraphs": [
@@ -217,7 +226,7 @@
       ["¿Hay que cambiar todo el cuadro por un automático o diferencial averiado?", "No se decide solo por ese síntoma. Una reparación puede ser puntual si el resto es adecuado, o requerir otras actuaciones si la revisión detecta problemas. Te explicamos qué elementos necesitan intervención y por qué."],
       ["¿Reparáis la luz de la escalera o del garaje de una comunidad?", "Sí, revisamos alumbrado, mecanismos de control y alimentación de zonas comunes. La persona responsable de la comunidad coordina el aviso, el acceso y la autorización del trabajo. Indica si falla todo el edificio o una zona concreta."]
     ],
-    "related": ["control-accesos-rfid-mifare", "porteros-automaticos", "amplificadores-antena"],
+    "related": ["control-accesos-rfid-mifare", "porteros-automaticos", "amplificadores-antena", "danos-antena-portero-seguro"],
     "sources": [
       ["e-distribución: funciones de las protecciones del cuadro eléctrico", "https://www.edistribucion.com/es/averias/cuadro-electrico-vivienda-consejos.html"],
       ["Schneider Electric: protección mediante automáticos y magnetotérmicos", "https://www.se.com/es/es/faqs/FAQ000262703/"]
@@ -299,6 +308,89 @@
       ["FERMAX: lectura UID y uso de lectores DESFire con cifrado", "https://soporte.fermax.com/portal/es/kb/articles/permalink-1731490926069"],
       ["NXP: funciones de autenticación y seguridad de MIFARE DESFire EV3", "https://www.nxp.com/products/MF3DHx3"],
       ["FERMAX: acceso por proximidad y gestión de identificadores", "https://fermax.com/spain/productos/control-accesos-y-abrepuertas/control-accesos/proximidad"]
+    ]
+  },
+  {
+    "slug": "danos-antena-portero-seguro",
+    "name": "Daños de antenas y porteros: reparación y documentación para el seguro",
+    "title": "Daños de antenas y porteros para el seguro | 670 042 626",
+    "description": "Qué hacer tras una tormenta, entrada de agua o fallo eléctrico en una antena o portero: revisión, fotografías y presupuesto detallado. 670 042 626.",
+    "intro": "¿Ha dejado de verse la televisión o ha fallado el portero después de un temporal, una entrada de agua o un incidente eléctrico? Te ayudamos a distinguir los equipos afectados, preparar una revisión y reunir la información que necesita el seguro de tu vivienda o comunidad.",
+    "image": "amplificacion-distribucion.webp",
+    "imageAlt": "Equipos de amplificación de televisión como ejemplo de cabecera que requiere una revisión técnica",
+    "sections": [
+      {
+        "id": "primeros-pasos",
+        "heading": "Primeros pasos tras el agua, viento o corte eléctrico",
+        "paragraphs": [
+          "Si el problema comenzó después de lluvia intensa, viento o una filtración, anota la fecha, la hora aproximada y qué servicio dejó de funcionar. Distingue una pérdida total de televisión de canales concretos y, en el portero, si conserva llamada, audio, imagen o apertura. Comunica si afecta a todo el edificio o a una vivienda.",
+          "No subas a la cubierta, ni toques un mástil desplazado, cajas mojadas o equipos eléctricos con agua cerca. Mantén a las personas alejadas si hay riesgo de caída de material, chispas o humo. Si existe peligro inmediato, llama al 112. Avisa a la administración de la comunidad y a tu aseguradora tan pronto como sea posible."
+        ]
+      },
+      {
+        "id": "equipos",
+        "heading": "Qué equipos pueden necesitar una valoración",
+        "paragraphs": [
+          "Una antena desplazada por viento puede afectar al soporte y al cableado. Una entrada de agua puede alcanzar la cabecera, fuentes, módulos o conexiones. Después de un incidente eléctrico también pueden fallar equipos que comparten alimentación: comprobarlos por separado ayuda a distinguir daños de una falta de suministro.",
+          "Durante la revisión interesa identificar el modelo y el estado de cada elemento, medir la señal cuando resulte seguro y comprobar si el equipo puede repararse o necesita sustitución. No basta con que un aparato haya dejado de funcionar para atribuir la causa a un temporal; la conclusión debe partir de lo que se observe y compruebe."
+        ]
+      },
+      {
+        "id": "documentacion",
+        "heading": "Fotografías y datos que conviene conservar para el seguro",
+        "paragraphs": [
+          "Desde un lugar seguro, reúne fotografías generales y de los elementos afectados accesibles sin desmontar nada. Anota cuándo se detectó el fallo, qué viviendas o servicios afecta y si ya hubo una reparación de emergencia. Si tienes facturas anteriores o referencias visibles, guárdalas.",
+          "Consulta a la aseguradora antes de desechar equipos. Cuando no sea posible conservarlos por motivos de seguridad, una fotografía previa tomada por el profesional puede ayudar a documentar el estado. Guarda también el presupuesto y la factura de una intervención urgente. La compañía o el perito indicará qué documentación adicional precisa."
+        ]
+      },
+      {
+        "id": "presupuesto-perito",
+        "heading": "Qué debe identificar un presupuesto de reparación",
+        "paragraphs": [
+          "Pide que se indique el inmueble, la instalación revisada y los equipos afectados con su modelo o descripción, unidades, precio de material y mano de obra. Conviene separar los trabajos de seguridad, diagnóstico y reparación definitiva, y distinguir lo que se conserva de lo que se propone sustituir.",
+          "Un presupuesto técnico puede incluir las comprobaciones realizadas y los daños observados, sin atribuir causas que no se hayan podido confirmar. La decisión sobre cobertura e indemnización corresponde a la aseguradora o al organismo competente; el informe técnico no garantiza que el siniestro esté cubierto."
+        ]
+      },
+      {
+        "id": "comunidad",
+        "heading": "Si la avería afecta a una comunidad de propietarios",
+        "paragraphs": [
+          "El presidente o administrador puede centralizar el aviso indicando el portal, los servicios afectados, el acceso a la cubierta o cuarto técnico y quién autoriza la visita. Si varias viviendas perdieron señal a la vez, no hace falta gestionar partes independientes antes de comprobar la instalación compartida.",
+          "Tras una intervención, interesa dejar constancia de qué equipos se repararon o cambiaron y qué funciones recuperaron. Además de facilitar la comunicación con la comunidad, los datos permiten comparar el estado de la instalación con cualquier incidencia posterior."
+        ]
+      }
+    ],
+    "intake": [
+      "Municipio, dirección del inmueble y fecha aproximada en que apareció el fallo.",
+      "Qué equipos o servicios dejaron de funcionar y si hay indicios visibles de agua, viento o daños eléctricos.",
+      "Fotos tomadas desde un lugar seguro y, si está disponible, indicación de la aseguradora sobre la documentación necesaria."
+    ],
+    "budget": "Solicita una valoración que distinga daños observados, comprobaciones, cantidades y equipos propuestos. Concreta el desplazamiento, las medidas de seguridad, mano de obra, material e impuestos. Si hay actuaciones urgentes y otras pendientes de autorización, identifícalas por separado.",
+    "faq": [
+      [
+        "¿Hay que esperar al perito para recuperar la televisión o el portero?",
+        "Consulta con tu aseguradora para saber qué autorización y documentación necesita. Ante un riesgo inmediato, prioriza la seguridad; conserva el presupuesto, fotos y facturas de cualquier actuación urgente."
+      ],
+      [
+        "¿Se puede sustituir solo la central dañada por agua?",
+        "Depende del diagnóstico. Hay que identificar qué equipos resultaron afectados y qué elementos de la instalación siguen siendo aprovechables. No se propone sustituir todo el sistema únicamente por la presencia de agua."
+      ],
+      [
+        "¿Con un presupuesto del antenista ya está garantizada la cobertura del seguro?",
+        "No. Un presupuesto aporta información técnica y económica. La valoración de la causa y las condiciones de la póliza corresponde a la aseguradora o al perito, según el caso."
+      ]
+    ],
+    "related": [
+      "antenas-colectivas",
+      "amplificadores-antena",
+      "averias-electricas",
+      "videoporteros"
+    ],
+    "sources": [
+      [
+        "Consorcio de Compensación de Seguros: documentación para solicitar indemnización por riesgos extraordinarios",
+        "https://www.consorseguros.es/ambitos-de-actividad/seguros-de-riesgos-extraordinarios/solicitud-de-indemnizacion"
+      ]
     ]
   }
 ]

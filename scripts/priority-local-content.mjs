@@ -31,12 +31,14 @@ export function getPriorityLocalContent(route) {
     ...entry,
     intro:localText(entry.intro,entry),
     lead:localText(entry.lead,entry),
-    cards:entry.cards.map(card=>({...card,text:localText(card.text,entry)}))
+    cards:entry.cards.map(card=>({...card,text:localText(card.text,entry)})),
+    ...(entry.special ? {special:{...entry.special,paragraphs:entry.special.paragraphs.map(text=>localText(text,entry))}} : {})
   };
 }
 
 export function renderPriorityLocalContent(route) {
   const entry = getPriorityLocalContent(route);
   if (!entry) return '';
-  return `<section class="priority-local-section" id="ayuda-local"><div class="wrap"><div class="priority-local-heading"><span class="eyebrow">Instalación y reparación</span><h2>${esc(entry.heading)}</h2><p>${esc(entry.lead)}</p></div><div class="priority-local-grid">${entry.cards.map(card=>`<article class="priority-local-card"><h3>${esc(card.heading)}</h3><p>${esc(card.text)}</p></article>`).join('')}</div><div class="priority-local-preparation"><h3>Ten estos datos a mano</h3><ul>${entry.preparation.map(item=>`<li>${esc(item)}</li>`).join('')}</ul></div><nav class="priority-local-links" aria-label="Información para instalar o reparar">${entry.links.map(link=>`<a href="${esc(link.href)}">${esc(link.label)} <span aria-hidden="true">→</span></a>`).join('')}<a href="#contacto">Consultar este servicio <span aria-hidden="true">→</span></a></nav></div></section>`;
+  const special=entry.special? `<aside class="priority-local-extra" id="${esc(entry.special.id)}" aria-labelledby="${esc(entry.special.id)}-title"><span class="eyebrow">Una duda de la zona</span><h3 id="${esc(entry.special.id)}-title">${esc(entry.special.heading)}</h3>${entry.special.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}<div class="priority-local-links">${entry.special.links.map(link=>`<a href="${esc(link.href)}">${esc(link.label)} <span aria-hidden="true">→</span></a>`).join('')}</div></aside>`:'';
+  return `<section class="priority-local-section" id="ayuda-local"><div class="wrap"><div class="priority-local-heading"><span class="eyebrow">Instalación y reparación</span><h2>${esc(entry.heading)}</h2><p>${esc(entry.lead)}</p></div><div class="priority-local-grid">${entry.cards.map(card=>`<article class="priority-local-card"><h3>${esc(card.heading)}</h3><p>${esc(card.text)}</p></article>`).join('')}</div>${special}<div class="priority-local-preparation"><h3>Ten estos datos a mano</h3><ul>${entry.preparation.map(item=>`<li>${esc(item)}</li>`).join('')}</ul></div><nav class="priority-local-links" aria-label="Información para instalar o reparar">${entry.links.map(link=>`<a href="${esc(link.href)}">${esc(link.label)} <span aria-hidden="true">→</span></a>`).join('')}<a href="#contacto">Consultar este servicio <span aria-hidden="true">→</span></a></nav></div></section>`;
 }
