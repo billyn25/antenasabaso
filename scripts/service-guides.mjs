@@ -2,7 +2,7 @@
 import {createHash} from 'node:crypto';
 import guides from '../content/service-guides.json' with {type:'json'};
 export {guides};
-export const GUIDE_VERSION='abaso-servicios-v1';
+export const GUIDE_VERSION='abaso-servicios-v2';
 export const GUIDE_INDEX='/servicios/';
 export const guideRoute=g=>`${GUIDE_INDEX}${g.slug}/`;
 export const extraRoutes=[GUIDE_INDEX,...guides.map(guideRoute)];
@@ -44,7 +44,7 @@ export function renderGuide(g,app){
 export function renderGuideIndex(app){
  const title=`Antenas, electricidad y control de accesos | ${app.phone}`;
  const description=`Antenas, porteros y videoporteros, averías eléctricas y controles de acceso RFID y MIFARE para viviendas y comunidades. Antenas Abaso: ${app.phone}.`;
- const cards=guides.map(g=>`<article><h2><a href="${guideRoute(g)}">${esc(g.name)}</a></h2><p>${esc(g.intro)}</p><a class="abaso-guide-link" href="${guideRoute(g)}">Ver diagnóstico, instalación y presupuesto →</a></article>`).join('');
+ const cards=guides.map(g=>`<article><h2><a href="${guideRoute(g)}">${esc(g.name)}</a></h2><p>${esc(g.intro)}</p><ul class="abaso-guide-topics">${g.sections.map(s=>`<li><a href="${guideRoute(g)}#${s.id}">${esc(s.heading)}</a></li>`).join("")}</ul><a class="abaso-guide-link" href="${guideRoute(g)}">Ver guía completa →</a></article>`).join('');
  return `${app.head(title,description,GUIDE_INDEX,graph(title,description,GUIDE_INDEX,null,app))}<body>${app.header()}<main class="abaso-guide-page" id="contenido" data-abaso-guide="${GUIDE_VERSION}">${breadcrumbs()}<section class="abaso-guide-hero"><div class="wrap"><span class="eyebrow">Servicios técnicos</span><h1>Antenas, porteros, averías eléctricas y control de accesos</h1><p class="abaso-guide-lead">Instalación y reparación para viviendas, comercios y comunidades: televisión, comunicación con el portal, cortes de luz y accesos con llaveros. Consulta los síntomas que revisamos y cómo preparar tu aviso o presupuesto.</p></div></section><div class="wrap abaso-guide-catalogue">${cards}</div>${coverage(app)}${contact(null,app)}</main>${app.footer()}</body></html>`;
 }
 export const GUIDE_CSS=`/* Only the new guide pages and their contextual links. No masthead overrides. */
@@ -83,6 +83,9 @@ export const GUIDE_CSS=`/* Only the new guide pages and their contextual links. 
 .abaso-guide-catalogue{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-top:36px;padding-bottom:36px}
 .abaso-guide-catalogue article{min-width:0;padding:24px;border:1px solid var(--line);border-top:3px solid var(--amber);border-radius:12px}
 .abaso-guide-catalogue h2{font-size:23px;line-height:1.3;color:var(--navy);margin:0 0 14px}
+.abaso-guide-topics{padding-left:20px;margin:16px 0;color:var(--navy)}
+.abaso-guide-topics li{margin:6px 0;line-height:1.55}
+.abaso-guide-topics a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .abaso-guide-catalogue .abaso-guide-link{display:block;min-height:44px;padding:10px 0;color:var(--blue);font-weight:750}
 .abaso-guide-page a:focus-visible,.abaso-guide-entry a:focus-visible,.abaso-guide-link:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:900px){.abaso-guide-layout{grid-template-columns:minmax(0,1fr);gap:12px}.abaso-guide-aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.abaso-guide-aside>figure{display:none}.abaso-guide-links{grid-template-columns:repeat(2,minmax(0,1fr))}}

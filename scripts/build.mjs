@@ -26,7 +26,9 @@ const editorialUpdatedRoutes = new Set([
   '/servicios/averias-electricas/', '/servicios/danos-antena-portero-seguro/',
   '/gipuzkoa/irun/', ...provinces.map(p=>`/${p.slug}/`)
 ]);
+const guideUpdatedRoutes = new Set(["/", "/servicios/", "/servicios/reparacion-antenas-tdt/", "/servicios/antenas-colectivas/", "/servicios/amplificadores-antena/", "/servicios/antenas-parabolicas/", "/servicios/videoporteros/"]);
 function pageLastmod(route){
+  if(guideUpdatedRoutes.has(route)) return "2026-12-10";
   if(editorialUpdatedRoutes.has(route)) return EDITORIAL_UPDATE_ON;
   if(['/','/servicios/','/servicios/antenas-colectivas/','/servicios/videoporteros/'].includes(route)||provinces.some(p=>route.startsWith(`/${p.slug}/`))) return CONTENT_UPDATED_ON;
   return '';
@@ -282,7 +284,7 @@ function brand(){
   return `<a class="brand" href="/" aria-label="Antenas Abaso, inicio"><span class="brand-mark brand-mark-abaso" aria-hidden="true">${brandSvg}</span><span class="brand-copy"><b>ANTENAS</b><strong>ABASO</strong></span></a>`;
 }
 function header(contactHref='#contacto'){
-  return `<a class="skip" href="#contenido">Saltar al contenido</a><div class="topbar"><div class="wrap topbar-inner"><span>Servicio técnico de antenas y porteros</span><div><strong>Urgencias 24h</strong></div></div></div><header class="site-header"><div class="wrap header-inner">${brand()}<button class="menu-toggle" data-menu-toggle type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Abrir menú"><span aria-hidden="true">☰</span><span>Menú</span></button><nav class="main-nav" id="site-navigation" aria-label="Navegación principal"><a href="/#servicios">Servicios</a><a href="/#municipios">Municipios</a><a href="/#confianza">Confianza</a><a href="${contactHref}">Contacto</a></nav><a class="header-phone" href="${tel()}"><small>Llámanos ahora</small><strong>${PHONE}</strong></a></div></header>`;
+  return `<a class="skip" href="#contenido">Saltar al contenido</a><div class="topbar"><div class="wrap topbar-inner"><span>Servicio técnico de antenas y porteros</span><div><strong>Urgencias 24h</strong></div></div></div><header class="site-header"><div class="wrap header-inner">${brand()}<button class="menu-toggle" data-menu-toggle type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Abrir menú"><span aria-hidden="true">☰</span><span>Menú</span></button><nav class="main-nav" id="site-navigation" aria-label="Navegación principal"><a href="/#servicios">Servicios</a><a href="/servicios/">Guías técnicas</a><a href="/#municipios">Municipios</a><a href="/#confianza">Confianza</a><a href="${contactHref}">Contacto</a></nav><a class="header-phone" href="${tel()}"><small>Llámanos ahora</small><strong>${PHONE}</strong></a></div></header>`;
 }
 
 function localTrustStrip(town){

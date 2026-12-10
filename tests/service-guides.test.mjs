@@ -22,3 +22,19 @@ test('new Abaso content is distinct and linked from existing services',()=>{
  assert(electricity.sections.some(s=>s.id==='tras-apagon'));
  assert(electricity.related.includes(damages.slug));
 });
+
+test('technical catalogue expands existing routes with distinct topic anchors',()=>{
+ const expected={
+  'antenas-colectivas':['torretas','centrales-programables'],
+  'amplificadores-antena':['coaxial-humedad'],
+  'reparacion-antenas-tdt':['pixelacion-canales'],
+  'antenas-parabolicas':['canales-internacionales','tdt-rural'],
+  'videoporteros':['dos-hilos-ip','estrella-cascada','llamada-movil']
+ };
+ for(const [slug,ids] of Object.entries(expected)){
+  const sections=guides.find(g=>g.slug===slug).sections;
+  assert.equal(new Set(sections.map(s=>s.id)).size,sections.length);
+  for(const id of ids)assert(sections.some(s=>s.id===id&&s.paragraphs.length>=2));
+ }
+ assert.equal(extraRoutes.length,10);
+});

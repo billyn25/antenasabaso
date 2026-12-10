@@ -9,6 +9,9 @@ const towns=JSON.parse(fs.readFileSync(root+'/local-pages-manifest.json'));
 const htmlFor=route=>fs.readFileSync(path.join(root,route.slice(1),'index.html'),'utf8');
 const hrefs=h=>[...h.matchAll(/href="([^"]+)"/g)].map(m=>m[1].replaceAll('&amp;','&'));
 assert.equal(guides.length,9);assert.equal(new Set(extraRoutes).size,10);assert.equal(build.htmlCount,1648);
+const index=htmlFor("/servicios/");
+assert(htmlFor("/").includes('href="/servicios/">Guías técnicas'));
+for(const g of guides) for(const section of g.sections) assert(hrefs(index).includes(guideRoute(g)+"#"+section.id),section.id);
 const report={domain:base,mode:build.mode,checkedAt:new Date().toISOString(),guides:[],towns:towns.length,townGuideLinks:0,allPagesAtMostTwoClicks:true,ok:false};
 for(const g of guides){
  const h=htmlFor(guideRoute(g));assert(h.includes('<h1>'+g.name+'</h1>'));
