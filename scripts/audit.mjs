@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import services from '../content/services.json' with { type: 'json' };
 import {nearestTowns} from './local-reception.mjs';
+import {isCentral,centralEditorial,centralMeta} from './central-towns.mjs';
 import {extraRoutes} from './service-guides.mjs';
 import {getPriorityLocalContent} from './priority-local-content.mjs';
 import { provinces, totalTowns } from '../content/municipios.mjs';
@@ -25,7 +26,7 @@ const htmlByFile=new Map(htmlFiles.map(f=>[path.relative(ROOT,f).split(path.sep)
 const manifestFile=path.join(ROOT,'local-pages-manifest.json');
 if(!fs.existsSync(manifestFile)) errors.push('Falta local-pages-manifest.json');
 const manifest=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile,'utf8')):[];
-const expectedCounts={bizkaia:113,gipuzkoa:88,alava:51,burgos:371,cantabria:102,palencia:191,leon:211,navarra:272,valladolid:225};
+const expectedCounts={madrid:71,toledo:54,guadalajara:55,bizkaia:113,gipuzkoa:88,alava:51,burgos:371,cantabria:102,palencia:191,leon:211,navarra:272,valladolid:225};
 const legalRoutes=new Set(['/aviso-legal/','/privacidad/','/cookies/']);
 const expectedTownTotal=Object.values(expectedCounts).reduce((sum,n)=>sum+n,0);
 if(totalTowns!==expectedTownTotal||manifest.length!==expectedTownTotal) errors.push(`Inventario alterado: esperado=${expectedTownTotal}, dataset=${totalTowns}, manifiesto=${manifest.length}`);
@@ -87,12 +88,14 @@ for(const [rel,html] of htmlByFile){
     if(titleMatches.length!==1||descMatches.length!==1||canonMatches.length!==1) errors.push(`${rel}: title/description/canonical ausente o duplicado`);
     if(canonical!==current.href) errors.push(`${rel}: canonical no coincide con su URL: ${canonical}`);
     const isLegal=legalRoutes.has(route);
-    if(!isLegal&&!title.includes(PHONE)) errors.push(`${rel}: title sin teléfono íntegro`);
+    const pagePhone=isCentral(route.split('/')[1])?'614 78 99 45':PHONE;
+    const isNewGuide=['/servicios/instalacion-camaras-seguridad/','/servicios/camaras-fincas-sin-luz/','/servicios/instalacion-starlink/'].includes(route);
+    if(!isLegal&&!isNewGuide&&!title.includes(pagePhone)) errors.push(`${rel}: title sin teléfono íntegro`);
     if(title.length>70) errors.push(`${rel}: revisar longitud editorial del title (${title.length})`);
     // Rango editorial del proyecto, no supuesto límite ni garantía de snippet de Google.
     if(description.length<105||description.length>180) errors.push(`${rel}: descripción fuera del rango editorial (${description.length})`);
-    if(!isLegal&&!description.includes(PHONE)) errors.push(`${rel}: descripción sin teléfono`);
-    if(!isLegal&&description.indexOf(PHONE)>165) errors.push(`${rel}: teléfono ausente o fuera de la descripción`);
+    if(!isLegal&&!isNewGuide&&!description.includes(pagePhone)) errors.push(`${rel}: descripción sin teléfono`);
+    if(!isLegal&&!isNewGuide&&description.indexOf(pagePhone)>165) errors.push(`${rel}: teléfono ausente o fuera de la descripción`);
     for(const [set,value,label] of [[titles,title,'title'],[metas,description,'description'],[canonicals,canonical,'canonical']]){
       if(set.has(value)) errors.push(`${rel}: ${label} duplicado`);
       set.add(value);
@@ -149,6 +152,25 @@ for(const page of manifest){
   const meta=metadata.find(m=>m.path===page.path);
   if(!meta?.title.includes(displayName)||!meta.description.startsWith(`Antenista en ${displayName}, ${page.province}.`)) errors.push(`${page.path}: metadatos sin localidad real`);
   if(!html.includes(`<h1>Antenista en ${displayName}, ${page.province}</h1>`)) errors.push(`${page.path}: H1 local incorrecto`);
+  if(isCentral(page.provinceSlug)){
+    const entry=centralEditorial(page.provinceSlug,page.name), data=centralMeta(page.provinceSlug,page.name);
+    const main=html.match(/<main class="local-page central-local-page"[^>]*>([\s\S]*?)<\/main>/)?.[1]||'';
+    if(!entry||!data||!main.includes(entry.heading)||!main.includes('Desplazamiento desde San Sebastián de los Reyes'))errors.push(page.path+': falta guía propia o distancia');
+    if(!Number.isFinite(data?.roadKm)||!Number.isFinite(data?.roadMinutes))errors.push(page.path+': falta ruta real');
+    if(!main.includes('href="tel:+34614789945"')||!main.includes('https://wa.me/34614789945')||main.includes('tel:+34670042626')||main.includes('wa.me/34670042626'))errors.push(page.path+': contacto central incorrecto');
+    if(!main.includes('id="frecuencias-tdt"')||!main.includes('class="tdt-table"')||!main.includes('name="province" value="'+page.province+'"'))errors.push(page.path+': falta frecuencia o provincia del formulario');
+    for(const href of ['/servicios/instalacion-camaras-seguridad/','/servicios/camaras-fincas-sin-luz/','/servicios/instalacion-starlink/','/servicios/averias-electricas/'])if(!main.includes(href))errors.push(page.path+': guía no accesible '+href);
+    const relatedBlock=main.match(/<div class="related-grid">([\s\S]*?)<\/div>/)?.[1]||'';
+    const relatedLinks=[...relatedBlock.matchAll(/href="([^"]+)"/g)].map(m=>m[1]);
+    const expectedNearby=nearestTowns(page.provinceSlug,page.name).map(x=>x.path);
+    if(JSON.stringify(relatedLinks)!==JSON.stringify(expectedNearby))errors.push(page.path+': cercanos incorrectos');
+    const dialog=html.match(/<dialog id="abaso-contact-dialog"[^>]*>([\s\S]*?)<\/dialog>/)?.[1]||'';
+    if(!dialog.includes('href="tel:+34670042626"')||!dialog.includes('href="tel:+34614789945"')||!dialog.includes('https://wa.me/34614789945?text=')||!html.includes('data-zone-contact-open'))errors.push(page.path+': falta diálogo regional');
+    const caseBlock=main.match(/<section class="central-case"[^>]*>([\s\S]*?)<\/section>/)?.[1]||'';
+    if(!caseBlock.includes(entry.heading))errors.push(page.path+': contenido local ausente');
+    // Uniqueness of actual paragraphs is asserted separately; compare locally useful text, not repeated layout or broadcast tables.
+    continue;
+  }
   for(const service of services){
     if(!html.includes(`<h3>${service.name} en ${displayName}</h3>`)) errors.push(`${page.path}: falta servicio local ${service.name}`);
     const card=html.match(new RegExp(`<article[^>]+id="servicio-${service.id}"[^>]*>([\\s\\S]*?)<\\/article>`))?.[1]||'';
@@ -215,9 +237,14 @@ for(const page of manifest){
   for(const option of ['Resintonización TDT y UHD','Montaje de TV en pared','Montaje de proyector y pantalla','Cableado HDMI y audiovisual','Configuración de receptor TDT/SAT']) if(!localBudget.includes(option)) errors.push(`${page.path}: formulario local sin servicio auxiliar ${option}`);
   if(!localContent&&(!intentBlock.includes(`Qué podemos revisar en ${displayName}`)||!faqBlock.includes(displayName))) errors.push(`${page.path}: bloque práctico/FAQ sin localidad real`);
   if(html.includes('<small>Bizkaia, Gipuzkoa y Álava</small>')) errors.push(`${page.path}: logo con subtítulo retirado`);
-  const bar=html.match(/<div class="mobile-bar">([\s\S]*?)<\/div>/)?.[1]||'';
-  const barHref=decode(bar.match(/href="(https:\/\/wa\.me[^"]+)"/)?.[1]||'');
-  if(!barHref||![page.name,displayName].some(name=>new URL(barHref).searchParams.get('text')?.includes(name))) errors.push(`${page.path}: WhatsApp móvil pierde localidad`);
+  const bar=html.match(/<div class="mobile-bar zone-contact-bar">([\s\S]*?)<\/div>/)?.[1]||'';
+  const dialog=html.match(/<dialog id="abaso-contact-dialog"[^>]*>([\s\S]*?)<\/dialog>/)?.[1]||'';
+  const currentZone=['madrid','toledo','guadalajara'].includes(page.provinceSlug)?'central':'north';
+  const currentDigits=currentZone==='central'?'34614789945':'34670042626';
+  const dialogHrefs=[...dialog.matchAll(/href="(https:\/\/wa\.me[^"]+)"/g)].map(x=>new URL(decode(x[1])));
+  if(!bar.includes('href="#abaso-contactos"')||!bar.includes('data-zone-contact-open')||!html.includes('id="abaso-contactos"')||
+    !dialogHrefs.some(url=>url.pathname==='/'+currentDigits&&[page.name,displayName].some(name=>url.searchParams.get('text')?.includes(name)))||
+    ![...['34670042626','34614789945']].every(d=>dialog.includes('href="tel:+'+d+'"')&&dialogHrefs.some(url=>url.pathname==='/'+d))) errors.push(`${page.path}: contacto móvil regional incompleto o sin localidad`);
   const mainBlock=html.match(/<main class="local-page"[^>]*>([\s\S]*?)<\/main>/)?.[1]||'';
   let normalized=stripText(mainBlock);
   for(const value of [page.name,displayName,page.province,comarca,PHONE].filter(Boolean)) normalized=normalized.replaceAll(String(value).toLowerCase(),'{local}');
@@ -315,9 +342,9 @@ if(!workflow||!workflow.includes('Diagnóstico antes de cambiar equipos')||!work
 const brandSections=[...home.matchAll(/<section class="abaso-brands" id="marcas"[^>]*>([\s\S]*?)<\/section>/g)];
 if(brandSections.length!==1) errors.push('Portada: sección de marcas ausente o duplicada');
 const brandSection=brandSections[0]?.[1]||'';
-const expectedBrands={antenas:['Televés','Alcad','Ikusi','Fagor','Rover','EK','FTE Maximal','Fringe'],porteros:['Fermax','Tegui','Golmar','Comelit','Bticino','Legrand','Fringe','Galak']};
+const expectedBrands={antenas:['Televés','Alcad','Ikusi','Fagor','Rover','EK','FTE Maximal','Fringe'],porteros:['Fermax','Tegui','Golmar','Comelit','Bticino','Legrand','Fringe','Galak'],camaras:['Hikvision','Dahua','Nivian','Uniview','EZVIZ']};
 const brandFamilies=[...brandSection.matchAll(/<article class="abaso-brand-family" data-brand-family="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
-if(brandFamilies.length!==2) errors.push('Marcas: faltan familias');
+if(brandFamilies.length!==3) errors.push('Marcas: faltan familias');
 const foundFamilies=new Set();
 for(const [,family,block] of brandFamilies){
   if(!expectedBrands[family]||foundFamilies.has(family)){errors.push(`Marcas: familia incorrecta ${family}`);continue;}
@@ -435,7 +462,7 @@ if(!fs.existsSync(siteJsFile)) errors.push('Falta site.js');
 else{
   const js=fs.readFileSync(siteJsFile,'utf8');
   if(!js.includes('antenas-abaso-cookie-info-v1')||!js.includes('data-cookie-dismiss')) errors.push('site.js: gestión del aviso de cookies incompleta');
-  if(!js.includes('data-budget-form')||!js.includes('wa.me/34670042626')) errors.push('site.js: formulario de presupuesto WhatsApp incompleto');
+  if(!js.includes('data-budget-form')||!js.includes('34670042626')||!js.includes('34614789945')) errors.push('site.js: formulario de presupuesto WhatsApp incompleto');
 }
 
 if(warnings.length){

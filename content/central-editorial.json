@@ -1,0 +1,1802 @@
+[
+  {
+    "province": "madrid",
+    "municipality": "Madrid",
+    "heading": "Renovar el videoportero de un edificio habitado",
+    "paragraphs": [
+      "Si se quiere sustituir un portero de audio sin dejar incomunicadas varias viviendas, interesa preparar de antemano la coordinación de los accesos y la puesta en servicio. En un edificio con varios portales hay que identificar también las placas secundarias y las llamadas a conserjería, si existen.",
+      "Una oferta útil distingue los monitores incluidos, los recambios, las modificaciones de cableado y las comprobaciones en cada terminal; consulta la compatibilidad antes de comprar un monitor individual."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Alcobendas",
+    "heading": "Cámaras en viviendas con zonas compartidas",
+    "paragraphs": [
+      "Para proteger un acceso privado en una urbanización, conviene precisar si la instalación atenderá únicamente a la vivienda o también a zonas comunes. Una cámara de puerta no debería captar innecesariamente el recorrido de otros residentes.",
+      "Además de la resolución, compara calidad con contraluz, avisos de movimiento y facilidad de consultar grabaciones. La comunidad debe decidir el alcance de un sistema colectivo y quién estará autorizado a ver las imágenes."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "San Sebastián de los Reyes",
+    "heading": "Se ha cortado la luz y la televisión sigue sin volver",
+    "paragraphs": [
+      "En una vivienda o un comercio puede restablecerse el suministro general sin que se recupere un equipo de antena, un router o un alimentador de portero. Indica cuáles conservan alimentación y si el fallo apareció a la vez que el apagón.",
+      "El diagnóstico separa la avería del cuadro o circuito de los equipos que han quedado afectados. No es necesario contratar por separado una antena nueva y una revisión eléctrica antes de comprobar las causas."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Tres Cantos",
+    "heading": "Instalación de cámaras en garajes comunitarios",
+    "paragraphs": [
+      "En un garaje con rampas, puerta exterior y alumbrado automático, cada zona tiene contrastes de luz distintos. Conviene precisar si se pretende documentar incidencias en los accesos o proteger zonas concretas autorizadas por la comunidad.",
+      "El presupuesto puede incorporar grabación local, alimentación y conectividad. Pide que se defina qué ocurre si se corta internet, además de las condiciones de custodia y acceso a las grabaciones."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Colmenar Viejo",
+    "heading": "Conexión a internet cuando la fibra no llega a la vivienda",
+    "paragraphs": [
+      "En una casa situada fuera de una zona de cobertura de fibra, antes de optar por Starlink se comparan opciones de conectividad y disponibilidad del servicio en la propia dirección. La situación del tejado, árboles y obstáculos puede influir en el funcionamiento.",
+      "El recorrido del cable desde la antena hasta un punto con alimentación y el reparto de wifi dentro de la casa forman parte de la planificación. La cuota del servicio se diferencia de la instalación y los materiales."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Algete",
+    "heading": "Cámaras para una parcela con suministro intermitente",
+    "paragraphs": [
+      "Si se pide videovigilancia para una parcela donde se desconecta habitualmente la electricidad, especifica cuánto tiempo permanece sin corriente y si hay conexión de datos disponible. Una cámara convencional necesita energía y las alertas remotas requieren una red operativa.",
+      "Existen modelos autónomos con batería o alimentación solar, pero su autonomía depende del uso y la exposición. Se valora el equipo adecuado, la grabación y el mantenimiento según las condiciones reales."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Cobeña",
+    "heading": "El telefonillo recibe llamadas pero no suena",
+    "paragraphs": [
+      "Si el vecino puede abrir físicamente la puerta desde el terminal pero no oye el aviso, el problema no es necesariamente de la cerradura. Aclara si recibe llamadas desde una segunda entrada, si aparece algún indicador y qué marca se ve en el terminal.",
+      "Una revisión distingue el problema de llamada del cuadro general y de la unidad particular. Un recambio aparentemente idéntico puede no funcionar con el sistema instalado."
+    ],
+    "service": "porteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Daganzo de Arriba",
+    "heading": "Una televisión se pixela y otra no",
+    "paragraphs": [
+      "En una vivienda con varias tomas, una avería en el recorrido final puede producir cortes solamente en una habitación. Anota si son las mismas cadenas las que se pierden en cada televisor y si empezó después de mover muebles, cambiar un cable o hacer una obra.",
+      "La medición permite comparar la calidad de entrada y salida de la distribución sin culpar automáticamente a la antena exterior. La reparación puede limitarse a una toma o conexión."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Ajalvir",
+    "heading": "El automático cae al poner maquinaria doméstica o de taller",
+    "paragraphs": [
+      "Si al utilizar una máquina, horno u otro aparato deja de haber corriente en un circuito, identifica qué protección ha actuado sin abrir el cuadro. El aparato puede ser el origen, pero también puede existir un defecto en el circuito o en las conexiones.",
+      "No conviene subir la potencia de una protección para que deje de saltar. La comprobación profesional debe determinar primero el motivo y si el elemento propuesto cumple los requisitos de la instalación."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Paracuellos de Jarama",
+    "heading": "Internet en una vivienda con varias plantas",
+    "paragraphs": [
+      "Si la finalidad de instalar conexión satelital es teletrabajar desde una estancia alejada del router, conviene diferenciar señal de internet y cobertura wifi dentro de casa. Un buen enlace exterior puede seguir dejando habitaciones con mala señal interior.",
+      "La oferta de instalación puede prever la ubicación de router y puntos de acceso sin asegurar velocidades antes de medir. El cliente puede decidir qué zonas deben funcionar por wifi y cuáles necesitan una conexión por cable."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Alcalá de Henares",
+    "heading": "Cabecera colectiva con fallos en grupos de canales",
+    "paragraphs": [
+      "Si en un bloque hay vecinos que conservan algunas cadenas mientras otras se han perdido, reúne las incidencias de varias plantas. La información permite comprobar si la degradación nace en la recepción, en módulos de cabecera o en puntos de la distribución.",
+      "Pide identificar la central o los módulos actuales y las pruebas previstas tras el ajuste. No todas las cabeceras necesitan sustituirse para recuperar una emisión concreta."
+    ],
+    "service": "amplificacion"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Torrejón de Ardoz",
+    "heading": "La imagen del portal es correcta pero no se escucha al visitante",
+    "paragraphs": [
+      "En una comunidad que dispone de videoportero, la comunicación de voz, la imagen y la apertura pueden averiarse de forma independiente. Es útil saber si el problema aparece en todas las llamadas o únicamente desde uno de los accesos.",
+      "Antes de modificar la placa completa, se revisa la compatibilidad de sus componentes y el alcance del fallo. Si la renovación es necesaria, se acuerdan las funciones que deben conservarse."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Coslada",
+    "heading": "Grabación local para una vivienda con internet inestable",
+    "paragraphs": [
+      "Que el móvil deje de mostrar una cámara no significa siempre que se haya perdido la grabación. Según el equipo, puede almacenarse localmente en una tarjeta o un grabador aunque falle la conexión externa.",
+      "Al pedir presupuesto, especifica cuánto tiempo de grabación quieres conservar, qué equipos deben seguir funcionando si falla internet y quién necesita acceso a la cuenta. No hace falta entregar contraseñas por WhatsApp."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "San Fernando de Henares",
+    "heading": "Cuando salta el diferencial al llover",
+    "paragraphs": [
+      "Los fallos que aparecen con humedad pueden afectar a luminarias, enchufes exteriores u otros circuitos, pero no siempre proceden del mismo punto. Comunica la zona donde se ha notado el problema y si reaparece en época seca.",
+      "Si hay una caja mojada, olor a quemado o chispas, evita manipularla. La revisión busca localizar el aislamiento defectuoso o la conexión deteriorada en vez de anular la protección."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Rivas-Vaciamadrid",
+    "heading": "Control de un acceso con iluminación nocturna",
+    "paragraphs": [
+      "Para una vivienda con jardín o acceso exterior, especifica si el problema que quieres resolver es saber cuándo llega alguien, visualizar una incidencia o disponer de grabación. Las prestaciones útiles cambian según la luz disponible y el ángulo de visión.",
+      "El técnico debe valorar el modelo y su protección ambiental, evitando captar innecesariamente viviendas vecinas o zonas no autorizadas. También conviene acordar si las alertas se revisarán en un móvil o en un grabador."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Arganda del Rey",
+    "heading": "Conectar una oficina o almacén con internet satelital",
+    "paragraphs": [
+      "Si la conexión se usa para gestionar pedidos, llamadas o trabajo remoto, interesa identificar los equipos que dependen de internet y el horario en que no pueden quedar sin servicio. La antena satelital es una opción, no una garantía de continuidad absoluta.",
+      "Aclara si el objetivo es una única estancia o repartir red a un espacio amplio. Una instalación ordenada separa costes de montaje, red interior y servicio contratado, así como cualquier respaldo que realmente se necesite."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Chinchón",
+    "heading": "Vigilar una casa con patio sin comprometer su privacidad",
+    "paragraphs": [
+      "En una vivienda con patio interior, determinar qué superficie pertenece al propietario y por dónde transitan otras personas evita plantear una solución innecesariamente invasiva. A veces basta con cubrir una zona propia y recibir avisos relevantes.",
+      "La propuesta distingue equipo exterior resistente a las condiciones previstas, red y almacenamiento. Antes de perforar una fachada o cambiar instalaciones de un inmueble con restricciones, hay que comprobar los permisos pertinentes."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Aranjuez",
+    "heading": "Recepción de TV en una vivienda con antena antigua",
+    "paragraphs": [
+      "Si se han sustituido televisores pero se mantienen antena y cableado de varios años, compara qué cadenas funcionan y si aparecen cortes en más de una toma. Un televisor compatible no corrige por sí solo pérdidas de señal en la instalación.",
+      "El técnico puede distinguir entre un problema de receptor, cable coaxial o equipo de amplificación midiendo en varios puntos. Si propone cambiar piezas, debe quedar claro por qué no basta un ajuste."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Valdemoro",
+    "heading": "Ampliar el videoportero a una segunda habitación",
+    "paragraphs": [
+      "Antes de añadir un monitor cerca de otra estancia, identifica si la instalación colectiva permite más de un terminal por vivienda y qué referencias son compatibles. No todos los sistemas aceptan equipos de la misma marca intercambiables entre familias.",
+      "En el presupuesto puede separarse un segundo monitor del eventual cableado adicional. Deben comprobarse las llamadas y la apertura desde todos los terminales incluidos."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Pinto",
+    "heading": "Se corta una parte de la casa pero otra conserva luz",
+    "paragraphs": [
+      "Cuando algunas habitaciones siguen funcionando, apunta si los enchufes, el alumbrado o ambos han quedado afectados. Esa descripción es más útil que decir que ha fallado toda la casa, porque permite centrar la revisión en el circuito correspondiente.",
+      "Un magnetotérmico o diferencial puede haber actuado por una anomalía aguas abajo. No debe reemplazarse solo porque haya saltado: el técnico debe comprobar su estado y la causa."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Getafe",
+    "heading": "Videovigilancia para un local con cierre al público",
+    "paragraphs": [
+      "Si necesitas registrar incidencias durante el horario de cierre, concreta las zonas de propiedad del local que se quieren proteger y las necesidades de consulta de grabaciones. El sistema deberá adaptarse a la iluminación y las instalaciones disponibles.",
+      "Se diferencia una cámara independiente de una solución centralizada con grabador. En un local también debe contemplarse la información a las personas afectadas y limitar el acceso a los registros."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Leganés",
+    "heading": "Portero de varios portales que falla solo en una entrada",
+    "paragraphs": [
+      "En un edificio con entradas diferenciadas puede ocurrir que la placa del garaje continúe operativa mientras falla la del portal principal. Anota desde qué entrada se ha probado y si los vecinos pueden abrir desde el interior.",
+      "Una descripción precisa facilita verificar la placa, alimentación o comunicación del tramo afectado, sin sustituir por anticipado terminales que sí funcionan. La comunidad puede acordar una intervención puntual o una renovación según el diagnóstico."
+    ],
+    "service": "porteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Fuenlabrada",
+    "heading": "Avería de enchufes sin pérdida del alumbrado",
+    "paragraphs": [
+      "Si las luces funcionan pero determinados enchufes no, indica en qué estancias y qué cargas estaban conectadas cuando empezó el fallo. También es importante informar de reparaciones u obras recientes, sin confundir coincidencia con causa.",
+      "El técnico puede comprobar el circuito afectado y sus protecciones. La valoración debe distinguir un único mecanismo averiado de una conexión defectuosa o problema común al circuito."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Móstoles",
+    "heading": "Cambio de televisor sin recuperar todos los canales",
+    "paragraphs": [
+      "Un cambio de equipo puede dejar una lista de canales incompleta si la búsqueda se realizó mientras la señal llegaba mal. Antes de repetir la sintonización continuamente, anota qué grupos se conservan y si otro televisor recibe esas cadenas.",
+      "Si es necesario revisar la toma o la cabecera, la comprobación debe centrarse en la calidad real y el recorrido. La búsqueda automática será útil cuando exista una recepción suficiente."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Alcorcón",
+    "heading": "Sustituir una placa exterior sin perder funciones",
+    "paragraphs": [
+      "En una comunidad puede ser necesario renovar una placa desgastada y conservar las llamadas a los terminales existentes. Antes de elegir una alternativa, conviene conocer la cantidad de viviendas, las unidades adicionales y las funciones de acceso que se usan.",
+      "El presupuesto debe identificar la adaptación física y eléctrica, posibles nuevos equipos y pruebas de llamada, apertura e imagen. Si no es compatible, conviene justificar qué elementos requieren renovación."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Las Rozas de Madrid",
+    "heading": "Cámaras para una casa con varias zonas exteriores",
+    "paragraphs": [
+      "Antes de pedir cámaras para jardín, porche y entrada, distingue las zonas que realmente necesitan protección de aquellas en las que no quieres grabación. Así se evita sobredimensionar el número de equipos y se respetan los espacios vecinos.",
+      "Una visita permite valorar luz, conectividad y mantenimiento, además de app o almacenamiento local. Si la vivienda tiene obstáculos para cablear, se compara una solución inalámbrica compatible sin suponer que cualquier modelo funciona sin alimentación."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Majadahonda",
+    "heading": "Notificaciones de movimiento que llegan en exceso",
+    "paragraphs": [
+      "Si tu sistema avisa continuamente de cambios de luz o movimiento irrelevante, no es obligatorio sustituir todas las cámaras. Algunos modelos incluyen análisis de eventos o ajustes de avisos que permiten adaptar las notificaciones al uso del propietario.",
+      "Antes de presupuestar, interesa precisar el modelo, cuándo empezó el problema y qué grabación se quiere conservar. La configuración no debe alterar la privacidad ni difundir imágenes ajenas."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Pozuelo de Alarcón",
+    "heading": "Conectividad de una casa y una construcción anexa",
+    "paragraphs": [
+      "Si necesitas internet en otra construcción de la misma propiedad, especifica si ya existe un paso de canalización o una red utilizable. La cobertura de un router dentro de la vivienda no siempre llega a un edificio separado.",
+      "Una solución puede combinar acceso principal y distribución interior, según distancias y obstáculos. La propuesta deberá distinguir esa extensión de red de la instalación de terminal satelital."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Galapagar",
+    "heading": "Comprobación de antena tras viento y cambios de recepción",
+    "paragraphs": [
+      "Si una antena instalada en una vivienda empieza a fallar después de viento intenso, la orientación o las fijaciones merecen revisión, pero también pueden existir problemas de cableado o amplificación. No subas al tejado para comprobarlo.",
+      "Anota si se pierden todos los canales o únicamente algunos y qué otras tomas funcionan. El técnico puede evaluar el estado de soporte y señal para justificar un ajuste o recambio."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Villanueva de la Cañada",
+    "heading": "Protecciones eléctricas que actúan de forma intermitente",
+    "paragraphs": [
+      "En una vivienda donde el diferencial cae sin una causa evidente, interesa registrar a qué hora sucede y qué aparatos se estaban usando. Si ocurre únicamente cuando hay calefacción, riego o iluminación exterior, esa circunstancia orienta la comprobación sin demostrar el origen.",
+      "La intervención debe separar los defectos de instalación de los de los aparatos. No se anula una protección ni se instala una de valor mayor por comodidad."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Boadilla del Monte",
+    "heading": "Cámaras compatibles con los equipos de la casa",
+    "paragraphs": [
+      "Si ya tienes cámaras Hikvision, Dahua, Nivian, Uniview o EZVIZ, facilita el modelo y el grabador asociado antes de ampliar el sistema. Compartir marca no asegura que todos los modelos admitan las mismas funciones o aplicaciones.",
+      "Se valora si es posible conservar la grabación existente y añadir solo los equipos necesarios. El acceso remoto debe quedar asociado a cuentas autorizadas, con sus funciones y condiciones claramente explicadas."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Soto del Real",
+    "heading": "Internet en una segunda residencia con uso esporádico",
+    "paragraphs": [
+      "Si quieres conexión satelital en una vivienda que pasa temporadas cerrada, comprueba primero condiciones de contratación, cobertura real del equipo elegido y cómo se alimentará al regresar. El uso ocasional puede influir en la elección del plan.",
+      "La colocación exterior se estudia según la vista disponible del cielo, seguridad del soporte y facilidad de mantenimiento. No se presupone que una antigua parabólica de TV pueda reutilizarse para este servicio."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Toledo",
+    "heading": "Cambio de portero respetando una fachada existente",
+    "paragraphs": [
+      "En un inmueble donde no conviene ampliar el hueco de la placa, la renovación requiere comprobar dimensiones, tipo de caja y cableado. Si existen limitaciones de obra, conviene conocerlas antes de elegir el nuevo modelo.",
+      "Pide que se diferencien las adaptaciones físicas, la placa, alimentadores, monitores y pruebas. El objetivo es evitar una oferta aparentemente económica que después necesite trabajos adicionales."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Illescas",
+    "heading": "Videovigilancia para un acceso de vivienda y garaje",
+    "paragraphs": [
+      "Si quieres consultar desde el móvil quién llama o qué ocurre en una zona propia, decide si necesitas un videoportero, una cámara de vigilancia o ambas funciones. Una cámara no sustituye automáticamente al sistema de comunicación y apertura del acceso.",
+      "La planificación debe considerar el consentimiento y la captación de espacios ajenos, además de conectividad y grabación. Los equipos se seleccionan para el objetivo concreto, no por número de cámaras."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Seseña",
+    "heading": "Internet en una parcela sin acometida de fibra confirmada",
+    "paragraphs": [
+      "Antes de contratar internet satelital para una parcela, confirma si el servicio Starlink está disponible en la dirección y si existe una alimentación adecuada. Cuando tampoco hay corriente de red, disponer de una antena no resuelve por sí solo la energía que necesita el conjunto.",
+      "Se valora la ubicación, la conexión de los equipos y la distribución de wifi. El presupuesto debe distinguir materiales de instalación, equipos de datos y suministro eléctrico, si se requiere."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Yuncos",
+    "heading": "Una vivienda nueva no recibe televisión en todas las habitaciones",
+    "paragraphs": [
+      "Si la toma del salón funciona pero las de los dormitorios no, aclara si se trata de una instalación recién acabada o una ampliación. La comprobación profesional revisa las pérdidas y continuidad del recorrido antes de plantear otro sistema de captación.",
+      "Los trabajos en las tomas existentes deben incluir una verificación en las habitaciones que se quieren utilizar, sin dar por probado el conjunto porque se vea bien en un único televisor."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Numancia de la Sagra",
+    "heading": "El cuadro se queda sin corriente tras una reforma interior",
+    "paragraphs": [
+      "Si empezó una avería después de reformar una habitación o cambiar un electrodoméstico, anota la secuencia de los hechos. Es un dato para el diagnóstico, incluso si después la avería aparece en otro circuito.",
+      "Una revisión debe determinar qué elementos se han visto afectados y qué protecciones actúan. No es necesario decidir un cuadro nuevo antes de localizar y comprobar el problema."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Ugena",
+    "heading": "Cámaras para vivienda sin grabador grande",
+    "paragraphs": [
+      "Un propietario puede querer proteger únicamente un acceso sin instalar un sistema con muchos equipos. Algunas cámaras admiten almacenamiento propio y conexión a una aplicación; otras requieren grabador o servicios adicionales.",
+      "Antes de elegir un modelo, define qué necesita grabarse y cómo se consultarán los avisos, además del punto de alimentación. Una solución sencilla también debe cuidar la privacidad y la seguridad de las cuentas."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Carranque",
+    "heading": "Cámaras autónomas en una parcela de uso ocasional",
+    "paragraphs": [
+      "Si la parcela no dispone de conexión fija a internet, la videovigilancia remota depende de que exista cobertura del medio de datos compatible con el equipo, además de energía. Un dispositivo con tarjeta de datos no mejora automáticamente la cobertura disponible.",
+      "Conviene comprobar si la finalidad es recibir avisos o almacenar grabaciones prolongadas. El cálculo de autonomía de una opción solar o de batería depende de las condiciones del lugar, uso y mantenimiento."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Esquivias",
+    "heading": "Automático que actúa cuando se conecta un equipo nuevo",
+    "paragraphs": [
+      "Al instalar un aparato en una vivienda o pequeño comercio, si se dispara la protección no conviene insistir en la conexión. Informa de la potencia indicada en el aparato, de qué circuito depende y si funcionaba anteriormente con esa carga.",
+      "La revisión distingue una sobrecarga, defecto del equipo u otros problemas eléctricos. Cambiar la protección sin comprobar el resto de la instalación no constituye una reparación justificada."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Borox",
+    "heading": "Distribución de televisión en un negocio con varias pantallas",
+    "paragraphs": [
+      "Si se quiere llevar la misma señal a varias pantallas de un local, indica cuántas se usarán y si necesitan mostrar canales independientes o una fuente común. Cada objetivo requiere equipos diferentes.",
+      "La oferta debe describir el recorrido, elementos de reparto y comprobaciones en las salidas. Ampliar una señal existente puede alterar las condiciones de recepción y conviene revisar el conjunto."
+    ],
+    "service": "amplificacion"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Valmojado",
+    "heading": "Conectar a internet una vivienda con cobertura móvil irregular",
+    "paragraphs": [
+      "Si la conexión móvil cambia mucho entre interiores y exteriores, antes de instalar una alternativa satelital conviene comprobar las posibilidades de ambas opciones en la dirección. Una antena de datos móviles y una terminal Starlink no prestan el mismo tipo de conexión.",
+      "La elección debe tener en cuenta estabilidad requerida, posibilidades de montaje y coste del servicio, así como alimentación y distribución interior."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "toledo",
+    "municipality": "El Viso de San Juan",
+    "heading": "Antena exterior con señales intermitentes en días de lluvia",
+    "paragraphs": [
+      "Si el televisor funciona normalmente y aparecen cortes con lluvia, no basta con atribuirlo a la orientación. Una entrada de humedad en un elemento exterior o un conector también merece revisión.",
+      "Anota cuándo ocurre y si falla toda la vivienda. La comprobación de recepción y cableado permite decidir si se interviene en un tramo exterior, en el previo o en otra parte de la instalación."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Fuensalida",
+    "heading": "El videoportero no muestra imagen pero permite abrir",
+    "paragraphs": [
+      "Si la llamada y el abrepuertas siguen funcionando, una pérdida de imagen puede limitarse al recorrido de vídeo, a un terminal o a una placa. Informa si el mismo fallo aparece en otras viviendas.",
+      "Antes de proponer un monitor nuevo se comprueba la instalación y la compatibilidad. La valoración final debe indicar qué función se ha comprobado y qué elemento se necesita realmente."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Torrijos",
+    "heading": "Fallo de luces de escalera tras un corte eléctrico",
+    "paragraphs": [
+      "Si se ha recuperado la corriente en las viviendas, pero siguen sin funcionar luces de escalera y temporizadores, hay que diferenciar la alimentación de las zonas comunes de los equipos individuales. Informa al administrador de qué plantas siguen a oscuras.",
+      "La intervención se coordina con quien pueda facilitar acceso a las protecciones, sin manipular elementos comunitarios por cuenta propia. Puede requerirse revisar el circuito de alumbrado o sus dispositivos de control."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Bargas",
+    "heading": "Grabador de cámaras que ha dejado de almacenar",
+    "paragraphs": [
+      "Si todavía puedes ver las cámaras en pantalla pero no aparecen los últimos días de grabación, no compres de entrada cámaras nuevas. Comunica si el grabador muestra algún aviso y cuándo se detectó la pérdida.",
+      "Se comprueba el sistema de almacenamiento y su configuración con el propietario autorizado. Conviene acordar qué grabaciones deben conservarse antes de cualquier actuación que pueda afectar a los datos."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Olías del Rey",
+    "heading": "Atender la llamada del portal desde el móvil",
+    "paragraphs": [
+      "Antes de comprar un monitor conectado, comprueba si el videoportero existente admite dicho terminal y qué tipo de enlace utiliza. La compatibilidad con una app no implica que pueda incorporarse a cualquier portero digital.",
+      "Si el monitor funciona y solo falla el móvil, interesa distinguir conectividad y avisos de aplicación de problemas en la placa. No restablezcas equipos comunitarios para recuperar una cuenta individual."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Consuegra",
+    "heading": "Ver canales terrestres en una casa con recepciones distintas",
+    "paragraphs": [
+      "En un entorno con viviendas de distintas orientaciones, dos instalaciones próximas pueden recibir de forma muy diferente. Por eso interesa identificar qué señales llegan realmente al inmueble y qué cabecera o amplificador tiene, no asumir la recepción del vecino.",
+      "Si varias tomas muestran los mismos cortes, se revisa la captación compartida; si se limita a una estancia, la distribución también debe comprobarse."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Madridejos",
+    "heading": "Conexión satelital para trabajar desde una finca",
+    "paragraphs": [
+      "Si el objetivo es teletrabajo desde una finca, especifica dónde se usarán los equipos y si existe alimentación continua. Una instalación puede necesitar red interior adicional cuando la conexión debe servir a distintas construcciones.",
+      "Pide que se comprueben las condiciones de montaje y disponibilidad del servicio, sin prometer resultados antes de instalar. La antena de internet y la antena de televisión son servicios distintos."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Mora",
+    "heading": "Parabólica para determinados canales internacionales",
+    "paragraphs": [
+      "Si buscas programación en otro idioma, prepara una pequeña lista de los canales prioritarios. Algunos se emiten sin abono y otros dependen de servicios o paquetes, por lo que no basta pedir una parabólica orientada a un satélite determinado.",
+      "La revisión considera receptor, LNB, distribución y posibilidades de montaje. La oferta debe precisar qué recepción se comprobará en ese momento, porque los canales y sus condiciones pueden cambiar."
+    ],
+    "service": "parabolicas"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Sonseca",
+    "heading": "TV con cortes tras ampliar el número de tomas",
+    "paragraphs": [
+      "Al añadir una toma de televisión puede variar la señal disponible en las que ya existían. Indica si el problema apareció al acondicionar otra habitación y si las cadenas afectadas coinciden en todos los televisores.",
+      "No se recomienda un amplificador por sistema. Se compara la señal en los puntos del reparto e interesa identificar si el cambio necesario es un accesorio, un tramo de cable o la mejora de la cabecera."
+    ],
+    "service": "amplificacion"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Talavera de la Reina",
+    "heading": "Telefonillos antiguos de una comunidad con recambios difíciles",
+    "paragraphs": [
+      "Si varios vecinos quieren sustituir terminales antiguos, aporta la identificación de la placa colectiva y, si está disponible, de la fuente. La referencia exterior del telefonillo ayuda, pero no siempre determina el sistema completo.",
+      "Se valora si existe recambio compatible, si es viable conservar alguna parte de la instalación o si resulta más razonable una renovación coordinada. Pide que cada alternativa tenga un alcance claro."
+    ],
+    "service": "porteros"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Guadalajara",
+    "heading": "No funciona la apertura desde todos los monitores",
+    "paragraphs": [
+      "Si se oye al visitante y aparece la imagen, pero no se abre la puerta desde ninguna vivienda, conviene explicar también si se puede abrir mediante llave u otro sistema existente. No debe suponerse que la cámara o todos los monitores están averiados.",
+      "La revisión distingue el mecanismo de apertura, el mando y la alimentación, además del sistema de comunicación. Una propuesta comunitaria debe identificar las piezas y funciones comprobadas."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Azuqueca de Henares",
+    "heading": "Protección de garajes con grabación y acceso autorizado",
+    "paragraphs": [
+      "En un garaje comunitario, antes de incorporar cámaras define qué incidencias necesitan documentarse y qué áreas comunes ha autorizado la comunidad. Las grabaciones deben quedar restringidas a las personas legitimadas para gestionarlas.",
+      "La valoración separa cámara, almacenamiento, alimentación y acceso remoto, con atención a la iluminación cambiante de los aparcamientos. Conviene incluir pruebas de visualización y recuperación de una grabación, no solo comprobar que se enciende."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Alovera",
+    "heading": "El televisor encuentra cadenas pero algunas no tienen imagen",
+    "paragraphs": [
+      "Una búsqueda puede incorporar servicios que el receptor no es capaz de reproducir o que llegan con calidad insuficiente. Indica si el televisor muestra el nombre del canal y si el sonido aparece, además de la marca y modelo del receptor.",
+      "La revisión diferencia compatibilidad del equipo y recepción real antes de proponer una intervención exterior. Pueden ser problemas independientes; no hay que asumir que una antena nueva hará compatible cualquier televisión."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Cabanillas del Campo",
+    "heading": "Conexión del edificio principal y otros puntos de trabajo",
+    "paragraphs": [
+      "Si pretendes utilizar internet para cámaras y ordenadores en distintos puntos de una propiedad, enumera qué equipos deben conectarse. La cobertura wifi en cada estancia no se garantiza solo por disponer de una conexión principal rápida.",
+      "Se compara el sistema de acceso disponible y la distribución local. Cuando se plantea Starlink, es necesario prever montaje, alimentación y recorrido hasta el equipo de red, además del plan de servicio."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Marchamalo",
+    "heading": "Avería de iluminación de garaje que no afecta a las viviendas",
+    "paragraphs": [
+      "Un garaje o un portal puede tener circuitos compartidos diferentes de los interiores de cada vivienda. Si unas luminarias funcionan y otras no, comunica las zonas concretas, la duración del fallo y si hay automatismos de iluminación.",
+      "La persona que coordina la comunidad puede facilitar acceso y autorización para revisar el circuito. El diagnóstico diferencia el dispositivo de mando, la alimentación y los puntos de luz."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Villanueva de la Torre",
+    "heading": "Cámara exterior y alertas en una vivienda familiar",
+    "paragraphs": [
+      "Para controlar una puerta o una parte autorizada del jardín, la elección depende del uso previsto y de las condiciones de luz, clima y red. La aplicación móvil debe facilitar el aviso sin que su propietario reciba información de espacios ajenos.",
+      "Consulta qué funcionalidades son locales y cuáles dependen de una cuenta o servicio remoto. No todos los modelos de una gama funcionan igual ni incluyen los mismos servicios."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Quer",
+    "heading": "Cámaras para una parcela sin electricidad de red",
+    "paragraphs": [
+      "Si quieres recibir avisos desde una parcela sin suministro eléctrico, indica si existe una solución de energía autónoma y cuál es la conectividad disponible en la ubicación. Solar o batería no garantizan un funcionamiento continuo bajo cualquier condición.",
+      "La propuesta debe tener en cuenta las necesidades de grabación, mantenimiento y autonomía, diferenciando los equipos remotos de aquellos que pueden guardar información localmente."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Chiloeches",
+    "heading": "La protección salta cuando se enciende el alumbrado exterior",
+    "paragraphs": [
+      "Si un circuito exterior deja sin luz parte de la vivienda, explica si el fallo coincide con lluvia, heladas o la puesta en marcha de las luminarias. Que exista humedad visible no confirma por sí sola la causa.",
+      "No abras cajas exteriores ni manipules mecanismos mojados. El electricista comprueba el circuito y puede proponer reparar únicamente el tramo o elemento defectuoso, respetando sus protecciones."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Yebes",
+    "heading": "Instalar un monitor adicional en una vivienda de Valdeluz",
+    "paragraphs": [
+      "Si tienes un monitor de videoportero y quieres otro en una segunda estancia, comienza por identificar la tecnología que presta servicio a la comunidad. Valdeluz es un núcleo de Yebes, y para preparar la intervención interesa concretar el inmueble y el portal.",
+      "Algunos sistemas limitan el número de terminales o requieren accesorios propios. La intervención deberá preservar las llamadas y la apertura que ya funcionan, sin cambiar el sistema colectivo sin autorización."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "El Casar",
+    "heading": "Internet satelital en una casa independiente",
+    "paragraphs": [
+      "En una vivienda donde no se dispone de una buena alternativa terrestre, antes del montaje interesa revisar el emplazamiento exacto, las obstrucciones y la conectividad disponible. La disponibilidad de Starlink debe verificarse para el inmueble.",
+      "Si necesitas conectar varios cuartos, incluye esa necesidad para valorar la red de distribución interior. Separa de la instalación el precio del terminal y las condiciones del proveedor de internet."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Torrejón del Rey",
+    "heading": "Sistema de grabación para una vivienda con varios accesos",
+    "paragraphs": [
+      "Antes de elegir cámaras para entradas propias distintas, define si necesitas avisos de presencia, grabación local o consulta remota. Las funciones no dependen únicamente del número de megapíxeles.",
+      "El técnico compara compatibilidad, condiciones de instalación y privacidad de cada zona. Si ya existe material, interesa identificarlo para valorar su reutilización y evitar duplicar componentes."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Galápagos",
+    "heading": "Señal de televisión débil en la última toma",
+    "paragraphs": [
+      "Si los canales se ven correctamente en una habitación cercana al reparto pero no en otra más alejada, puede haber diferencias en el recorrido. No basta aumentar la ganancia sin medir: un exceso de nivel también puede empeorar la recepción.",
+      "Concreta cuántas tomas funcionan y cuáles muestran cortes. La revisión compara los puntos de la red y permite acotar si hay que corregir el reparto, una conexión o algún equipo activo."
+    ],
+    "service": "amplificacion"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Fontanar",
+    "heading": "Terminal de audio con sonido muy bajo",
+    "paragraphs": [
+      "Si se oye muy poco al visitante pero el abrepuertas funciona, comunica si la pérdida de volumen afecta a un único telefonillo o a varios. Los fallos de comunicación de voz pueden coexistir con llamadas y apertura correctas.",
+      "El diagnóstico evita confundir un problema individual de terminal con una parte común de la placa. Aporta la referencia visible, sin desmontar el equipo ni abrir cuadros de alimentación."
+    ],
+    "service": "porteros"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Humanes",
+    "heading": "El suministro vuelve pero el router y otros aparatos no arrancan",
+    "paragraphs": [
+      "Si se ha restablecido la corriente después de una incidencia, enumera los equipos que han quedado sin servicio. Un problema eléctrico puede coincidir con una avería de alimentación de un equipo, sin implicar necesariamente que toda la instalación de comunicaciones haya fallado.",
+      "Conviene revisar primero las condiciones de alimentación y los equipos relacionados; las reparaciones de electricidad y telecomunicaciones pueden presupuestarse por separado según el defecto encontrado."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Brihuega",
+    "heading": "Proteger una vivienda que permanece cerrada durante temporadas",
+    "paragraphs": [
+      "Si la casa se usa en vacaciones, aclara si deseas consultar su estado a distancia o conservar grabaciones para revisarlas a tu regreso. La alimentación, la disponibilidad de conexión y el tiempo de uso influyen en las prestaciones reales.",
+      "Una solución puede incluir equipo local aunque no siempre haya acceso remoto, según el modelo. Al comparar propuestas, ten en cuenta el mantenimiento y no solamente el precio inicial."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Sigüenza",
+    "heading": "Valorar satélite cuando no se recibe toda la programación terrestre",
+    "paragraphs": [
+      "Si la recepción TDT en la dirección es insuficiente, hay que comprobar la instalación y la disponibilidad del servicio antes de valorar una alternativa por satélite. Una parabólica convencional no recibe automáticamente la misma oferta de canales de TDT.",
+      "La elección se plantea según los servicios concretos que deseas ver, el equipo disponible y las condiciones de acceso. Si existen limitaciones para modificar el exterior del inmueble, confírmalas antes de contratar."
+    ],
+    "service": "parabolicas"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Molina de Aragón",
+    "heading": "Internet en una segunda residencia alejada del núcleo urbano",
+    "paragraphs": [
+      "Si tienes una vivienda dispersa y buscas conexión para trabajar o comunicarte, conviene verificar primero la oferta de conectividad en la dirección. Al planificar una antena Starlink se tienen en cuenta los obstáculos y las condiciones exteriores del emplazamiento real.",
+      "No confundas el precio del montaje con las cuotas de acceso. El técnico debe comprobar también las necesidades de alimentación y la distribución de datos dentro de la vivienda."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Sacedón",
+    "heading": "Videovigilancia de una finca de uso estacional",
+    "paragraphs": [
+      "Una finca utilizada de forma irregular puede tener necesidades distintas cuando hay personas presentes y cuando queda cerrada. Define si se desean avisos remotos o conservar registros, y si existen alimentación y conectividad durante esos periodos.",
+      "Las cámaras autónomas requieren atención a su mantenimiento y exposición ambiental. La propuesta debe respetar la propiedad vecina y evitar captar zonas que no corresponda vigilar."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Pastrana",
+    "heading": "Pérdida de señal limitada a una vivienda",
+    "paragraphs": [
+      "Si un televisor falla y la vivienda contigua conserva recepción, eso no demuestra por sí solo que la antena individual esté averiada. Describe si existe una instalación colectiva, qué tomas han dejado de funcionar y cuándo apareció el problema.",
+      "Se comprueba recepción, distribución y equipo final; puede tratarse de una conexión puntual. La intervención se dimensiona según el punto donde se encuentre la anomalía."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Mondéjar",
+    "heading": "Averías en un local que utiliza varios circuitos",
+    "paragraphs": [
+      "Si un local conserva luz pero pierde alimentación en parte de los enchufes o equipos de trabajo, precisa qué zonas permanecen operativas. Indica si la protección actúa al conectar una carga concreta, sin forzar su rearme repetidamente.",
+      "La revisión profesional ayuda a localizar el tramo y la protección afectados. Conviene separar el diagnóstico del posible cambio de dispositivos para evitar modificar el cuadro sin una causa identificada."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Arroyomolinos",
+    "heading": "El cuadro corta la corriente al conectar un cargador o equipo de potencia",
+    "paragraphs": [
+      "Si al conectar un nuevo aparato aparecen cortes, apunta si coinciden con el uso simultáneo de otros dispositivos. La necesidad de potencia y el estado del circuito son cuestiones distintas; aumentar el calibre de una protección nunca debe ser una respuesta automática.",
+      "El electricista comprueba las condiciones de la instalación antes de plantear una reparación o ampliación. Una explicación por escrito de los elementos afectados ayuda a comparar alternativas."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Collado Villalba",
+    "heading": "Sustituir cámaras exteriores sin cambiar el sistema completo",
+    "paragraphs": [
+      "Si tienes un grabador que sigue funcionando y una cámara exterior ha perdido imagen, reúne las referencias de ambos elementos. La compatibilidad entre cámara y grabador depende de la tecnología empleada, no exclusivamente de la marca o la resolución.",
+      "La revisión determina si falla la cámara, la alimentación o el enlace. Si se contempla ampliar la instalación, se comprueba qué canales y grabaciones pueden conservarse."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Cercedilla",
+    "heading": "Antena de internet en una vivienda rodeada de árboles",
+    "paragraphs": [
+      "Si la propiedad tiene vegetación alta, la visita debe tener en cuenta cómo cambia la visibilidad del cielo entre las distintas estaciones del año. No todos los puntos del tejado tienen las mismas condiciones ni admiten un soporte seguro.",
+      "Antes de encargar el montaje, verifica la disponibilidad del servicio y explica si necesitas conexión para toda la casa o para un puesto de trabajo. El reparto interior se dimensiona aparte de la recepción satelital."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Guadarrama",
+    "heading": "Apagón en una vivienda tras un temporal",
+    "paragraphs": [
+      "Después de viento o nieve intensos, comprueba desde un lugar seguro si otras viviendas han recuperado la electricidad. Si la calle sigue sin suministro, puede tratarse de una incidencia externa y conviene contactar con la distribuidora.",
+      "Si solo permanece sin luz la propia vivienda, interesa revisar sus protecciones y los equipos dependientes de ellas. No manipules conexiones exteriores dañadas ni equipos que presenten agua."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "El Molar",
+    "heading": "Un diferencial deja fuera de servicio tanto la calefacción como las tomas",
+    "paragraphs": [
+      "Si una protección mantiene parte de la instalación sin servicio, intenta identificar qué zonas resultan afectadas mirando únicamente los elementos accesibles de uso ordinario. Facilita el detalle de los equipos que estaban funcionando, sin abrir el cuadro.",
+      "La reparación puede requerir revisar varios circuitos y no necesariamente sustituir la protección. El técnico deberá identificar dónde surge el defecto y cómo recuperar el servicio con seguridad."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "San Agustín del Guadalix",
+    "heading": "Conectividad de datos para un espacio de trabajo separado",
+    "paragraphs": [
+      "Un enlace satelital puede valorarse para una oficina o taller con opciones terrestres limitadas. Antes del montaje conviene conocer el número de puestos y si la actividad requiere red por cable, wifi o continuidad ante interrupciones.",
+      "La evaluación distingue el suministro y montaje de terminal del diseño de la red interior. No se trata únicamente de ubicar una antena, sino de comprobar que los equipos llegarán a conectarse."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Parla",
+    "heading": "Hay corriente pero un enchufe se calienta",
+    "paragraphs": [
+      "Un mecanismo que se calienta, huele a plástico o presenta marcas oscuras requiere atención, aunque conserve electricidad. Deja de utilizarlo y evita conectar de nuevo el aparato para comprobar si vuelve a ocurrir.",
+      "La comprobación profesional debe abarcar el mecanismo, la carga y el circuito al que pertenece. Puede ser necesaria una reparación del punto de conexión sin renovar otros grupos del cuadro."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Navalcarnero",
+    "heading": "Cámaras para un patio y construcciones anexas",
+    "paragraphs": [
+      "Si distintas construcciones de una propiedad necesitan videovigilancia, define qué zonas pertenecen a la instalación privada y cuáles necesitan conexión. La distancia y los puntos de suministro pueden condicionar la tecnología elegida.",
+      "El presupuesto debe separar las cámaras de cualquier extensión de red o alimentación, y contemplar almacenamiento o avisos según lo que realmente se quiere utilizar. Se evita grabar innecesariamente propiedades contiguas."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Meco",
+    "heading": "Revisión de TV en una toma de pared que ha dejado de funcionar",
+    "paragraphs": [
+      "Si la clavija de la televisión parece suelta o aparecen cortes al mover el cable, explica si el problema se limita a esa conexión. Un conector o una toma defectuosa puede causar cambios de recepción aunque los demás televisores se vean bien.",
+      "La intervención puede limitarse al punto final y su cable; antes de sustituir equipos exteriores se verifica dónde se degrada la señal."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Fuente el Saz de Jarama",
+    "heading": "Videovigilancia en una parcela sin red de datos instalada",
+    "paragraphs": [
+      "Las alertas a distancia requieren un medio de comunicación compatible y operativo. En una parcela que carece de conexión fija, interesa comprobar las opciones disponibles en el lugar y separar esa necesidad del objetivo de grabar imágenes.",
+      "Si además no existe corriente permanente, la propuesta debe prever autonomía y mantenimiento en función del uso. No todos los equipos con batería ofrecen las mismas grabaciones o servicios remotos."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Ciempozuelos",
+    "heading": "Monitor que se queda en negro al recibir una llamada",
+    "paragraphs": [
+      "Que un videoportero muestre una imagen negra cuando llama el visitante no permite atribuir inmediatamente el fallo a la pantalla. Indica si el audio sigue funcionando y si el problema sucede en llamadas de otras viviendas.",
+      "Un presupuesto de reparación debe identificar si se interviene sobre el terminal, la placa o algún elemento compartido. Conviene evitar la compra anticipada de un monitor sin verificar referencias."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Humanes de Madrid",
+    "heading": "Un pequeño taller pierde parte del suministro cada vez que arranca un equipo",
+    "paragraphs": [
+      "Describe qué otros aparatos quedan fuera de servicio al mismo tiempo y si el problema empezó con la incorporación de una nueva carga. Esto permite preparar una revisión del circuito sin asumir que hay que sustituir todas las protecciones.",
+      "Una intervención profesional debe considerar las necesidades de la instalación y la causa del corte. La sustitución o ampliación se concreta solo tras esa evaluación."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "San Lorenzo de El Escorial",
+    "heading": "Instalar televisión por satélite con restricciones de fachada",
+    "paragraphs": [
+      "Antes de elegir una ubicación para una parabólica, consulta las condiciones del inmueble y qué permisos requiere una modificación exterior. Es posible que la orientación disponible dependa de puntos de montaje que no deben darse por autorizados.",
+      "Prepara también la lista de servicios que quieres recibir y el tipo de receptor. Así puede plantearse una instalación que cumpla la finalidad buscada y las condiciones del edificio."
+    ],
+    "service": "parabolicas"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Valdetorres de Jarama",
+    "heading": "El diferencial actúa cuando se enciende el riego o el jardín",
+    "paragraphs": [
+      "Si detectas pérdidas de corriente coincidentes con el uso de una instalación exterior, indica cuándo se manifiestan y qué parte de la vivienda permanece operativa. Que haya ocurrido al regar no confirma por sí solo qué equipo falla.",
+      "No manipules mecanismos exteriores en presencia de agua. El técnico puede revisar la parte eléctrica implicada y diferenciar una fuga de corriente de otros defectos."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Villalbilla",
+    "heading": "Señal de TV distribuida entre varias plantas",
+    "paragraphs": [
+      "En una vivienda donde las plantas tienen distinto nivel de recepción, anota en cuáles se reproducen los mismos fallos de canales. La distancia y los elementos de distribución pueden tener efectos distintos en cada salida.",
+      "El técnico comprueba los puntos de la red antes de elegir un ajuste de amplificación; un cambio indiscriminado puede afectar a las tomas que ya funcionaban correctamente."
+    ],
+    "service": "amplificacion"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Torrelodones",
+    "heading": "El automático del garaje actúa aunque la casa tenga corriente",
+    "paragraphs": [
+      "Si solo se pierde alimentación en una construcción, espacio de garaje o dependencia, describe el alcance y los equipos conectados. El resto de la vivienda puede conservar suministro porque no comparte ese circuito.",
+      "La revisión debe incluir el elemento que ha actuado y el recorrido afectado, además de identificar si existe un problema de carga o de otra naturaleza. No insistas en restablecer una protección que vuelve a dispararse."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Alameda de la Sagra",
+    "heading": "Enchufes de cocina y salón que han dejado de recibir corriente",
+    "paragraphs": [
+      "Si la falta de luz afecta a grupos concretos de tomas, no basta con informar de que han saltado los automáticos. Indica qué equipos estaban en uso y qué partes de la vivienda conservan corriente.",
+      "El profesional comprueba el circuito, los mecanismos y la protección antes de decidir qué reparar. El alcance puede ser mucho menor que una renovación completa del cuadro."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Añover de Tajo",
+    "heading": "Una cámara muestra imagen borrosa al oscurecer",
+    "paragraphs": [
+      "Si la calidad empeora por la noche, identifica desde cuándo ocurre y si se limita a una sola cámara. A veces la iluminación de la escena o el estado del equipo influyen, sin que sea necesario cambiar todos los dispositivos.",
+      "La revisión de una cámara de propiedad privada debe tener en cuenta su ubicación permitida y el entorno. Conviene comparar imágenes en distintas condiciones de luz y no elegir un equipo únicamente por su resolución."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Argés",
+    "heading": "Internet en una vivienda con espacio exterior disponible",
+    "paragraphs": [
+      "Si valoras una antena satelital, describe el lugar donde podría colocarse y por dónde podría llegar el cable al interior. La instalación debe conciliar las condiciones de visibilidad del cielo con el acceso seguro para mantenimiento.",
+      "Antes de contratar se verifica el servicio en la dirección y se distingue la compra o alquiler del equipo del montaje. El cliente debe conocer si necesita además mejorar el wifi interior."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Burguillos de Toledo",
+    "heading": "La corriente se corta al usar aparatos de cocina y climatización juntos",
+    "paragraphs": [
+      "Los cortes pueden guardar relación con cargas que coinciden en el tiempo, pero también con defectos de los circuitos. Indica qué aparatos estaban funcionando cuando ocurrió y si el suministro se pierde de forma general o parcial.",
+      "El electricista analiza las condiciones de la instalación y los límites de sus elementos de protección. No se debe modificar un automático para evitar que actúe sin conocer la causa."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Camarena",
+    "heading": "Los televisores pierden canales tras renovar la cubierta",
+    "paragraphs": [
+      "Si se han realizado obras en la cubierta o fachadas, comunica si la antena o sus cables pudieron verse afectados. La coincidencia temporal justifica comprobar el recorrido, pero no demuestra de entrada que haya que cambiar el sistema completo.",
+      "El diagnóstico puede comparar el equipo de captación con la distribución interior. Si se necesita un ajuste, interesa recuperar la calidad en las tomas y no solo la intensidad mostrada por un televisor."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Casarrubios del Monte",
+    "heading": "Videovigilancia de una nave y sus zonas de acceso propias",
+    "paragraphs": [
+      "Para valorar una instalación en una nave, define primero qué espacios necesitan conservar imágenes, qué zonas no deben grabarse y quién gestionará los datos. En un entorno laboral se deben atender las obligaciones de información y privacidad.",
+      "El número de cámaras, las condiciones ambientales, el almacenamiento y la red forman parte de una propuesta global. Conviene comprobar si se necesita una grabación continua o por eventos según el equipo y el uso autorizado."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Cedillo del Condado",
+    "heading": "La luz exterior funciona bien en verano pero falla tras lluvias",
+    "paragraphs": [
+      "Si en una instalación exterior el defecto aparece con condiciones meteorológicas determinadas, conserva una nota de cuándo se manifiesta sin acceder a cajas ni luminarias mojadas. La seguridad del circuito tiene prioridad sobre recuperar su funcionamiento inmediato.",
+      "La revisión puede identificar conexiones deterioradas u otros elementos implicados. Si se sustituyen piezas, interesa usar soluciones adecuadas al emplazamiento y verificar que la protección funciona correctamente."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Cobisa",
+    "heading": "Qué valorar antes de instalar un videoportero en una casa unifamiliar",
+    "paragraphs": [
+      "Para elegir un sistema, especifica si quieres comunicarte desde un terminal interior, atender la llamada desde el móvil o conservar una función de apertura. No todos los modelos reúnen las tres prestaciones en cualquier instalación.",
+      "Además del equipo importa su alimentación, el recorrido al exterior y la compatibilidad con el acceso que ya existe. Pide que el presupuesto detalle si se mantiene el mecanismo anterior o requiere adaptación."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Escalona",
+    "heading": "Cámaras autónomas para una vivienda de fin de semana",
+    "paragraphs": [
+      "En una propiedad que queda desocupada, conviene diferenciar si necesita únicamente avisos durante ausencias o una grabación que pueda consultarse después. La capacidad energética y el acceso a datos condicionan ambos objetivos.",
+      "Si se estudian cámaras con batería y panel solar, la elección debe realizarse según el uso previsto y las condiciones de instalación. La autonomía real dependerá del modelo y del mantenimiento."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Las Ventas de Retamosa",
+    "heading": "Los puntos de luz del exterior han dejado de obedecer al temporizador",
+    "paragraphs": [
+      "Un fallo de encendido puede deberse al dispositivo de control, a una luminaria o a la alimentación que comparten. Describe si sucede con todas las luces o solamente con las que dependen de un mando.",
+      "La comprobación profesional permite valorar una sustitución selectiva. Si hay mecanismos en exteriores, informa sobre su exposición a lluvia o humedad sin desmontarlos por tu cuenta."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Los Yébenes",
+    "heading": "Conectividad satelital para un inmueble fuera del casco",
+    "paragraphs": [
+      "Si necesitas trabajar desde una casa situada fuera del núcleo principal, no presupongas que una opción de internet está disponible por el simple hecho de existir en el municipio. Facilita la dirección y qué usos requieren conexión.",
+      "Para instalar una terminal Starlink se valora el emplazamiento, la alimentación y los obstáculos del lugar. La propuesta puede incorporar red interior si existe una necesidad real."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Méntrida",
+    "heading": "La protección se dispara después de utilizar una bomba doméstica",
+    "paragraphs": [
+      "Si una instalación de agua o riego parece coincidir con los cortes de corriente, anota qué otras cargas estaban en funcionamiento. La causa puede encontrarse en el equipo conectado, en un circuito o en otros elementos de la instalación.",
+      "No realices comprobaciones internas en cuadros o conexiones de bombas, especialmente cerca de agua. El electricista puede localizar el origen y determinar si basta una reparación puntual."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Ocaña",
+    "heading": "Grabación de cámaras en una vivienda que cambia de router",
+    "paragraphs": [
+      "Si tras instalar un router nuevo has perdido la consulta remota de las cámaras, indica si siguen grabando y si puedes consultarlas localmente. Un cambio de red puede afectar a una función sin averiar físicamente las cámaras.",
+      "El titular autorizado debe conservar el control de las cuentas y decidir qué accesos necesita restablecer. Conviene adaptar la conectividad antes de comprar equipos de sustitución."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Ontígola",
+    "heading": "El automático del circuito de tomas salta con independencia de la hora",
+    "paragraphs": [
+      "Si el corte parece aleatorio, reúne información sobre cuándo sucede y qué elementos dejan de funcionar. Un patrón repetitivo puede ser importante para acotar una causa, sin que una descripción permita asegurar un diagnóstico a distancia.",
+      "El técnico revisará las protecciones y los elementos del circuito que puedan estar relacionados. Una propuesta debe evitar el cambio injustificado de componentes que han sido comprobados como correctos."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Quintanar de la Orden",
+    "heading": "Instalar una toma de televisión para una habitación nueva",
+    "paragraphs": [
+      "Si la necesidad es añadir un punto de TV, comunica dónde se encuentra la instalación existente y qué tomas deben mantenerse operativas. El reparto actual determina si se puede ampliar sin modificar otros equipos.",
+      "La oferta debe concretar el recorrido, materiales y acabado de la nueva toma, además de la verificación de recepción en el conjunto."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Villacañas",
+    "heading": "Antes funcionaban todas las protecciones y ahora el cuadro cae de madrugada",
+    "paragraphs": [
+      "Cuando los cortes se repiten a una hora aproximada, informa de los equipos con programación horaria y de qué circuitos resultan afectados. Aun así, una coincidencia de horarios no permite concluir qué aparato es responsable.",
+      "La revisión debe centrarse en detectar la causa real del corte, distinguiendo protección, carga y estado de la instalación. No se deben puentear protecciones ni realizar pruebas que comprometan su función."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Albalate de Zorita",
+    "heading": "Proteger una finca cuando no hay electricidad permanente",
+    "paragraphs": [
+      "En una finca donde la alimentación se activa únicamente cuando llega el propietario, una cámara convencional puede dejar de prestar servicio durante las ausencias. Si se necesitan avisos, la red de datos debe mantenerse disponible también en esos periodos.",
+      "Conviene definir si se quiere grabación por eventos o consulta remota según las prestaciones del modelo. Para una opción autónoma se valoran sus necesidades de energía y mantenimiento antes de contratar."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Atienza",
+    "heading": "Internet en un inmueble con opciones de instalación exterior limitadas",
+    "paragraphs": [
+      "En una casa antigua no todos los puntos exteriores admiten el mismo soporte o cableado. Antes de valorar Starlink conviene confirmar qué alternativas pueden utilizarse legal y físicamente y si la dirección cuenta con cobertura del servicio.",
+      "Una vez decidido el montaje, se planifica la llegada del cable al interior y el punto desde el que se distribuirá la conexión. La oferta debe distinguir esa instalación del contrato de internet."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Cifuentes",
+    "heading": "El cuadro ha dejado sin corriente a una dependencia de la finca",
+    "paragraphs": [
+      "Si en la casa principal sigue habiendo luz, pero se pierde corriente en una dependencia, indica si la alimentación de esa zona depende del cuadro de la vivienda o de un suministro separado. Conviene no manipular los cuadros derivados.",
+      "El técnico puede comprobar el recorrido, la protección y los equipos que utiliza esa dependencia. El trabajo se define en función del tramo afectado en vez de plantear cambios generales sin diagnóstico."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Cogolludo",
+    "heading": "Se ha perdido la televisión de la casa después de revisar el tejado",
+    "paragraphs": [
+      "Si han existido trabajos recientes en la cubierta, facilita la fecha aproximada en que empezaron los problemas y si afectan a todos los canales o solo a algunos. Esa información puede ayudar a preparar la comprobación de la instalación.",
+      "El técnico revisa captación y conexiones exteriores, sin atribuir de antemano la causa a las obras. La reparación deberá comprobar la recepción en las tomas incluidas."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Hita",
+    "heading": "Los equipos del salón se apagan y en la cocina se mantiene la corriente",
+    "paragraphs": [
+      "En una vivienda con instalaciones de distintas épocas, una misma incidencia puede afectar a varias tomas que comparten recorrido. Apunta qué habitaciones pierden corriente y si ocurre al usar un aparato concreto.",
+      "Se comprueba el circuito y sus conexiones para valorar una reparación. Si hace falta renovar una parte del cuadro o cableado, el motivo y el alcance deben quedar claros en la propuesta."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Horche",
+    "heading": "Una cámara exterior no responde desde la aplicación móvil",
+    "paragraphs": [
+      "Si el equipo ha dejado de verse desde fuera de casa, pero todavía muestra imágenes en la propia red, puede tratarse de un problema de conexión o de acceso a la cuenta. Comunica cuándo empezó a suceder.",
+      "La revisión diferencia la cámara y la alimentación del servicio de conectividad. No es necesario facilitar contraseñas en una consulta y cualquier modificación requiere la autorización del titular."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Jadraque",
+    "heading": "Cambiar un portero de audio por un videoportero con pocas obras",
+    "paragraphs": [
+      "Antes de elegir la placa exterior, indica la referencia del sistema anterior y qué funciones se necesitan en el nuevo. En ciertas instalaciones puede conservarse un recorrido de cable, pero no puede asegurarse por el número de conductores que se vean.",
+      "La visita permite comprobar compatibilidad, alimentación y espacio para los equipos. Si se propone conservar parte de la instalación, interesa que se incluyan las comprobaciones finales."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Loranca de Tajuña",
+    "heading": "Cortes de luz cuando una instalación exterior se pone en funcionamiento",
+    "paragraphs": [
+      "Si el alumbrado del patio, un equipo de riego u otro elemento parece coincidir con la actuación de una protección, registra el momento y los circuitos afectados. No se debe intentar confirmar la causa abriendo conexiones o desconectando protecciones.",
+      "La comprobación profesional permite separar un defecto del elemento exterior de un problema en su circuito. Si hay daños por humedad, no manipules las piezas ni intentes secarlas con alimentación conectada."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Pioz",
+    "heading": "Distribuir internet por satélite en una casa de varias alturas",
+    "paragraphs": [
+      "Antes de solicitar el montaje de Starlink, aclara en qué plantas necesitas wifi y si algún equipo debe conectarse mediante cable. La red de la vivienda puede limitar el servicio en algunas estancias aunque el enlace exterior funcione.",
+      "Una oferta útil distingue el terminal, soporte, recorrido hasta el router y la distribución interior. La disponibilidad y condiciones del proveedor se verifican en la dirección concreta."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Pozo de Guadalajara",
+    "heading": "Cámaras de una propiedad con animales o vegetación en movimiento",
+    "paragraphs": [
+      "Si los avisos recibidos son numerosos, especifica qué tipos de incidencias quieres que se notifiquen y cómo funciona actualmente la grabación. Algunos modelos ofrecen opciones de detección que permiten ajustar avisos, pero sus prestaciones son diferentes.",
+      "La intervención debe respetar las áreas autorizadas y la privacidad de propiedades ajenas, evitando cambios innecesarios de equipo antes de revisar el sistema instalado."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Torija",
+    "heading": "Fallo eléctrico de un almacén que solo afecta a unos equipos",
+    "paragraphs": [
+      "Si el alumbrado se mantiene mientras varios aparatos dejan de funcionar, informa de qué zonas comparten circuito y cuándo apareció la incidencia. Una descripción precisa puede evitar que se revise una instalación que no está relacionada con el corte.",
+      "El técnico comprueba los elementos de alimentación y protección de la parte afectada, y plantea una reparación o ampliación solo cuando se ha determinado la causa."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Trijueque",
+    "heading": "Canales que aparecen y desaparecen en un televisor de nueva instalación",
+    "paragraphs": [
+      "Una antena aparentemente bien orientada no asegura que todos los servicios lleguen con suficiente calidad. Indica si los fallos coinciden en otras tomas o si se limitan al televisor recién instalado.",
+      "La revisión compara captación, amplificación y toma con un medidor de campo. Se valora la compatibilidad del receptor si encuentra los canales pero no puede reproducirlos correctamente."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Uceda",
+    "heading": "Videovigilancia de una parcela que necesita cobertura de datos",
+    "paragraphs": [
+      "Si se plantea consultar una cámara a distancia desde una ubicación sin fibra, conviene comprobar qué opciones de conexión existen en el lugar y si son compatibles con la cámara. La conectividad no se deduce únicamente de la cercanía a una localidad.",
+      "Si la instalación solo se alimenta de forma autónoma, también debe valorarse su consumo y mantenimiento. Pide que el presupuesto separe los equipos de grabación, energía y comunicación."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Valdeaveruelo",
+    "heading": "Al encender varias luces se pierde alimentación en un mismo grupo de habitaciones",
+    "paragraphs": [
+      "Cuando el fallo afecta a zonas que comparten protecciones, ayuda saber si también existen enchufes sin corriente o solamente luces. No es recomendable realizar pruebas repetidas que provoquen la actuación de una protección.",
+      "El profesional revisa el circuito implicado y diferencia el problema de un interruptor o luminaria de una avería común. Así puede concretarse una reparación ajustada a lo que se ha comprobado."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Yebra",
+    "heading": "Una caseta de equipos conserva corriente de forma irregular",
+    "paragraphs": [
+      "Si una instalación eléctrica alimenta equipos auxiliares, indica cuáles dejan de funcionar al mismo tiempo y si los cortes se repiten con condiciones determinadas. No abras envolventes para obtener datos, especialmente si hay humedad.",
+      "El técnico determina si el defecto se encuentra en las conexiones, el circuito o sus dispositivos de protección y puede valorar reparaciones por partes. Las protecciones deben conservar la función para la que fueron instaladas."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Yunquera de Henares",
+    "heading": "La placa llama correctamente pero unas viviendas no reciben audio",
+    "paragraphs": [
+      "Antes de solicitar un cambio de equipo colectivo, pregunta qué terminales presentan el mismo síntoma y si ocurre desde todos los accesos de la comunidad. Es importante distinguir el audio de los problemas de llamada o apertura.",
+      "Una intervención coordinada puede comprobar el tramo común y los terminales afectados sin renovar automáticamente los que funcionan. Si se necesitan recambios, se verifica la tecnología existente."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Buitrago del Lozoya",
+    "heading": "Qué comprobar para instalar internet satelital en una casa de la Sierra Norte",
+    "paragraphs": [
+      "En una casa con cubierta inclinada, el lugar que parece más cómodo para colocar el terminal no necesariamente tiene la mejor vista del cielo. El relieve, vegetación y construcciones cercanas se valoran desde la dirección concreta, sin asumir cobertura por pertenecer al municipio.",
+      "Si el tejado no permite un montaje seguro, se estudian alternativas autorizadas accesibles desde la propiedad. Consulta disponibilidad del proveedor y qué obras incluye el presupuesto antes de comprar el equipo."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Bustarviejo",
+    "heading": "Alternativas para vigilar una propiedad donde no llega internet fijo",
+    "paragraphs": [
+      "Una cámara puede capturar incidencias aunque el acceso remoto no esté disponible si el modelo admite almacenamiento local y conserva alimentación. Para una casa cerrada durante semanas interesa definir qué se espera recuperar después de una interrupción.",
+      "Si se desea acceso desde el móvil, el sistema precisa una conexión compatible en el emplazamiento. La valoración debe contemplar el uso autorizado, la conservación de las imágenes y las necesidades de energía."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Camarma de Esteruelas",
+    "heading": "Una reforma del baño termina con cortes en otros puntos de luz",
+    "paragraphs": [
+      "Al comunicar una avería eléctrica indica qué obras se han hecho, qué partes de la vivienda conservan corriente y si algún mecanismo se ha deteriorado. Puede haber coincidencia entre la reforma y el fallo sin que una cosa demuestre la otra.",
+      "La actuación debe localizar y verificar el circuito antes de cambiar dispositivos de protección. Evita tocar mecanismos dañados o húmedos y facilita la información al profesional."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Colmenar de Oreja",
+    "heading": "Orientación de antena en viviendas cuya cubierta ha sido modificada",
+    "paragraphs": [
+      "Si después de cambiar una chimenea, una cubierta o algún soporte aparece mala recepción, es útil explicar qué elementos se han modificado. La existencia de obstáculos puede influir en la señal, igual que un cable movido accidentalmente durante los trabajos.",
+      "Se comprueba la situación real de la antena y la calidad obtenida en la toma. Una reparación justificada distingue el soporte de los elementos de recepción y de la distribución interior."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "madrid",
+    "municipality": "El Escorial",
+    "heading": "El suministro eléctrico vuelve pero los dispositivos comunitarios permanecen apagados",
+    "paragraphs": [
+      "Si se ha recuperado la luz en los pisos y no en un equipo del portal, el fallo puede pertenecer al suministro de la comunidad o al equipo que presta servicio. Especifica si también está afectado el alumbrado compartido.",
+      "El administrador puede coordinar el acceso con los profesionales. La revisión separa la alimentación del sistema de portero o antena y evita sustituir equipos que simplemente no reciben corriente."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Hoyo de Manzanares",
+    "heading": "Videovigilancia exterior en una vivienda con parcela arbolada",
+    "paragraphs": [
+      "Las estaciones cambian la vegetación y la luz en los espacios exteriores. Antes de decidir un modelo de cámara interesa saber qué zonas autorizadas se desean observar y en qué condiciones se utilizarán las grabaciones.",
+      "Una cámara para exterior debe elegirse por las condiciones reales del emplazamiento y sus prestaciones, no solo por la cantidad de píxeles. La instalación debe evitar una captación indebida de caminos o parcelas vecinas."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Loeches",
+    "heading": "El portero de voz deja de oírse después de cambiar la cerradura",
+    "paragraphs": [
+      "Si hay llamada pero se ha perdido el audio tras una intervención en el acceso, indica qué funciones se conservan y qué se sustituyó. Los sistemas de comunicación y apertura pueden compartir elementos sin que todas sus averías provengan de la misma pieza.",
+      "La puesta en servicio debe comprobar a la vez la llamada al terminal, la conversación y la apertura. Un fallo de voz no implica necesariamente cambiar el cierre o el telefonillo."
+    ],
+    "service": "porteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Lozoyuela-Navas-Sieteiglesias",
+    "heading": "Servicio satelital para una vivienda alejada de una cabecera de población",
+    "paragraphs": [
+      "Facilita el núcleo y la dirección exacta al pedir una instalación. Lozoyuela, Las Navas de Buitrago y Sieteiglesias forman parte del mismo municipio; las condiciones de red y de montaje se estudian en el inmueble, no en el centro municipal.",
+      "Si se quiere usar conexión en visitas de fin de semana o periodos más largos, conviene comparar las condiciones comerciales vigentes y la distribución wifi necesaria."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Manzanares el Real",
+    "heading": "Comprobar recepción en una vivienda próxima a relieve elevado",
+    "paragraphs": [
+      "En un lugar donde se levantan montañas o construcciones alrededor del inmueble, recibir señal suficiente depende del punto de captación. La situación del tejado y la instalación existente importan más que saber cómo recibe otro vecino situado a distinta altura.",
+      "La mejor forma de valorar un ajuste o un cambio de antena es medir la señal en el punto real, y después revisar cómo llega a las tomas que se usan."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Mejorada del Campo",
+    "heading": "El cuadro eléctrico emite ruido o presenta marcas de calor",
+    "paragraphs": [
+      "Un zumbido nuevo, olor a quemado o calentamiento visible en dispositivos eléctricos requiere una valoración profesional. No retires tapas del cuadro para identificar el componente si existe la posibilidad de tocar elementos con tensión.",
+      "Aunque la corriente no se haya cortado todavía, interesa localizar el defecto y dimensionar la reparación de forma segura. Si existe humo o riesgo inmediato, aléjate y contacta con emergencias."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Miraflores de la Sierra",
+    "heading": "Cámara exterior que se desconecta con frecuencia en una segunda residencia",
+    "paragraphs": [
+      "Si los equipos pierden la comunicación cuando la vivienda está cerrada, indica si el router y otros aparatos también dejan de estar accesibles. Una pérdida de visualización no siempre significa que la cámara esté averiada o que haya dejado de grabar.",
+      "Se evalúa alimentación, red e instalación del equipo, con las necesidades de mantenimiento que correspondan a la ubicación. Los avisos remotos no deben confundirse con una garantía de disponibilidad las 24 horas."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Nuevo Baztán",
+    "heading": "Apagón parcial en una vivienda que conserva más de una instalación eléctrica",
+    "paragraphs": [
+      "Si en una vivienda hay una dependencia con cuadro propio, o circuitos añadidos en diferentes reformas, informa de qué espacios se han quedado sin corriente. El origen de un defecto puede estar en una parte concreta y afectar a otras.",
+      "El profesional localiza el elemento implicado y determina la actuación necesaria sin cambiar protecciones en bloque. Cualquier modificación debe respetar el recorrido y las características de la instalación."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Rascafría",
+    "heading": "Internet en una casa cuyo acceso de cubierta se complica en invierno",
+    "paragraphs": [
+      "En viviendas próximas a zonas de montaña, conviene plantear un montaje duradero y accesible para mantenimiento previsto, evitando que el propietario tenga que acceder a la cubierta en condiciones adversas. El emplazamiento debe estudiarse con las condiciones reales de la propiedad.",
+      "El terminal satelital requiere alimentación y una ubicación que permita recibir el servicio. Se compara la disponibilidad comercial y qué red se necesita dentro de la vivienda."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "San Martín de la Vega",
+    "heading": "La llamada funciona desde una puerta pero no desde otra",
+    "paragraphs": [
+      "Si el edificio dispone de varios accesos, comunica si una placa queda sin avisar mientras la otra funciona. Es posible que una incidencia se limite a una parte del sistema, aunque los monitores domésticos sean los mismos.",
+      "Una comprobación coordinada en los distintos accesos permite definir si hay que reparar una placa, modificar elementos compartidos o realizar otro trabajo. Pide que el presupuesto indique las pruebas finales."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "San Martín de Valdeiglesias",
+    "heading": "Grabación para una vivienda de uso vacacional próxima a zonas exteriores",
+    "paragraphs": [
+      "Si la propiedad se utiliza por temporadas, decide qué áreas privadas requieren vigilancia y qué personas podrán consultar las imágenes. Un sistema pensado para visitas esporádicas no tiene por qué ofrecer las mismas prestaciones que uno que graba a diario.",
+      "Conviene considerar si habrá electricidad y conexión a internet durante la ausencia, además de almacenamiento. En exteriores, el mantenimiento del material es parte de la decisión."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Talamanca de Jarama",
+    "heading": "Fallos de corriente repetidos en una construcción del jardín",
+    "paragraphs": [
+      "Una toma exterior o un cuadro auxiliar pueden afectar a otros equipos si comparten alimentación. Para preparar la visita, describe qué servicios han fallado y si las condiciones cambian cuando la construcción está cerrada o en uso.",
+      "La revisión concreta el tramo afectado y las comprobaciones necesarias para recuperar un suministro seguro. Evita prolongar cables improvisados o modificar las protecciones por tu cuenta."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Titulcia",
+    "heading": "Reparar una señal que se pierde a ciertas horas del día",
+    "paragraphs": [
+      "Si la televisión se corta principalmente en momentos concretos, anota las cadenas que dejan de verse y si el mismo patrón se observa en televisores distintos. El horario puede orientar una comprobación, pero no permite asegurar la presencia de una interferencia.",
+      "Conviene medir calidad y nivel en la instalación, no solo repetir búsquedas de canales. El técnico decide qué elementos revisar según los resultados y la configuración existente."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Torrelaguna",
+    "heading": "Consultar imágenes de una vivienda desde un teléfono nuevo",
+    "paragraphs": [
+      "Al cambiar de móvil puede perderse el acceso a una aplicación mientras las cámaras continúan grabando. Antes de pedir otro sistema, identifica el fabricante, el modelo y la cuenta del propietario sin comunicar credenciales por mensajes.",
+      "La asistencia debe respetar el control de la cuenta por su titular y distinguir el alta del nuevo dispositivo de una avería de las cámaras."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Torres de la Alameda",
+    "heading": "En un garaje privado se pierde la corriente al activar varios equipos",
+    "paragraphs": [
+      "Si se corta la alimentación cuando coinciden ciertas cargas, es importante indicar qué protección actúa y qué servicios pierden corriente. Puede tratarse de una incidencia de un circuito compartido o de alguno de los equipos.",
+      "No se soluciona necesariamente cambiando un magnetotérmico. El diagnóstico comprueba su adecuación, circuito y aparatos, y define las modificaciones solo si están justificadas."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Valdeolmos-Alalpardo",
+    "heading": "Conexión satelital para una casa con internet limitado en alguna estancia",
+    "paragraphs": [
+      "En Valdeolmos y Alalpardo, al igual que en los demás núcleos, importa señalar dónde está el inmueble concreto. Si el problema es únicamente que no llega wifi al dormitorio, habría que comparar primero la conexión exterior con su reparto dentro de la casa.",
+      "Starlink es una alternativa de acceso, pero cambiar el acceso no resuelve automáticamente una distribución interior insuficiente. El presupuesto debe distinguir ambos trabajos."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Villanueva del Pardillo",
+    "heading": "Ampliar funciones de un monitor colectivo sin cambiar las placas",
+    "paragraphs": [
+      "Antes de encargar un terminal con pantalla mayor o app móvil, confirma la familia tecnológica y qué funciones admite el sistema existente. Una pantalla moderna no implica necesariamente compatibilidad con las entradas actuales.",
+      "Una revisión permite saber si la actualización afecta a una sola vivienda o al conjunto. Se acuerda quién autoriza los trabajos y qué comprobaciones serán necesarias para conservar las funciones actuales."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Villarejo de Salvanés",
+    "heading": "El automático no se mantiene arriba después de desconectar un aparato",
+    "paragraphs": [
+      "Si la protección vuelve a actuar tras dejar de utilizar el equipo que parecía causarlo, puede existir otro defecto en el circuito. Indica qué aparatos han quedado fuera de servicio y desde cuándo; no insistas repetidamente en rearmar.",
+      "Un profesional comprueba instalación y dispositivo, y determina si debe sustituirse algún elemento tras localizar el fallo. No es aceptable mantener el suministro anulando su protección."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "madrid",
+    "municipality": "Villaviciosa de Odón",
+    "heading": "Integrar cámaras existentes al renovar la red de una vivienda",
+    "paragraphs": [
+      "Si la renovación del wifi o cableado afecta a una instalación de cámaras, conviene inventariar qué equipos usan conexiones cableadas y cuáles dependen de servicios remotos. Es posible que parte del material resulte aprovechable.",
+      "La intervención debe entregar al titular los accesos y comprobar las funciones autorizadas de consulta y grabación. Evita reutilizar cuentas de terceros o contraseñas compartidas."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Corral de Almaguer",
+    "heading": "Los automáticos de la vivienda y una dependencia actúan alternativamente",
+    "paragraphs": [
+      "Cuando se corta la corriente en dos zonas en momentos diferentes, explica si comparten cuadro o tienen protecciones separadas. Una incidencia puede estar relacionada con el reparto o con cargas distintas, y el patrón no demuestra por sí solo una causa.",
+      "El técnico puede comprobar los circuitos y delimitar qué actuación corresponde a cada parte. Es útil una propuesta que detalle las comprobaciones, no únicamente los dispositivos que se piensa cambiar."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "La Puebla de Montalbán",
+    "heading": "Telefonillo que abre la puerta sin mantener una conversación clara",
+    "paragraphs": [
+      "Al describir esta avería, distingue si la voz del visitante no llega al interior, si sucede al revés o si se pierde la comunicación completa. Informa si sucede a todos los usuarios del acceso.",
+      "La revisión puede centrarse en la comunicación sin instalar un sistema nuevo necesariamente. Si se requiere sustituir el terminal, debe verificarse la compatibilidad con la placa y sus dispositivos."
+    ],
+    "service": "porteros"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Magán",
+    "heading": "El cable de TV se ha deteriorado entre el tejado y las habitaciones",
+    "paragraphs": [
+      "Si han transcurrido años desde la instalación y aparecen cortes irregulares, una revisión del cableado puede resultar tan importante como medir la señal de la antena. Los conectores, repartos y cambios de recorrido pueden influir en la calidad final.",
+      "El técnico valora qué tramos siguen siendo aprovechables. El presupuesto puede limitarse a los cambios necesarios sin intervenir sobre todos los elementos existentes."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Mocejón",
+    "heading": "El alumbrado de una estancia funciona solo en algunos interruptores",
+    "paragraphs": [
+      "Si un punto de luz se controla desde varios mandos y deja de responder a uno de ellos, describe cómo se utilizaba antes y qué otros interruptores siguen funcionando. Es información útil sin desmontar los mecanismos.",
+      "La comprobación permite distinguir un fallo localizado de un problema de alimentación. Antes de presupuestar una renovación conviene identificar el elemento averiado y las condiciones de su circuito."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Nambroca",
+    "heading": "Instalación de una cámara con visionado desde un monitor interior",
+    "paragraphs": [
+      "Para una vivienda, puede ser preferible consultar las imágenes desde un equipo local en lugar de depender únicamente de una aplicación. Indica si necesitas observar las cámaras en una pantalla, recibir avisos o conservar grabaciones.",
+      "Las soluciones compatibles varían según el equipo y la red. Una propuesta debe identificar dónde se almacenan las imágenes y quién puede acceder a ellas, respetando la privacidad de otros espacios."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Navahermosa",
+    "heading": "Valorar internet por satélite para una casa en entorno de los Montes de Toledo",
+    "paragraphs": [
+      "La existencia de relieve alrededor de la vivienda no significa que la conexión satelital funcione o falle por igual en todo el municipio. Para instalar el terminal se comprueba qué emplazamiento concreto permite su recepción y mantenimiento.",
+      "Si hay varias habitaciones separadas, se analiza también la distribución local. La disponibilidad, velocidad real y condiciones del plan requieren evaluación en la dirección; no se deducen de otro cliente."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Noblejas",
+    "heading": "Un circuito de alumbrado pierde corriente al encender varios puntos",
+    "paragraphs": [
+      "Si el fallo coincide con la puesta en marcha de varias luminarias, apunta qué zonas dejan de funcionar y si otros equipos del edificio conservan corriente. Esa descripción facilita una comprobación profesional del circuito.",
+      "Se valora el estado de las cargas, conexiones y dispositivos de protección. No conviene modificar las protecciones sin comprobar que la instalación reúne las condiciones necesarias."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Oropesa",
+    "heading": "Conservar una instalación de cámaras al cambiar el grabador",
+    "paragraphs": [
+      "Si el grabador falla y se plantea uno nuevo, conviene identificar el sistema de vídeo utilizado y cuántas cámaras se desea conservar. La compatibilidad debe comprobarse incluso si los equipos parecen similares exteriormente.",
+      "Si existen registros que necesitan conservarse, acuerda con su titular cómo protegerlos antes de intervenir. El presupuesto distingue grabador, almacenamiento y posibles cambios de equipos asociados."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Pantoja",
+    "heading": "Los enchufes de una zona fallan sin que se dispare la protección",
+    "paragraphs": [
+      "A veces un defecto de conexión deja sin alimentación varias tomas sin que coincida con la actuación visible de una protección. Si observas calentamiento, olor o deterioro, deja de utilizar esas tomas.",
+      "La revisión profesional puede identificar las conexiones y el recorrido afectados incluso si visualmente el cuadro parece normal. No es necesario acceder al interior del mecanismo para preparar el aviso."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Recas",
+    "heading": "Nuevas tomas de TV sin perder señal en las habitaciones actuales",
+    "paragraphs": [
+      "Si se pretende añadir televisión en otra estancia, indica el trazado disponible y qué tomas deben conservar sus buenas condiciones. La ampliación puede afectar al reparto de señal si se realiza sin comprobar los niveles.",
+      "El presupuesto debe especificar materiales y acabados, así como revisar las tomas anteriores junto con la nueva. Se valora un amplificador solo cuando las mediciones justifiquen su necesidad."
+    ],
+    "service": "amplificacion"
+  },
+  {
+    "province": "toledo",
+    "municipality": "San Pablo de los Montes",
+    "heading": "Proteger una propiedad rural con acceso autorizado y energía limitada",
+    "paragraphs": [
+      "Si la vivienda o finca no dispone de corriente de forma permanente, conviene definir cuánto tiempo necesita funcionar el sistema y si debe conservar imágenes durante las ausencias. El tipo de conexión disponible condiciona también los avisos remotos.",
+      "La autonomía depende del modelo y las condiciones del emplazamiento. Se debe acordar cómo se mantendrá el equipo, quién consultará los registros y qué zonas pertenecen realmente a la propiedad."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Santa Cruz de la Zarza",
+    "heading": "El diferencial se dispara después de una avería de agua dentro de casa",
+    "paragraphs": [
+      "Si se ha producido una filtración o fuga, informa de los espacios y aparatos afectados y evita manipular conexiones húmedas. No es imprescindible retirar ningún mecanismo para solicitar una revisión.",
+      "El profesional determina cuándo puede intervenirse con seguridad y comprueba qué circuito o componentes requieren reparación. Un corte de protección no indica por sí solo que haya que cambiar el diferencial."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Santa Cruz del Retamar",
+    "heading": "Internet para una casa con varias construcciones separadas",
+    "paragraphs": [
+      "Una conexión que funciona junto al router puede no cubrir una dependencia separada. Antes de instalar Starlink interesa conocer qué espacios necesitan datos y qué posibilidades existen para distribuirlos dentro de la propiedad.",
+      "Se estudia el terminal en su emplazamiento y, de forma separada, cómo llegan los datos a los equipos. La instalación satelital puede necesitar una red interior adicional según el uso."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Santa Olalla",
+    "heading": "Cambiar el portero por vídeo sin reformar todos los interiores",
+    "paragraphs": [
+      "Si una familia o comunidad quiere renovar el sistema, primero conviene identificar los equipos y recorridos existentes. Una misma cantidad de hilos no implica que todos los sistemas acepten el mismo cableado.",
+      "El técnico puede valorar si algunos elementos se pueden mantener, pero debe presupuestar de forma separada las piezas, adaptaciones y comprobaciones requeridas."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Villaluenga de la Sagra",
+    "heading": "Una avería en el cuadro afecta a los equipos de comunicaciones de la casa",
+    "paragraphs": [
+      "Cuando caen la televisión, la red y otros aparatos a la vez, conviene saber si todos dependen de un mismo circuito eléctrico. En caso de recuperarse la corriente, anota cuáles vuelven a funcionar y cuáles permanecen apagados.",
+      "El diagnóstico clasifica las partes afectadas, diferenciando el suministro eléctrico de los equipos de recepción y datos. No hace falta sustituir todos ellos por una sola incidencia inicial."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Yeles",
+    "heading": "Instalar cámaras en una vivienda con conexión mediante wifi",
+    "paragraphs": [
+      "Si quieres una cámara wifi, verifica que existe cobertura de esa red en el punto de instalación y que cuenta con la alimentación necesaria. Que el router funcione correctamente dentro de casa no garantiza conexión suficiente en cualquier exterior.",
+      "El técnico puede valorar otra solución compatible si se necesitan grabaciones estables. El sistema debe limitarse a espacios autorizados y las cuentas han de quedar administradas por el propietario."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Yepes",
+    "heading": "Recuperar los canales por satélite después de sustituir el receptor",
+    "paragraphs": [
+      "Si el receptor ha sido cambiado y faltan algunos servicios, informa de qué equipo anterior los recibía y cuál es el modelo nuevo. Puede existir un problema de configuración o compatibilidad con la instalación, sin que la parabólica esté desplazada.",
+      "Antes de modificar la orientación, se comprueban las características de la señal, LNB y reparto. Conviene saber también qué servicios siguen disponibles según sus condiciones vigentes."
+    ],
+    "service": "parabolicas"
+  },
+  {
+    "province": "toledo",
+    "municipality": "Yuncler",
+    "heading": "El automático se dispara tras instalar una nueva luminaria",
+    "paragraphs": [
+      "Si una luz recién instalada coincide con pérdidas de corriente, explica qué zonas están afectadas y no intentes repetir la incidencia para demostrarla. Puede ser un problema del elemento nuevo o de la parte de instalación a la que se conecta.",
+      "La revisión verifica el circuito y sus protecciones y decide qué reparación resulta necesaria. Un cambio de calibre no resuelve automáticamente un defecto existente."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Albares",
+    "heading": "Una parte de la vivienda conserva luz después de un corte general",
+    "paragraphs": [
+      "Si otros inmuebles ya tienen suministro, pero en tu casa solo funcionan algunas estancias, señala qué protecciones y circuitos parecen implicados sin abrir el cuadro. En ocasiones hay una avería de un equipo además del incidente eléctrico inicial.",
+      "La revisión identifica las partes realmente afectadas y ordena las actuaciones para poder restaurar el servicio. No debe darse por averiado todo el cuadro antes de hacer comprobaciones."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Alcocer",
+    "heading": "Cámaras para una finca cuyo acceso a internet es ocasional",
+    "paragraphs": [
+      "Una finca puede necesitar conservar imágenes localmente incluso en periodos sin conexión de datos. Si también se quieren notificaciones, será necesario valorar una conectividad compatible con los equipos y su permanencia durante las ausencias.",
+      "El presupuesto debe distinguir almacenamiento, comunicaciones y necesidades eléctricas; los equipos autónomos exigen prever su mantenimiento. Las zonas grabadas deben limitarse a la propiedad y espacios autorizados."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Alcolea del Pinar",
+    "heading": "Conectar una casa y una zona de trabajo con necesidades diferentes",
+    "paragraphs": [
+      "Si la conexión debe servir a una estancia de uso doméstico y a otra de trabajo, indica qué equipos necesitan comunicación estable. Una única red inalámbrica puede no cubrir todas las zonas incluso cuando existe una buena conexión principal.",
+      "Al comparar Starlink con las opciones de acceso disponibles se verifica la posibilidad en la dirección, el emplazamiento y las necesidades de distribución. El servicio contratado y el montaje pueden tener costes separados."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Almoguera",
+    "heading": "Una instalación de alumbrado exterior presenta fallos intermitentes",
+    "paragraphs": [
+      "Si unas luces dejaron de funcionar mientras otras se mantienen, anota si dependen del mismo sistema de mando. La revisión puede centrarse en la parte afectada sin atribuir el problema a una protección que también sirve a otros circuitos.",
+      "No manipules cajas expuestas a humedad o con daños visibles. Facilita al técnico una descripción del uso de la instalación para concretar el alcance de la visita."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Almonacid de Zorita",
+    "heading": "Instalar televisión por satélite para una estancia familiar",
+    "paragraphs": [
+      "Antes de elegir receptor, conviene decidir si la señal se verá en un único televisor o si existe un reparto para varias habitaciones. Que una toma incluya conexión de satélite no asegura que la instalación pueda entregar todos los servicios deseados.",
+      "La evaluación identifica los programas que se quieren recibir y las características de la captación y la distribución. Los contenidos sujetos a abono deben distinguirse de los que se reciben libremente."
+    ],
+    "service": "parabolicas"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Aranzueque",
+    "heading": "Un televisor pierde señal después de una modificación interior",
+    "paragraphs": [
+      "Si el problema apareció al mover la televisión de posición o sustituir sus cables, describe si ocurre también cuando se utiliza otra toma. Una avería que se manifiesta en un único punto no justifica automáticamente revisar toda la antena exterior.",
+      "El técnico puede medir en la instalación y distinguir el cable del televisor, la toma y la distribución. Solo se interviene en otros equipos si es necesario."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Armuña de Tajuña",
+    "heading": "Cámaras autónomas para vigilar espacios autorizados de la finca",
+    "paragraphs": [
+      "Si no hay electricidad de red, define si se desea una cámara que grabe de forma autónoma o un sistema capaz de comunicar eventos al propietario. Las prestaciones de batería, almacenamiento y conectividad no son iguales en todos los equipos.",
+      "La valoración debe incluir las condiciones ambientales y el mantenimiento realista que podrá recibir el sistema. No basta con comprar un modelo solar sin estudiar la alimentación y el uso previsto."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Heras de Ayuso",
+    "heading": "Los equipos de datos se apagan cuando cae una protección eléctrica",
+    "paragraphs": [
+      "Indica si el router, cámaras u otros aparatos pierden corriente al mismo tiempo que las tomas de una zona, y si todos vuelven a funcionar después. Puede existir un problema de alimentación ajeno al funcionamiento de la red.",
+      "El técnico separa la revisión del circuito del diagnóstico de cada aparato que permanece averiado. Una reparación bien definida identifica qué equipos han sido comprobados."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Lupiana",
+    "heading": "Comprobar internet satelital cuando hay obstáculos cerca de la casa",
+    "paragraphs": [
+      "Antes de valorar una terminal en una casa con tejado, jardín o terreno próximo, se necesita saber qué lugares pueden utilizarse y si permiten las condiciones de recepción del proveedor. No es suficiente fijarse únicamente en la distancia al centro urbano.",
+      "El montaje debe incluir un recorrido ordenado de cable, alimentación y acceso a mantenimiento. Si el wifi actual falla solo en alguna estancia, conviene estudiar también la distribución interior."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Malaguilla",
+    "heading": "Un corte de corriente deja sin servicio un acceso o automatismo exterior",
+    "paragraphs": [
+      "Si un mecanismo de acceso no responde después de un apagón, comprueba únicamente sus funciones habituales de uso sin abrir cajas o motores. Indica si otras cargas han vuelto a funcionar o permanecen sin electricidad.",
+      "La revisión profesional distingue alimentación y dispositivo de acceso. Cada actuación se plantea según los elementos afectados y los trabajos que realmente se autoricen."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Mohernando",
+    "heading": "Videoportero para una casa con acceso a cierta distancia",
+    "paragraphs": [
+      "Si el acceso exterior no se encuentra junto a la vivienda, conviene valorar el recorrido de comunicación y alimentación antes de elegir el equipo. Un monitor y una placa compatibles todavía necesitan una instalación que cumpla sus requisitos.",
+      "El presupuesto debe indicar si se instalará un recorrido nuevo o se aprovechará uno existente tras comprobarlo, y qué funciones de llamada y apertura quedan incluidas."
+    ],
+    "service": "videoporteros"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Orea",
+    "heading": "Conexión por satélite en un entorno de montaña: plan de instalación y mantenimiento",
+    "paragraphs": [
+      "En una casa donde el acceso exterior puede complicarse en invierno interesa un montaje seguro y mantenible. Las condiciones cambian según la ubicación real y obstáculos del terreno, por lo que procede comprobar la disponibilidad y el emplazamiento concreto.",
+      "Si la vivienda no cuenta con una alimentación permanente se debe analizar también esa necesidad. El acceso a internet no queda garantizado únicamente por instalar una antena."
+    ],
+    "service": "starlink"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Peñalver",
+    "heading": "Un aparato auxiliar deja sin luz una zona de la vivienda",
+    "paragraphs": [
+      "Si el fallo coincide con la puesta en marcha de un equipo, evita seguir conectándolo para verificarlo. Informa de qué zona se queda sin corriente y de si otras protecciones mantienen el suministro.",
+      "La revisión determina si la reparación corresponde al circuito, al equipo o a un elemento de protección. El alcance se concreta una vez localizado el defecto."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Peralejos de las Truchas",
+    "heading": "Planificar cámaras para una propiedad aislada y de uso temporal",
+    "paragraphs": [
+      "En una casa que puede quedar desocupada durante semanas, interesa precisar si habrá corriente y conexión a internet durante esos periodos. Si no se dispone de ellas, se debe valorar qué grabación o comunicación pueden ofrecer los modelos autónomos.",
+      "El mantenimiento y la conservación de imágenes deben formar parte de la propuesta. No se presupone disponibilidad continua de alertas ni se deben captar áreas ajenas a la propiedad."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Torre del Burgo",
+    "heading": "El cuadro pierde suministro cada vez que se utiliza una conexión exterior",
+    "paragraphs": [
+      "Si el fallo se manifiesta al utilizar un mecanismo exterior, detén su uso y señala si otras cargas quedan afectadas. La humedad, el desgaste o el aparato conectado son posibles causas que deben comprobarse profesionalmente.",
+      "La actuación debe recuperar la alimentación manteniendo las protecciones adecuadas. No conviene sustituir un diferencial o automático sin haber analizado el circuito implicado."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Tórtola de Henares",
+    "heading": "La televisión funciona en algunas habitaciones tras cambiar un amplificador",
+    "paragraphs": [
+      "Si el problema apareció después de una intervención en la cabecera o un amplificador, informa de qué tomas se ven afectadas y qué funcionaba antes. Un equipo nuevo no garantiza que el resto de la distribución haya quedado ajustado.",
+      "La comprobación puede medir la señal en las salidas y tomas, y ajustar o reparar solo los elementos necesarios para conservar la recepción en toda la vivienda."
+    ],
+    "service": "tdt"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Trillo",
+    "heading": "Videovigilancia de una instalación con grabación en varios puntos",
+    "paragraphs": [
+      "Si se quiere reunir varias cámaras en un único sistema, define de antemano qué áreas autorizadas se desean proteger y cómo se consultarán los registros. Hay que elegir una solución compatible con los equipos y con la instalación del inmueble.",
+      "El presupuesto diferencia cámaras, grabador y almacenamiento, así como los requisitos de energía y datos. Se acuerda también quién tendrá acceso a visualizar o recuperar las imágenes."
+    ],
+    "service": "camaras"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Valdenuño Fernández",
+    "heading": "El alumbrado se corta cuando se usan ciertos enchufes",
+    "paragraphs": [
+      "Si una avería parece afectar a funciones distintas de la instalación, detalla qué luces o tomas dejan de funcionar simultáneamente. La relación entre ellas deberá comprobarse, incluso si están ubicadas en habitaciones diferentes.",
+      "El diagnóstico profesional permite localizar el tramo y las condiciones de su protección. No se recomienda cambiar el cuadro completo ni sustituir dispositivos sin pruebas."
+    ],
+    "service": "electricidad"
+  },
+  {
+    "province": "guadalajara",
+    "municipality": "Viñuelas",
+    "heading": "Conexión a internet de una vivienda en la que solo hay datos móviles",
+    "paragraphs": [
+      "Si la cobertura móvil varía en el inmueble, merece la pena comparar las opciones de acceso disponibles y sus condiciones comerciales antes de contratar un servicio satelital. El lugar exacto de uso es decisivo para valorar cada alternativa.",
+      "Si se opta por Starlink, se planifica su emplazamiento, alimentación y recorrido al interior. La red local debe dimensionarse según las zonas y dispositivos que necesitan conexión."
+    ],
+    "service": "starlink"
+  }
+]

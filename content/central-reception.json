@@ -1,0 +1,6790 @@
+{
+  "reviewed": "2026-12-11",
+  "sources": {
+    "plan": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-6004",
+    "coordinates": "https://www.ign.es/resources/ane/Informacion_Geografica_Destacada/IGN_INFOGEO_MUNICIPIOS.xlsx",
+    "coordinatesSha256": "69c5eccb29e19582e81249201d5cfcb43f5097361428e1f0a1a7996478afd4bb",
+    "coordinatesRevision": "20/10/2025",
+    "coordinatesLicense": "CC BY 4.0 ign.es, 2025"
+  },
+  "zones": {
+    "Guadalajara": [
+      29,
+      43,
+      37,
+      47,
+      31,
+      40,
+      44,
+      28
+    ],
+    "Zaragoza Sur": [
+      39,
+      33,
+      32,
+      27,
+      30,
+      34,
+      25,
+      38
+    ],
+    "Teruel": [
+      39,
+      41,
+      32,
+      23,
+      30,
+      34,
+      25,
+      26
+    ],
+    "Madrid": [
+      33,
+      41,
+      32,
+      34,
+      25,
+      26,
+      22,
+      38
+    ],
+    "Ciudad Real": [
+      30,
+      21,
+      32,
+      48,
+      25,
+      28,
+      27,
+      43
+    ],
+    "Toledo": [
+      40,
+      31,
+      47,
+      37,
+      25,
+      29,
+      45,
+      23
+    ]
+  },
+  "towns": {
+    "guadalajara": {
+      "Abánades": {
+        "ine": "19001",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.892662,
+          -2.485373
+        ]
+      },
+      "Ablanque": {
+        "ine": "19002",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.898076,
+          -2.229019
+        ]
+      },
+      "Adobes": {
+        "ine": "19003",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.676239,
+          -1.678703
+        ]
+      },
+      "Alaminos": {
+        "ine": "19004",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.863423,
+          -2.726299
+        ]
+      },
+      "Alarilla": {
+        "ine": "19005",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.849697,
+          -3.105602
+        ]
+      },
+      "Albalate de Zorita": {
+        "ine": "19006",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.308399,
+          -2.844106
+        ]
+      },
+      "Albares": {
+        "ine": "19007",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.307489,
+          -3.012445
+        ]
+      },
+      "Albendiego": {
+        "ine": "19008",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.226863,
+          -3.051857
+        ]
+      },
+      "Alcocer": {
+        "ine": "19009",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.470154,
+          -2.609799
+        ]
+      },
+      "Alcolea de las Peñas": {
+        "ine": "19010",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.209689,
+          -2.785053
+        ]
+      },
+      "Alcolea del Pinar": {
+        "ine": "19011",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.035986,
+          -2.466885
+        ]
+      },
+      "Alcoroches": {
+        "ine": "19013",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.626327,
+          -1.746689
+        ]
+      },
+      "Aldeanueva de Guadalajara": {
+        "ine": "19015",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.682073,
+          -3.047269
+        ]
+      },
+      "Algar de Mesa": {
+        "ine": "19016",
+        "zones": [
+          "Zaragoza Sur"
+        ],
+        "coordinates": [
+          41.134245,
+          -1.95879
+        ]
+      },
+      "Algora": {
+        "ine": "19017",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.964108,
+          -2.66666
+        ]
+      },
+      "Alhóndiga": {
+        "ine": "19018",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.525176,
+          -2.824864
+        ]
+      },
+      "Alique": {
+        "ine": "19019",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.586332,
+          -2.643975
+        ]
+      },
+      "Almadrones": {
+        "ine": "19020",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.901765,
+          -2.774445
+        ]
+      },
+      "Almoguera": {
+        "ine": "19021",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.297663,
+          -2.98187
+        ]
+      },
+      "Almonacid de Zorita": {
+        "ine": "19022",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.329,
+          -2.851939
+        ]
+      },
+      "Alocén": {
+        "ine": "19023",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.574443,
+          -2.750422
+        ]
+      },
+      "Alovera": {
+        "ine": "19024",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.595036,
+          -3.248201
+        ]
+      },
+      "Alustante": {
+        "ine": "19027",
+        "zones": [
+          "Teruel"
+        ],
+        "coordinates": [
+          40.616083,
+          -1.658532
+        ]
+      },
+      "Angón": {
+        "ine": "19031",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.066755,
+          -2.853995
+        ]
+      },
+      "Anguita": {
+        "ine": "19032",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.02563,
+          -2.36927
+        ]
+      },
+      "Anquela del Ducado": {
+        "ine": "19033",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.969713,
+          -2.129318
+        ]
+      },
+      "Anquela del Pedregal": {
+        "ine": "19034",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.743461,
+          -1.736846
+        ]
+      },
+      "Aranzueque": {
+        "ine": "19036",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.492535,
+          -3.076986
+        ]
+      },
+      "Arbancón": {
+        "ine": "19037",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.964098,
+          -3.115544
+        ]
+      },
+      "Arbeteta": {
+        "ine": "19038",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.669595,
+          -2.403202
+        ]
+      },
+      "Argecilla": {
+        "ine": "19039",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.88303,
+          -2.818119
+        ]
+      },
+      "Armallones": {
+        "ine": "19040",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.73678,
+          -2.30349
+        ]
+      },
+      "Armuña de Tajuña": {
+        "ine": "19041",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.531091,
+          -3.031346
+        ]
+      },
+      "Arroyo de las Fraguas": {
+        "ine": "19042",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.103041,
+          -3.131401
+        ]
+      },
+      "Atanzón": {
+        "ine": "19043",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.666226,
+          -2.997864
+        ]
+      },
+      "Atienza": {
+        "ine": "19044",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.199975,
+          -2.871013
+        ]
+      },
+      "Auñón": {
+        "ine": "19045",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.516784,
+          -2.79105
+        ]
+      },
+      "Azuqueca de Henares": {
+        "ine": "19046",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.565382,
+          -3.268326
+        ]
+      },
+      "Baides": {
+        "ine": "19047",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.006819,
+          -2.775769
+        ]
+      },
+      "Baños de Tajo": {
+        "ine": "19048",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.718409,
+          -1.97125
+        ]
+      },
+      "Bañuelos": {
+        "ine": "19049",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.286025,
+          -2.914636
+        ]
+      },
+      "Barriopedro": {
+        "ine": "19050",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.789469,
+          -2.752832
+        ]
+      },
+      "Berninches": {
+        "ine": "19051",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.57152,
+          -2.801181
+        ]
+      },
+      "Brihuega": {
+        "ine": "19053",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.758904,
+          -2.870169
+        ]
+      },
+      "Budia": {
+        "ine": "19054",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.628192,
+          -2.756082
+        ]
+      },
+      "Bujalaro": {
+        "ine": "19055",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.936649,
+          -2.883551
+        ]
+      },
+      "Bustares": {
+        "ine": "19057",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.135911,
+          -3.072352
+        ]
+      },
+      "Cabanillas del Campo": {
+        "ine": "19058",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.636468,
+          -3.233502
+        ]
+      },
+      "Campillo de Dueñas": {
+        "ine": "19059",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.883839,
+          -1.684594
+        ]
+      },
+      "Campillo de Ranas": {
+        "ine": "19060",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.084922,
+          -3.313894
+        ]
+      },
+      "Campisábalos": {
+        "ine": "19061",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.2673,
+          -3.145448
+        ]
+      },
+      "Canredondo": {
+        "ine": "19064",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.81297,
+          -2.493302
+        ]
+      },
+      "Cantalojas": {
+        "ine": "19065",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.234662,
+          -3.2465
+        ]
+      },
+      "Cañizar": {
+        "ine": "19066",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.768319,
+          -3.066283
+        ]
+      },
+      "Casa de Uceda": {
+        "ine": "19070",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.843096,
+          -3.371323
+        ]
+      },
+      "Casas de San Galindo": {
+        "ine": "19073",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.871909,
+          -2.95794
+        ]
+      },
+      "Caspueñas": {
+        "ine": "19074",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.693323,
+          -2.979059
+        ]
+      },
+      "Castejón de Henares": {
+        "ine": "19075",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.937425,
+          -2.786439
+        ]
+      },
+      "Castellar de la Muela": {
+        "ine": "19076",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.818691,
+          -1.759604
+        ]
+      },
+      "Castilforte": {
+        "ine": "19078",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.557145,
+          -2.431983
+        ]
+      },
+      "Castilnuevo": {
+        "ine": "19079",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.813997,
+          -1.857939
+        ]
+      },
+      "Cendejas de Enmedio": {
+        "ine": "19080",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.981574,
+          -2.872471
+        ]
+      },
+      "Cendejas de la Torre": {
+        "ine": "19081",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.979213,
+          -2.850659
+        ]
+      },
+      "Centenera": {
+        "ine": "19082",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.652883,
+          -3.054897
+        ]
+      },
+      "Checa": {
+        "ine": "19103",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.58623,
+          -1.790819
+        ]
+      },
+      "Chequilla": {
+        "ine": "19104",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.605669,
+          -1.828618
+        ]
+      },
+      "Chillarón del Rey": {
+        "ine": "19106",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.596802,
+          -2.692923
+        ]
+      },
+      "Chiloeches": {
+        "ine": "19105",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.573,
+          -3.161646
+        ]
+      },
+      "Cifuentes": {
+        "ine": "19086",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.786603,
+          -2.620872
+        ]
+      },
+      "Cincovillas": {
+        "ine": "19087",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.204825,
+          -2.818591
+        ]
+      },
+      "Ciruelas": {
+        "ine": "19088",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.750084,
+          -3.088939
+        ]
+      },
+      "Ciruelos del Pinar": {
+        "ine": "19089",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.008248,
+          -2.220538
+        ]
+      },
+      "Cobeta": {
+        "ine": "19090",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.865502,
+          -2.141813
+        ]
+      },
+      "Cogollor": {
+        "ine": "19091",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.848088,
+          -2.744368
+        ]
+      },
+      "Cogolludo": {
+        "ine": "19092",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.947374,
+          -3.088744
+        ]
+      },
+      "Condemios de Abajo": {
+        "ine": "19095",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.21908,
+          -3.10753
+        ]
+      },
+      "Condemios de Arriba": {
+        "ine": "19096",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.216069,
+          -3.125444
+        ]
+      },
+      "Congostrina": {
+        "ine": "19097",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.037564,
+          -2.985973
+        ]
+      },
+      "Copernal": {
+        "ine": "19098",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.867002,
+          -3.057062
+        ]
+      },
+      "Corduente": {
+        "ine": "19099",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.842569,
+          -1.978586
+        ]
+      },
+      "Driebes": {
+        "ine": "19107",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.245235,
+          -3.042599
+        ]
+      },
+      "Durón": {
+        "ine": "19108",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.625808,
+          -2.725555
+        ]
+      },
+      "El Cardoso de la Sierra": {
+        "ine": "19067",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.096744,
+          -3.464662
+        ]
+      },
+      "El Casar": {
+        "ine": "19071",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.702456,
+          -3.427871
+        ]
+      },
+      "El Cubillo de Uceda": {
+        "ine": "19102",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.823573,
+          -3.406174
+        ]
+      },
+      "El Olivar": {
+        "ine": "19200",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.606112,
+          -2.74948
+        ]
+      },
+      "El Ordial": {
+        "ine": "19203",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.128269,
+          -3.114589
+        ]
+      },
+      "El Pedregal": {
+        "ine": "19213",
+        "zones": [
+          "Teruel"
+        ],
+        "coordinates": [
+          40.779934,
+          -1.57101
+        ]
+      },
+      "El Pobo de Dueñas": {
+        "ine": "19222",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.777304,
+          -1.650098
+        ]
+      },
+      "El Recuenco": {
+        "ine": "19232",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.615321,
+          -2.339336
+        ]
+      },
+      "El Sotillo": {
+        "ine": "19260",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.880852,
+          -2.634041
+        ]
+      },
+      "Embid": {
+        "ine": "19109",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.972188,
+          -1.712201
+        ]
+      },
+      "Escamilla": {
+        "ine": "19110",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.549285,
+          -2.562697
+        ]
+      },
+      "Escariche": {
+        "ine": "19111",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.408291,
+          -3.055861
+        ]
+      },
+      "Escopete": {
+        "ine": "19112",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.415452,
+          -3.007838
+        ]
+      },
+      "Espinosa de Henares": {
+        "ine": "19113",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.904681,
+          -3.071956
+        ]
+      },
+      "Esplegares": {
+        "ine": "19114",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.856499,
+          -2.370371
+        ]
+      },
+      "Establés": {
+        "ine": "19115",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.008178,
+          -2.024009
+        ]
+      },
+      "Estriégana": {
+        "ine": "19116",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.057466,
+          -2.523998
+        ]
+      },
+      "Fontanar": {
+        "ine": "19117",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.726084,
+          -3.175921
+        ]
+      },
+      "Fuembellida": {
+        "ine": "19118",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.755638,
+          -1.998893
+        ]
+      },
+      "Fuencemillán": {
+        "ine": "19119",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.923494,
+          -3.100318
+        ]
+      },
+      "Fuentelahiguera de Albatages": {
+        "ine": "19120",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.785266,
+          -3.307703
+        ]
+      },
+      "Fuentelencina": {
+        "ine": "19121",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.517392,
+          -2.882151
+        ]
+      },
+      "Fuentelsaz": {
+        "ine": "19122",
+        "zones": [
+          "Zaragoza Sur"
+        ],
+        "coordinates": [
+          41.073412,
+          -1.832031
+        ]
+      },
+      "Fuentelviejo": {
+        "ine": "19123",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.526129,
+          -2.985085
+        ]
+      },
+      "Fuentenovilla": {
+        "ine": "19124",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.365435,
+          -3.094158
+        ]
+      },
+      "Gajanejos": {
+        "ine": "19125",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.842443,
+          -2.89268
+        ]
+      },
+      "Galápagos": {
+        "ine": "19126",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.694809,
+          -3.337288
+        ]
+      },
+      "Galve de Sorbe": {
+        "ine": "19127",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.223839,
+          -3.18329
+        ]
+      },
+      "Gascueña de Bornova": {
+        "ine": "19129",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.142081,
+          -3.019773
+        ]
+      },
+      "Guadalajara": {
+        "ine": "19130",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.633609,
+          -3.167414
+        ]
+      },
+      "Henche": {
+        "ine": "19132",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.714529,
+          -2.707601
+        ]
+      },
+      "Heras de Ayuso": {
+        "ine": "19133",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.790704,
+          -3.099503
+        ]
+      },
+      "Herrería": {
+        "ine": "19134",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.88752,
+          -1.961062
+        ]
+      },
+      "Hiendelaencina": {
+        "ine": "19135",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.082663,
+          -3.004663
+        ]
+      },
+      "Hijes": {
+        "ine": "19136",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.2518,
+          -2.999626
+        ]
+      },
+      "Hita": {
+        "ine": "19138",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.825145,
+          -3.049964
+        ]
+      },
+      "Hombrados": {
+        "ine": "19139",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.801379,
+          -1.685544
+        ]
+      },
+      "Hontoba": {
+        "ine": "19142",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.455516,
+          -3.042155
+        ]
+      },
+      "Horche": {
+        "ine": "19143",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.565544,
+          -3.063967
+        ]
+      },
+      "Hortezuela de Océn": {
+        "ine": "19145",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.952217,
+          -2.415639
+        ]
+      },
+      "Huérmeces del Cerro": {
+        "ine": "19147",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.052777,
+          -2.796336
+        ]
+      },
+      "Huertahernando": {
+        "ine": "19148",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.823542,
+          -2.286841
+        ]
+      },
+      "Hueva": {
+        "ine": "19150",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.462599,
+          -2.960656
+        ]
+      },
+      "Humanes": {
+        "ine": "19151",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.827354,
+          -3.15416
+        ]
+      },
+      "Illana": {
+        "ine": "19152",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.183975,
+          -2.908451
+        ]
+      },
+      "Iniéstola": {
+        "ine": "19153",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.994044,
+          -2.371074
+        ]
+      },
+      "Irueste": {
+        "ine": "19155",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.611146,
+          -2.88998
+        ]
+      },
+      "Jadraque": {
+        "ine": "19156",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.925443,
+          -2.923218
+        ]
+      },
+      "Jirueque": {
+        "ine": "19157",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.964036,
+          -2.902699
+        ]
+      },
+      "La Bodera": {
+        "ine": "19052",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.135059,
+          -2.887319
+        ]
+      },
+      "La Huerce": {
+        "ine": "19146",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.152503,
+          -3.170005
+        ]
+      },
+      "La Mierla": {
+        "ine": "19182",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.937569,
+          -3.235869
+        ]
+      },
+      "La Miñosa": {
+        "ine": "19185",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.179074,
+          -2.931926
+        ]
+      },
+      "La Olmeda de Jadraque": {
+        "ine": "19202",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.1262,
+          -2.739373
+        ]
+      },
+      "La Toba": {
+        "ine": "19269",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.004046,
+          -2.982123
+        ]
+      },
+      "La Yunta": {
+        "ine": "19332",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.914501,
+          -1.684374
+        ]
+      },
+      "Las Inviernas": {
+        "ine": "19154",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.872311,
+          -2.670448
+        ]
+      },
+      "Las Navas de Jadraque": {
+        "ine": "19197",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.104161,
+          -3.087973
+        ]
+      },
+      "Ledanca": {
+        "ine": "19159",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.868199,
+          -2.844109
+        ]
+      },
+      "Loranca de Tajuña": {
+        "ine": "19160",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.447812,
+          -3.116273
+        ]
+      },
+      "Lupiana": {
+        "ine": "19161",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.610501,
+          -3.053216
+        ]
+      },
+      "Luzaga": {
+        "ine": "19162",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.973138,
+          -2.445911
+        ]
+      },
+      "Luzón": {
+        "ine": "19163",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.026765,
+          -2.277112
+        ]
+      },
+      "Majaelrayo": {
+        "ine": "19165",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.112228,
+          -3.302068
+        ]
+      },
+      "Málaga del Fresno": {
+        "ine": "19166",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.789672,
+          -3.248083
+        ]
+      },
+      "Malaguilla": {
+        "ine": "19167",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.821903,
+          -3.25732
+        ]
+      },
+      "Mandayona": {
+        "ine": "19168",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.956319,
+          -2.74942
+        ]
+      },
+      "Mantiel": {
+        "ine": "19169",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.619059,
+          -2.661988
+        ]
+      },
+      "Maranchón": {
+        "ine": "19170",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.046523,
+          -2.204737
+        ]
+      },
+      "Marchamalo": {
+        "ine": "19171",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.669493,
+          -3.202444
+        ]
+      },
+      "Masegoso de Tajuña": {
+        "ine": "19172",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.825213,
+          -2.696217
+        ]
+      },
+      "Matarrubia": {
+        "ine": "19173",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.867417,
+          -3.292194
+        ]
+      },
+      "Matillas": {
+        "ine": "19174",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.952656,
+          -2.84295
+        ]
+      },
+      "Mazarete": {
+        "ine": "19175",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.001066,
+          -2.159858
+        ]
+      },
+      "Mazuecos": {
+        "ine": "19176",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.261565,
+          -3.008682
+        ]
+      },
+      "Medranda": {
+        "ine": "19177",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.982916,
+          -2.937778
+        ]
+      },
+      "Megina": {
+        "ine": "19178",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.639074,
+          -1.869334
+        ]
+      },
+      "Membrillera": {
+        "ine": "19179",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.948078,
+          -2.979972
+        ]
+      },
+      "Miedes de Atienza": {
+        "ine": "19181",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.267157,
+          -2.963842
+        ]
+      },
+      "Millana": {
+        "ine": "19184",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.507273,
+          -2.571047
+        ]
+      },
+      "Milmarcos": {
+        "ine": "19183",
+        "zones": [
+          "Zaragoza Sur"
+        ],
+        "coordinates": [
+          41.085956,
+          -1.876341
+        ]
+      },
+      "Mirabueno": {
+        "ine": "19186",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.944093,
+          -2.724917
+        ]
+      },
+      "Miralrío": {
+        "ine": "19187",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.888972,
+          -2.943317
+        ]
+      },
+      "Mochales": {
+        "ine": "19188",
+        "zones": [
+          "Zaragoza Sur"
+        ],
+        "coordinates": [
+          41.096476,
+          -2.015056
+        ]
+      },
+      "Mohernando": {
+        "ine": "19189",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.803574,
+          -3.176033
+        ]
+      },
+      "Molina de Aragón": {
+        "ine": "19190",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.844192,
+          -1.889178
+        ]
+      },
+      "Monasterio": {
+        "ine": "19191",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.985002,
+          -3.096978
+        ]
+      },
+      "Mondéjar": {
+        "ine": "19192",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.32262,
+          -3.109984
+        ]
+      },
+      "Montarrón": {
+        "ine": "19193",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.910478,
+          -3.116176
+        ]
+      },
+      "Moratilla de los Meleros": {
+        "ine": "19194",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.501275,
+          -2.942816
+        ]
+      },
+      "Morenilla": {
+        "ine": "19195",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.786304,
+          -1.70757
+        ]
+      },
+      "Muduex": {
+        "ine": "19196",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.829258,
+          -2.959716
+        ]
+      },
+      "Negredo": {
+        "ine": "19198",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.027156,
+          -2.858871
+        ]
+      },
+      "Ocentejo": {
+        "ine": "19199",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.772034,
+          -2.397774
+        ]
+      },
+      "Olmeda de Cobeta": {
+        "ine": "19201",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.859085,
+          -2.182646
+        ]
+      },
+      "Orea": {
+        "ine": "19204",
+        "zones": [
+          "Zaragoza Sur"
+        ],
+        "coordinates": [
+          40.556759,
+          -1.727426
+        ]
+      },
+      "Pálmaces de Jadraque": {
+        "ine": "19208",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.056589,
+          -2.910162
+        ]
+      },
+      "Pardos": {
+        "ine": "19209",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.947175,
+          -1.925281
+        ]
+      },
+      "Paredes de Sigüenza": {
+        "ine": "19210",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.242106,
+          -2.733472
+        ]
+      },
+      "Pareja": {
+        "ine": "19211",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.556551,
+          -2.649339
+        ]
+      },
+      "Pastrana": {
+        "ine": "19212",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.41684,
+          -2.924359
+        ]
+      },
+      "Peñalén": {
+        "ine": "19214",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.665998,
+          -2.070628
+        ]
+      },
+      "Peñalver": {
+        "ine": "19215",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.581242,
+          -2.889585
+        ]
+      },
+      "Peralejos de las Truchas": {
+        "ine": "19216",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.593999,
+          -1.909398
+        ]
+      },
+      "Peralveche": {
+        "ine": "19217",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.610692,
+          -2.450705
+        ]
+      },
+      "Pinilla de Jadraque": {
+        "ine": "19218",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.020304,
+          -2.943196
+        ]
+      },
+      "Pinilla de Molina": {
+        "ine": "19219",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.679553,
+          -1.880649
+        ]
+      },
+      "Pioz": {
+        "ine": "19220",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.463591,
+          -3.175611
+        ]
+      },
+      "Piqueras": {
+        "ine": "19221",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.663479,
+          -1.721984
+        ]
+      },
+      "Poveda de la Sierra": {
+        "ine": "19223",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.643491,
+          -2.029216
+        ]
+      },
+      "Pozo de Almoguera": {
+        "ine": "19224",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.342815,
+          -3.029482
+        ]
+      },
+      "Pozo de Guadalajara": {
+        "ine": "19225",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.495492,
+          -3.180496
+        ]
+      },
+      "Prádena de Atienza": {
+        "ine": "19226",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.171982,
+          -3.00729
+        ]
+      },
+      "Prados Redondos": {
+        "ine": "19227",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.784595,
+          -1.793869
+        ]
+      },
+      "Puebla de Beleña": {
+        "ine": "19228",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.889858,
+          -3.220043
+        ]
+      },
+      "Puebla de Valles": {
+        "ine": "19229",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.927245,
+          -3.303351
+        ]
+      },
+      "Quer": {
+        "ine": "19230",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.607076,
+          -3.277406
+        ]
+      },
+      "Rebollosa de Jadraque": {
+        "ine": "19231",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.089918,
+          -2.841574
+        ]
+      },
+      "Renera": {
+        "ine": "19233",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.491811,
+          -3.016063
+        ]
+      },
+      "Retiendas": {
+        "ine": "19234",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.971487,
+          -3.276229
+        ]
+      },
+      "Riba de Saelices": {
+        "ine": "19235",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.912034,
+          -2.297669
+        ]
+      },
+      "Rillo de Gallo": {
+        "ine": "19237",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.866253,
+          -1.936187
+        ]
+      },
+      "Riofrío del Llano": {
+        "ine": "19238",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.137464,
+          -2.824565
+        ]
+      },
+      "Robledillo de Mohernando": {
+        "ine": "19239",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.853605,
+          -3.235301
+        ]
+      },
+      "Robledo de Corpes": {
+        "ine": "19240",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.117773,
+          -2.950265
+        ]
+      },
+      "Romanillos de Atienza": {
+        "ine": "19241",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.274438,
+          -2.895439
+        ]
+      },
+      "Romanones": {
+        "ine": "19242",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.57065,
+          -2.99158
+        ]
+      },
+      "Rueda de la Sierra": {
+        "ine": "19243",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.918241,
+          -1.854261
+        ]
+      },
+      "Sacecorbo": {
+        "ine": "19244",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.832781,
+          -2.417203
+        ]
+      },
+      "Sacedón": {
+        "ine": "19245",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.480839,
+          -2.732897
+        ]
+      },
+      "Saelices de la Sal": {
+        "ine": "19246",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.906491,
+          -2.323125
+        ]
+      },
+      "Salmerón": {
+        "ine": "19247",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.545172,
+          -2.493677
+        ]
+      },
+      "San Andrés del Congosto": {
+        "ine": "19248",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.999429,
+          -3.026642
+        ]
+      },
+      "San Andrés del Rey": {
+        "ine": "19249",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.638576,
+          -2.820157
+        ]
+      },
+      "Santiuste": {
+        "ine": "19250",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.084333,
+          -2.809357
+        ]
+      },
+      "Saúca": {
+        "ine": "19251",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.029638,
+          -2.529773
+        ]
+      },
+      "Sayatón": {
+        "ine": "19252",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.375775,
+          -2.852748
+        ]
+      },
+      "Selas": {
+        "ine": "19254",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.951448,
+          -2.103145
+        ]
+      },
+      "Semillas": {
+        "ine": "19901",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.059209,
+          -3.120311
+        ]
+      },
+      "Setiles": {
+        "ine": "19255",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.733659,
+          -1.616765
+        ]
+      },
+      "Sienes": {
+        "ine": "19256",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.20031,
+          -2.653489
+        ]
+      },
+      "Sigüenza": {
+        "ine": "19257",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.067692,
+          -2.640327
+        ]
+      },
+      "Solanillos del Extremo": {
+        "ine": "19258",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.750973,
+          -2.697819
+        ]
+      },
+      "Somolinos": {
+        "ine": "19259",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.245229,
+          -3.057841
+        ]
+      },
+      "Sotodosos": {
+        "ine": "19261",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.921895,
+          -2.392473
+        ]
+      },
+      "Tamajón": {
+        "ine": "19262",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.001149,
+          -3.249146
+        ]
+      },
+      "Taragudo": {
+        "ine": "19263",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.824188,
+          -3.079654
+        ]
+      },
+      "Taravilla": {
+        "ine": "19264",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.697763,
+          -1.966923
+        ]
+      },
+      "Tartanedo": {
+        "ine": "19265",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.993007,
+          -1.923167
+        ]
+      },
+      "Tendilla": {
+        "ine": "19266",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.544292,
+          -2.958618
+        ]
+      },
+      "Terzaga": {
+        "ine": "19267",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.694666,
+          -1.903407
+        ]
+      },
+      "Tierzo": {
+        "ine": "19268",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.749021,
+          -1.931101
+        ]
+      },
+      "Tordellego": {
+        "ine": "19271",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.721582,
+          -1.670197
+        ]
+      },
+      "Tordelrábano": {
+        "ine": "19270",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.218016,
+          -2.757459
+        ]
+      },
+      "Tordesilos": {
+        "ine": "19272",
+        "zones": [
+          "Teruel"
+        ],
+        "coordinates": [
+          40.669073,
+          -1.593539
+        ]
+      },
+      "Torija": {
+        "ine": "19274",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.74377,
+          -3.03116
+        ]
+      },
+      "Torre del Burgo": {
+        "ine": "19279",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.793722,
+          -3.079673
+        ]
+      },
+      "Torrecuadrada de Molina": {
+        "ine": "19277",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.749803,
+          -1.806472
+        ]
+      },
+      "Torrecuadradilla": {
+        "ine": "19278",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.853806,
+          -2.532456
+        ]
+      },
+      "Torrejón del Rey": {
+        "ine": "19280",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.644441,
+          -3.337085
+        ]
+      },
+      "Torremocha de Jadraque": {
+        "ine": "19281",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.019165,
+          -2.8992
+        ]
+      },
+      "Torremocha del Campo": {
+        "ine": "19282",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.977788,
+          -2.618313
+        ]
+      },
+      "Torremocha del Pinar": {
+        "ine": "19283",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.889749,
+          -2.044652
+        ]
+      },
+      "Torremochuela": {
+        "ine": "19284",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.765059,
+          -1.8411
+        ]
+      },
+      "Torrubia": {
+        "ine": "19285",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.965755,
+          -1.901366
+        ]
+      },
+      "Tórtola de Henares": {
+        "ine": "19286",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.706443,
+          -3.126091
+        ]
+      },
+      "Tortuera": {
+        "ine": "19287",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.972146,
+          -1.798322
+        ]
+      },
+      "Tortuero": {
+        "ine": "19288",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.935898,
+          -3.35387
+        ]
+      },
+      "Traíd": {
+        "ine": "19289",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.668466,
+          -1.809511
+        ]
+      },
+      "Trijueque": {
+        "ine": "19290",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.776868,
+          -2.995906
+        ]
+      },
+      "Trillo": {
+        "ine": "19291",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.70192,
+          -2.592759
+        ]
+      },
+      "Uceda": {
+        "ine": "19293",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.842466,
+          -3.465026
+        ]
+      },
+      "Ujados": {
+        "ine": "19294",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.235292,
+          -3.005265
+        ]
+      },
+      "Utande": {
+        "ine": "19296",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.848869,
+          -2.928144
+        ]
+      },
+      "Valdarachas": {
+        "ine": "19297",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.516402,
+          -3.126761
+        ]
+      },
+      "Valdearenas": {
+        "ine": "19298",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.809546,
+          -2.991483
+        ]
+      },
+      "Valdeavellano": {
+        "ine": "19299",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.664648,
+          -2.969353
+        ]
+      },
+      "Valdeaveruelo": {
+        "ine": "19300",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.636274,
+          -3.316884
+        ]
+      },
+      "Valdeconcha": {
+        "ine": "19301",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.455725,
+          -2.877071
+        ]
+      },
+      "Valdegrudas": {
+        "ine": "19302",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.71385,
+          -3.014656
+        ]
+      },
+      "Valdelcubo": {
+        "ine": "19303",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.227033,
+          -2.675844
+        ]
+      },
+      "Valdenuño Fernández": {
+        "ine": "19304",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.761084,
+          -3.379765
+        ]
+      },
+      "Valdepeñas de la Sierra": {
+        "ine": "19305",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.908326,
+          -3.386746
+        ]
+      },
+      "Valderrebollo": {
+        "ine": "19306",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.810554,
+          -2.729573
+        ]
+      },
+      "Valdesotos": {
+        "ine": "19307",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.957515,
+          -3.328447
+        ]
+      },
+      "Valfermoso de Tajuña": {
+        "ine": "19308",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.619907,
+          -2.95462
+        ]
+      },
+      "Valhermoso": {
+        "ine": "19309",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.78658,
+          -1.961686
+        ]
+      },
+      "Valtablado del Río": {
+        "ine": "19310",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.714528,
+          -2.402286
+        ]
+      },
+      "Valverde de los Arroyos": {
+        "ine": "19311",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.129516,
+          -3.234096
+        ]
+      },
+      "Viana de Jadraque": {
+        "ine": "19314",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.02544,
+          -2.769297
+        ]
+      },
+      "Villanueva de Alcorón": {
+        "ine": "19317",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.678795,
+          -2.252847
+        ]
+      },
+      "Villanueva de Argecilla": {
+        "ine": "19318",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.901851,
+          -2.914313
+        ]
+      },
+      "Villanueva de la Torre": {
+        "ine": "19319",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.58433,
+          -3.302537
+        ]
+      },
+      "Villares de Jadraque": {
+        "ine": "19321",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.101549,
+          -3.026369
+        ]
+      },
+      "Villaseca de Henares": {
+        "ine": "19322",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.960022,
+          -2.797384
+        ]
+      },
+      "Villaseca de Uceda": {
+        "ine": "19323",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.819956,
+          -3.351248
+        ]
+      },
+      "Villel de Mesa": {
+        "ine": "19324",
+        "zones": [
+          "Zaragoza Sur"
+        ],
+        "coordinates": [
+          41.125965,
+          -1.989356
+        ]
+      },
+      "Viñuelas": {
+        "ine": "19325",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.794376,
+          -3.342459
+        ]
+      },
+      "Yebes": {
+        "ine": "19326",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.533938,
+          -3.110715
+        ]
+      },
+      "Yebra": {
+        "ine": "19327",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.356297,
+          -2.966151
+        ]
+      },
+      "Yélamos de Abajo": {
+        "ine": "19329",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.630891,
+          -2.855909
+        ]
+      },
+      "Yélamos de Arriba": {
+        "ine": "19330",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.640103,
+          -2.843078
+        ]
+      },
+      "Yunquera de Henares": {
+        "ine": "19331",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.753873,
+          -3.167323
+        ]
+      },
+      "Zaorejas": {
+        "ine": "19333",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.761449,
+          -2.202112
+        ]
+      },
+      "Zarzuela de Jadraque": {
+        "ine": "19334",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          41.068345,
+          -3.044168
+        ]
+      },
+      "Zorita de los Canes": {
+        "ine": "19335",
+        "zones": [
+          "Guadalajara"
+        ],
+        "coordinates": [
+          40.331547,
+          -2.888867
+        ]
+      }
+    },
+    "madrid": {
+      "Ajalvir": {
+        "ine": "28002",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.534271,
+          -3.480942
+        ]
+      },
+      "Alameda del Valle": {
+        "ine": "28003",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.918056,
+          -3.843636
+        ]
+      },
+      "Alcalá de Henares": {
+        "ine": "28005",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.481793,
+          -3.364867
+        ]
+      },
+      "Alcobendas": {
+        "ine": "28006",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.547459,
+          -3.641871
+        ]
+      },
+      "Alcorcón": {
+        "ine": "28007",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.349499,
+          -3.828794
+        ]
+      },
+      "Aldea del Fresno": {
+        "ine": "28008",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.324913,
+          -4.203838
+        ]
+      },
+      "Algete": {
+        "ine": "28009",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.596254,
+          -3.497838
+        ]
+      },
+      "Alpedrete": {
+        "ine": "28010",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.65887,
+          -4.023479
+        ]
+      },
+      "Ambite": {
+        "ine": "28011",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.328997,
+          -3.181565
+        ]
+      },
+      "Anchuelo": {
+        "ine": "28012",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.465517,
+          -3.268668
+        ]
+      },
+      "Aranjuez": {
+        "ine": "28013",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.032192,
+          -3.603525
+        ]
+      },
+      "Arganda del Rey": {
+        "ine": "28014",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.300794,
+          -3.437457
+        ]
+      },
+      "Arroyomolinos": {
+        "ine": "28015",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.26771,
+          -3.920199
+        ]
+      },
+      "Batres": {
+        "ine": "28017",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.209125,
+          -3.920789
+        ]
+      },
+      "Becerril de la Sierra": {
+        "ine": "28018",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.716264,
+          -3.989401
+        ]
+      },
+      "Belmonte de Tajo": {
+        "ine": "28019",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.133747,
+          -3.339569
+        ]
+      },
+      "Berzosa del Lozoya": {
+        "ine": "28020",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.975395,
+          -3.523852
+        ]
+      },
+      "Boadilla del Monte": {
+        "ine": "28022",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.407822,
+          -3.879174
+        ]
+      },
+      "Braojos": {
+        "ine": "28024",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.03944,
+          -3.642385
+        ]
+      },
+      "Brea de Tajo": {
+        "ine": "28025",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.23002,
+          -3.109662
+        ]
+      },
+      "Brunete": {
+        "ine": "28026",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.405433,
+          -3.997741
+        ]
+      },
+      "Buitrago del Lozoya": {
+        "ine": "28027",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.993481,
+          -3.636447
+        ]
+      },
+      "Bustarviejo": {
+        "ine": "28028",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.859083,
+          -3.709862
+        ]
+      },
+      "Cabanillas de la Sierra": {
+        "ine": "28029",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.8196,
+          -3.625928
+        ]
+      },
+      "Cadalso de los Vidrios": {
+        "ine": "28031",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.301621,
+          -4.44146
+        ]
+      },
+      "Camarma de Esteruelas": {
+        "ine": "28032",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.549126,
+          -3.378683
+        ]
+      },
+      "Campo Real": {
+        "ine": "28033",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.338027,
+          -3.381598
+        ]
+      },
+      "Canencia": {
+        "ine": "28034",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.909774,
+          -3.737669
+        ]
+      },
+      "Carabaña": {
+        "ine": "28035",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.257162,
+          -3.237934
+        ]
+      },
+      "Casarrubuelos": {
+        "ine": "28036",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.171171,
+          -3.833194
+        ]
+      },
+      "Cenicientos": {
+        "ine": "28037",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.26345,
+          -4.467561
+        ]
+      },
+      "Cercedilla": {
+        "ine": "28038",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.741608,
+          -4.055288
+        ]
+      },
+      "Cervera de Buitrago": {
+        "ine": "28039",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.922508,
+          -3.529811
+        ]
+      },
+      "Chapinería": {
+        "ine": "28051",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.379192,
+          -4.209809
+        ]
+      },
+      "Chinchón": {
+        "ine": "28052",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.139942,
+          -3.423103
+        ]
+      },
+      "Ciempozuelos": {
+        "ine": "28040",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.158953,
+          -3.618284
+        ]
+      },
+      "Cobeña": {
+        "ine": "28041",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.567905,
+          -3.50499
+        ]
+      },
+      "Collado Mediano": {
+        "ine": "28046",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.693657,
+          -4.024391
+        ]
+      },
+      "Collado Villalba": {
+        "ine": "28047",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.645798,
+          -3.991592
+        ]
+      },
+      "Colmenar de Oreja": {
+        "ine": "28043",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.107721,
+          -3.387465
+        ]
+      },
+      "Colmenar del Arroyo": {
+        "ine": "28042",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.418338,
+          -4.198607
+        ]
+      },
+      "Colmenar Viejo": {
+        "ine": "28045",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.658808,
+          -3.76615
+        ]
+      },
+      "Colmenarejo": {
+        "ine": "28044",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.560927,
+          -4.016774
+        ]
+      },
+      "Corpa": {
+        "ine": "28048",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.424794,
+          -3.263012
+        ]
+      },
+      "Coslada": {
+        "ine": "28049",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.426279,
+          -3.56556
+        ]
+      },
+      "Cubas de la Sagra": {
+        "ine": "28050",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.191264,
+          -3.838345
+        ]
+      },
+      "Daganzo de Arriba": {
+        "ine": "28053",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.544939,
+          -3.457894
+        ]
+      },
+      "El Álamo": {
+        "ine": "28004",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.230312,
+          -3.990672
+        ]
+      },
+      "El Atazar": {
+        "ine": "28016",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.933964,
+          -3.471582
+        ]
+      },
+      "El Berrueco": {
+        "ine": "28021",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.887569,
+          -3.561347
+        ]
+      },
+      "El Boalo": {
+        "ine": "28023",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.717106,
+          -3.920171
+        ]
+      },
+      "El Escorial": {
+        "ine": "28054",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.585101,
+          -4.129576
+        ]
+      },
+      "El Molar": {
+        "ine": "28086",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.732771,
+          -3.582153
+        ]
+      },
+      "El Vellón": {
+        "ine": "28168",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.766029,
+          -3.582103
+        ]
+      },
+      "Estremera": {
+        "ine": "28055",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.18466,
+          -3.106621
+        ]
+      },
+      "Fresnedillas de la Oliva": {
+        "ine": "28056",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.486513,
+          -4.172038
+        ]
+      },
+      "Fresno de Torote": {
+        "ine": "28057",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.592792,
+          -3.411881
+        ]
+      },
+      "Fuenlabrada": {
+        "ine": "28058",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.284031,
+          -3.799803
+        ]
+      },
+      "Fuente el Saz de Jarama": {
+        "ine": "28059",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.634172,
+          -3.51387
+        ]
+      },
+      "Fuentidueña de Tajo": {
+        "ine": "28060",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.118608,
+          -3.159544
+        ]
+      },
+      "Galapagar": {
+        "ine": "28061",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.580525,
+          -4.006091
+        ]
+      },
+      "Garganta de los Montes": {
+        "ine": "28062",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.921527,
+          -3.687766
+        ]
+      },
+      "Gargantilla del Lozoya y Pinilla de Buitrago": {
+        "ine": "28063",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.964835,
+          -3.71859
+        ]
+      },
+      "Gascones": {
+        "ine": "28064",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.017884,
+          -3.641805
+        ]
+      },
+      "Getafe": {
+        "ine": "28065",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.305551,
+          -3.732332
+        ]
+      },
+      "Griñón": {
+        "ine": "28066",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.213132,
+          -3.852889
+        ]
+      },
+      "Guadalix de la Sierra": {
+        "ine": "28067",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.784873,
+          -3.692753
+        ]
+      },
+      "Guadarrama": {
+        "ine": "28068",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.672524,
+          -4.08879
+        ]
+      },
+      "Horcajo de la Sierra-Aoslos": {
+        "ine": "28070",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.066684,
+          -3.585785
+        ]
+      },
+      "Horcajuelo de la Sierra": {
+        "ine": "28071",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.060208,
+          -3.545381
+        ]
+      },
+      "Hoyo de Manzanares": {
+        "ine": "28072",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.622864,
+          -3.907251
+        ]
+      },
+      "Humanes de Madrid": {
+        "ine": "28073",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.250806,
+          -3.829042
+        ]
+      },
+      "La Acebeda": {
+        "ine": "28001",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.086853,
+          -3.624793
+        ]
+      },
+      "La Cabrera": {
+        "ine": "28030",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.864194,
+          -3.615635
+        ]
+      },
+      "La Hiruela": {
+        "ine": "28069",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.077847,
+          -3.454639
+        ]
+      },
+      "La Serna del Monte": {
+        "ine": "28138",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.029858,
+          -3.625111
+        ]
+      },
+      "Las Rozas de Madrid": {
+        "ine": "28127",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.493131,
+          -3.874369
+        ]
+      },
+      "Leganés": {
+        "ine": "28074",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.327055,
+          -3.758378
+        ]
+      },
+      "Loeches": {
+        "ine": "28075",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.383835,
+          -3.409335
+        ]
+      },
+      "Los Molinos": {
+        "ine": "28087",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.714809,
+          -4.073655
+        ]
+      },
+      "Los Santos de la Humosa": {
+        "ine": "28137",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.501676,
+          -3.257621
+        ]
+      },
+      "Lozoya": {
+        "ine": "28076",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.951341,
+          -3.791819
+        ]
+      },
+      "Lozoyuela-Navas-Sieteiglesias": {
+        "ine": "28901",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.926302,
+          -3.617705
+        ]
+      },
+      "Madarcos": {
+        "ine": "28078",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.047515,
+          -3.582031
+        ]
+      },
+      "Madrid": {
+        "ine": "28079",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.419026,
+          -3.691978
+        ]
+      },
+      "Majadahonda": {
+        "ine": "28080",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.472863,
+          -3.872525
+        ]
+      },
+      "Manzanares el Real": {
+        "ine": "28082",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.726812,
+          -3.865187
+        ]
+      },
+      "Meco": {
+        "ine": "28083",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.552564,
+          -3.324452
+        ]
+      },
+      "Mejorada del Campo": {
+        "ine": "28084",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.396072,
+          -3.484677
+        ]
+      },
+      "Miraflores de la Sierra": {
+        "ine": "28085",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.813802,
+          -3.766721
+        ]
+      },
+      "Montejo de la Sierra": {
+        "ine": "28088",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.059589,
+          -3.530026
+        ]
+      },
+      "Moraleja de Enmedio": {
+        "ine": "28089",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.260236,
+          -3.861669
+        ]
+      },
+      "Moralzarzal": {
+        "ine": "28090",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.679074,
+          -3.971736
+        ]
+      },
+      "Morata de Tajuña": {
+        "ine": "28091",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.22951,
+          -3.437003
+        ]
+      },
+      "Móstoles": {
+        "ine": "28092",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.322714,
+          -3.865399
+        ]
+      },
+      "Navacerrada": {
+        "ine": "28093",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.728966,
+          -4.014591
+        ]
+      },
+      "Navalafuente": {
+        "ine": "28094",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.823342,
+          -3.676125
+        ]
+      },
+      "Navalagamella": {
+        "ine": "28095",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.46931,
+          -4.122788
+        ]
+      },
+      "Navalcarnero": {
+        "ine": "28096",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.290824,
+          -4.015144
+        ]
+      },
+      "Navarredonda y San Mamés": {
+        "ine": "28097",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.990843,
+          -3.725679
+        ]
+      },
+      "Navas del Rey": {
+        "ine": "28099",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.384099,
+          -4.251577
+        ]
+      },
+      "Nuevo Baztán": {
+        "ine": "28100",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.365452,
+          -3.243415
+        ]
+      },
+      "Olmeda de las Fuentes": {
+        "ine": "28101",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.368827,
+          -3.222243
+        ]
+      },
+      "Orusco de Tajuña": {
+        "ine": "28102",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.285165,
+          -3.208495
+        ]
+      },
+      "Paracuellos de Jarama": {
+        "ine": "28104",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.505131,
+          -3.531863
+        ]
+      },
+      "Parla": {
+        "ine": "28106",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.237594,
+          -3.772703
+        ]
+      },
+      "Patones": {
+        "ine": "28107",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.855687,
+          -3.485073
+        ]
+      },
+      "Pedrezuela": {
+        "ine": "28108",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.745327,
+          -3.603095
+        ]
+      },
+      "Pelayos de la Presa": {
+        "ine": "28109",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.359271,
+          -4.334256
+        ]
+      },
+      "Perales de Tajuña": {
+        "ine": "28110",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.234544,
+          -3.352146
+        ]
+      },
+      "Pezuela de las Torres": {
+        "ine": "28111",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.418671,
+          -3.177531
+        ]
+      },
+      "Pinilla del Valle": {
+        "ine": "28112",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.926428,
+          -3.818417
+        ]
+      },
+      "Pinto": {
+        "ine": "28113",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.240992,
+          -3.700096
+        ]
+      },
+      "Piñuécar-Gandullas": {
+        "ine": "28114",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.033223,
+          -3.599559
+        ]
+      },
+      "Pozuelo de Alarcón": {
+        "ine": "28115",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.43438,
+          -3.813933
+        ]
+      },
+      "Pozuelo del Rey": {
+        "ine": "28116",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.366225,
+          -3.32198
+        ]
+      },
+      "Prádena del Rincón": {
+        "ine": "28117",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.043806,
+          -3.540871
+        ]
+      },
+      "Puebla de la Sierra": {
+        "ine": "28118",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.012212,
+          -3.445002
+        ]
+      },
+      "Puentes Viejas": {
+        "ine": "28902",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.965285,
+          -3.584358
+        ]
+      },
+      "Quijorna": {
+        "ine": "28119",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.426401,
+          -4.057077
+        ]
+      },
+      "Rascafría": {
+        "ine": "28120",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.904049,
+          -3.880406
+        ]
+      },
+      "Redueña": {
+        "ine": "28121",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.816439,
+          -3.603701
+        ]
+      },
+      "Ribatejada": {
+        "ine": "28122",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.666661,
+          -3.39273
+        ]
+      },
+      "Rivas-Vaciamadrid": {
+        "ine": "28123",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.328013,
+          -3.516098
+        ]
+      },
+      "Robledillo de la Jara": {
+        "ine": "28124",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.952606,
+          -3.525088
+        ]
+      },
+      "Robledo de Chavela": {
+        "ine": "28125",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.500796,
+          -4.238262
+        ]
+      },
+      "Robregordo": {
+        "ine": "28126",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.105639,
+          -3.594005
+        ]
+      },
+      "Rozas de Puerto Real": {
+        "ine": "28128",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.310236,
+          -4.490769
+        ]
+      },
+      "San Agustín del Guadalix": {
+        "ine": "28129",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.678382,
+          -3.615755
+        ]
+      },
+      "San Fernando de Henares": {
+        "ine": "28130",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.424993,
+          -3.53516
+        ]
+      },
+      "San Lorenzo de El Escorial": {
+        "ine": "28131",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.591435,
+          -4.148963
+        ]
+      },
+      "San Martín de la Vega": {
+        "ine": "28132",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.207839,
+          -3.568595
+        ]
+      },
+      "San Martín de Valdeiglesias": {
+        "ine": "28133",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.361931,
+          -4.397571
+        ]
+      },
+      "San Sebastián de los Reyes": {
+        "ine": "28134",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.547563,
+          -3.626397
+        ]
+      },
+      "Santa María de la Alameda": {
+        "ine": "28135",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.595706,
+          -4.257917
+        ]
+      },
+      "Santorcaz": {
+        "ine": "28136",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.472171,
+          -3.233115
+        ]
+      },
+      "Serranillos del Valle": {
+        "ine": "28140",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.204689,
+          -3.885784
+        ]
+      },
+      "Sevilla la Nueva": {
+        "ine": "28141",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.347655,
+          -4.027235
+        ]
+      },
+      "Somosierra": {
+        "ine": "28143",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.133155,
+          -3.581784
+        ]
+      },
+      "Soto del Real": {
+        "ine": "28144",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.753179,
+          -3.786896
+        ]
+      },
+      "Talamanca de Jarama": {
+        "ine": "28145",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.745261,
+          -3.511038
+        ]
+      },
+      "Tielmes": {
+        "ine": "28146",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.245995,
+          -3.315155
+        ]
+      },
+      "Titulcia": {
+        "ine": "28147",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.137154,
+          -3.570814
+        ]
+      },
+      "Torrejón de Ardoz": {
+        "ine": "28148",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.459174,
+          -3.479824
+        ]
+      },
+      "Torrejón de la Calzada": {
+        "ine": "28149",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.200892,
+          -3.799326
+        ]
+      },
+      "Torrejón de Velasco": {
+        "ine": "28150",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.187063,
+          -3.777333
+        ]
+      },
+      "Torrelaguna": {
+        "ine": "28151",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.827901,
+          -3.53854
+        ]
+      },
+      "Torrelodones": {
+        "ine": "28152",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.5756,
+          -3.929301
+        ]
+      },
+      "Torremocha de Jarama": {
+        "ine": "28153",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.835359,
+          -3.496091
+        ]
+      },
+      "Torres de la Alameda": {
+        "ine": "28154",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.405946,
+          -3.362815
+        ]
+      },
+      "Tres Cantos": {
+        "ine": "28903",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.599068,
+          -3.712207
+        ]
+      },
+      "Valdaracete": {
+        "ine": "28155",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.211226,
+          -3.19451
+        ]
+      },
+      "Valdeavero": {
+        "ine": "28156",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.631055,
+          -3.333044
+        ]
+      },
+      "Valdelaguna": {
+        "ine": "28157",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.161988,
+          -3.367288
+        ]
+      },
+      "Valdemanco": {
+        "ine": "28158",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.872554,
+          -3.662972
+        ]
+      },
+      "Valdemaqueda": {
+        "ine": "28159",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.511151,
+          -4.295727
+        ]
+      },
+      "Valdemorillo": {
+        "ine": "28160",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.501042,
+          -4.068353
+        ]
+      },
+      "Valdemoro": {
+        "ine": "28161",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.190765,
+          -3.677002
+        ]
+      },
+      "Valdeolmos-Alalpardo": {
+        "ine": "28162",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.628809,
+          -3.474985
+        ]
+      },
+      "Valdepiélagos": {
+        "ine": "28163",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.760609,
+          -3.465944
+        ]
+      },
+      "Valdetorres de Jarama": {
+        "ine": "28164",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.695172,
+          -3.512413
+        ]
+      },
+      "Valdilecha": {
+        "ine": "28165",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.295773,
+          -3.303171
+        ]
+      },
+      "Valverde de Alcalá": {
+        "ine": "28166",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.419645,
+          -3.298831
+        ]
+      },
+      "Velilla de San Antonio": {
+        "ine": "28167",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.366957,
+          -3.487862
+        ]
+      },
+      "Venturada": {
+        "ine": "28169",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.798488,
+          -3.620972
+        ]
+      },
+      "Villa del Prado": {
+        "ine": "28171",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.276717,
+          -4.3055
+        ]
+      },
+      "Villaconejos": {
+        "ine": "28170",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.10416,
+          -3.485096
+        ]
+      },
+      "Villalbilla": {
+        "ine": "28172",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.43251,
+          -3.298688
+        ]
+      },
+      "Villamanrique de Tajo": {
+        "ine": "28173",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.068809,
+          -3.240184
+        ]
+      },
+      "Villamanta": {
+        "ine": "28174",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.299556,
+          -4.110129
+        ]
+      },
+      "Villamantilla": {
+        "ine": "28175",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.338057,
+          -4.130707
+        ]
+      },
+      "Villanueva de la Cañada": {
+        "ine": "28176",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.446576,
+          -4.005406
+        ]
+      },
+      "Villanueva de Perales": {
+        "ine": "28178",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.346599,
+          -4.101506
+        ]
+      },
+      "Villanueva del Pardillo": {
+        "ine": "28177",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.490696,
+          -3.96427
+        ]
+      },
+      "Villar del Olmo": {
+        "ine": "28179",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.33657,
+          -3.235648
+        ]
+      },
+      "Villarejo de Salvanés": {
+        "ine": "28180",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.168887,
+          -3.276156
+        ]
+      },
+      "Villaviciosa de Odón": {
+        "ine": "28181",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.358607,
+          -3.901882
+        ]
+      },
+      "Villavieja del Lozoya": {
+        "ine": "28182",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          41.006481,
+          -3.671651
+        ]
+      },
+      "Zarzalejo": {
+        "ine": "28183",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.547309,
+          -4.181378
+        ]
+      }
+    },
+    "toledo": {
+      "Ajofrín": {
+        "ine": "45001",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.713258,
+          -3.982323
+        ]
+      },
+      "Alameda de la Sagra": {
+        "ine": "45002",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.013455,
+          -3.797267
+        ]
+      },
+      "Albarreal de Tajo": {
+        "ine": "45003",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.897106,
+          -4.228893
+        ]
+      },
+      "Alcabón": {
+        "ine": "45004",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.002237,
+          -4.368751
+        ]
+      },
+      "Alcañizo": {
+        "ine": "45005",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.90363,
+          -5.103822
+        ]
+      },
+      "Alcaudete de la Jara": {
+        "ine": "45006",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.788208,
+          -4.870405
+        ]
+      },
+      "Alcolea de Tajo": {
+        "ine": "45007",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.809106,
+          -5.147997
+        ]
+      },
+      "Aldea en Cabo": {
+        "ine": "45008",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.184603,
+          -4.457144
+        ]
+      },
+      "Aldeanueva de Barbarroya": {
+        "ine": "45009",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.758852,
+          -5.021959
+        ]
+      },
+      "Aldeanueva de San Bartolomé": {
+        "ine": "45010",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.637043,
+          -5.112713
+        ]
+      },
+      "Almendral de la Cañada": {
+        "ine": "45011",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.183498,
+          -4.740636
+        ]
+      },
+      "Almonacid de Toledo": {
+        "ine": "45012",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.752777,
+          -3.855205
+        ]
+      },
+      "Almorox": {
+        "ine": "45013",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.233751,
+          -4.390752
+        ]
+      },
+      "Añover de Tajo": {
+        "ine": "45014",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.989004,
+          -3.7661
+        ]
+      },
+      "Arcicóllar": {
+        "ine": "45015",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.055159,
+          -4.115964
+        ]
+      },
+      "Argés": {
+        "ine": "45016",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.80631,
+          -4.057534
+        ]
+      },
+      "Azután": {
+        "ine": "45017",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.785965,
+          -5.126956
+        ]
+      },
+      "Barcience": {
+        "ine": "45018",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.983131,
+          -4.236321
+        ]
+      },
+      "Bargas": {
+        "ine": "45019",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.940589,
+          -4.020523
+        ]
+      },
+      "Belvís de la Jara": {
+        "ine": "45020",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.759664,
+          -4.949518
+        ]
+      },
+      "Borox": {
+        "ine": "45021",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.069803,
+          -3.741645
+        ]
+      },
+      "Buenaventura": {
+        "ine": "45022",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.175905,
+          -4.849266
+        ]
+      },
+      "Burguillos de Toledo": {
+        "ine": "45023",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.796372,
+          -3.992644
+        ]
+      },
+      "Burujón": {
+        "ine": "45024",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.901287,
+          -4.298156
+        ]
+      },
+      "Cabañas de la Sagra": {
+        "ine": "45025",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.008083,
+          -3.947635
+        ]
+      },
+      "Cabañas de Yepes": {
+        "ine": "45026",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.889423,
+          -3.535855
+        ]
+      },
+      "Cabezamesada": {
+        "ine": "45027",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.816708,
+          -3.102199
+        ]
+      },
+      "Calera y Chozas": {
+        "ine": "45028",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.881694,
+          -4.978733
+        ]
+      },
+      "Caleruela": {
+        "ine": "45029",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.87493,
+          -5.25534
+        ]
+      },
+      "Calzada de Oropesa": {
+        "ine": "45030",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.897988,
+          -5.278733
+        ]
+      },
+      "Camarena": {
+        "ine": "45031",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.093106,
+          -4.119245
+        ]
+      },
+      "Camarenilla": {
+        "ine": "45032",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.017663,
+          -4.074677
+        ]
+      },
+      "Camuñas": {
+        "ine": "45034",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.427683,
+          -3.459686
+        ]
+      },
+      "Cardiel de los Montes": {
+        "ine": "45035",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.062831,
+          -4.653017
+        ]
+      },
+      "Carmena": {
+        "ine": "45036",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.955845,
+          -4.401791
+        ]
+      },
+      "Carranque": {
+        "ine": "45038",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.169623,
+          -3.898606
+        ]
+      },
+      "Carriches": {
+        "ine": "45039",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.963716,
+          -4.458698
+        ]
+      },
+      "Casarrubios del Monte": {
+        "ine": "45041",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.184329,
+          -4.036362
+        ]
+      },
+      "Casasbuenas": {
+        "ine": "45042",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.760742,
+          -4.126361
+        ]
+      },
+      "Castillo de Bayuela": {
+        "ine": "45043",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.101008,
+          -4.68508
+        ]
+      },
+      "Cazalegas": {
+        "ine": "45045",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.010963,
+          -4.677798
+        ]
+      },
+      "Cebolla": {
+        "ine": "45046",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.945995,
+          -4.571408
+        ]
+      },
+      "Cedillo del Condado": {
+        "ine": "45047",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.115671,
+          -3.924266
+        ]
+      },
+      "Cervera de los Montes": {
+        "ine": "45049",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.05231,
+          -4.810911
+        ]
+      },
+      "Chozas de Canales": {
+        "ine": "45056",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.10035,
+          -4.043858
+        ]
+      },
+      "Chueca": {
+        "ine": "45057",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.731828,
+          -3.943918
+        ]
+      },
+      "Ciruelos": {
+        "ine": "45050",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.938947,
+          -3.61374
+        ]
+      },
+      "Cobeja": {
+        "ine": "45051",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.023165,
+          -3.859172
+        ]
+      },
+      "Cobisa": {
+        "ine": "45052",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.804593,
+          -4.024728
+        ]
+      },
+      "Consuegra": {
+        "ine": "45053",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.460556,
+          -3.606855
+        ]
+      },
+      "Corral de Almaguer": {
+        "ine": "45054",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.759231,
+          -3.164273
+        ]
+      },
+      "Cuerva": {
+        "ine": "45055",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.663974,
+          -4.210704
+        ]
+      },
+      "Domingo Pérez": {
+        "ine": "45058",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.976076,
+          -4.505764
+        ]
+      },
+      "Dosbarrios": {
+        "ine": "45059",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.882249,
+          -3.48395
+        ]
+      },
+      "El Campillo de la Jara": {
+        "ine": "45033",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.589567,
+          -5.054729
+        ]
+      },
+      "El Carpio de Tajo": {
+        "ine": "45037",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.887467,
+          -4.454481
+        ]
+      },
+      "El Casar de Escalona": {
+        "ine": "45040",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.04622,
+          -4.525693
+        ]
+      },
+      "El Puente del Arzobispo": {
+        "ine": "45138",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.802229,
+          -5.170936
+        ]
+      },
+      "El Real de San Vicente": {
+        "ine": "45144",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.137176,
+          -4.690466
+        ]
+      },
+      "El Romeral": {
+        "ine": "45149",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.707283,
+          -3.434041
+        ]
+      },
+      "El Toboso": {
+        "ine": "45167",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.512705,
+          -2.995511
+        ]
+      },
+      "El Viso de San Juan": {
+        "ine": "45199",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.142419,
+          -3.921199
+        ]
+      },
+      "Erustes": {
+        "ine": "45060",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.956726,
+          -4.49732
+        ]
+      },
+      "Escalona": {
+        "ine": "45061",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.165565,
+          -4.40267
+        ]
+      },
+      "Escalonilla": {
+        "ine": "45062",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.925082,
+          -4.349156
+        ]
+      },
+      "Espinoso del Rey": {
+        "ine": "45063",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.652861,
+          -4.784232
+        ]
+      },
+      "Esquivias": {
+        "ine": "45064",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.104015,
+          -3.767034
+        ]
+      },
+      "Fuensalida": {
+        "ine": "45066",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.052861,
+          -4.20915
+        ]
+      },
+      "Gálvez": {
+        "ine": "45067",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.700315,
+          -4.274175
+        ]
+      },
+      "Garciotum": {
+        "ine": "45068",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.097803,
+          -4.648505
+        ]
+      },
+      "Gerindote": {
+        "ine": "45069",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.966374,
+          -4.303938
+        ]
+      },
+      "Guadamur": {
+        "ine": "45070",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.811277,
+          -4.14866
+        ]
+      },
+      "Herreruela de Oropesa": {
+        "ine": "45073",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.887968,
+          -5.243124
+        ]
+      },
+      "Hinojosa de San Vicente": {
+        "ine": "45074",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.1049,
+          -4.722476
+        ]
+      },
+      "Hontanar": {
+        "ine": "45075",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.612326,
+          -4.498081
+        ]
+      },
+      "Hormigos": {
+        "ine": "45076",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.097968,
+          -4.444622
+        ]
+      },
+      "Huecas": {
+        "ine": "45077",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.011805,
+          -4.195818
+        ]
+      },
+      "Huerta de Valdecarábanos": {
+        "ine": "45078",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.864338,
+          -3.612965
+        ]
+      },
+      "Illán de Vacas": {
+        "ine": "45080",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.970563,
+          -4.556853
+        ]
+      },
+      "Illescas": {
+        "ine": "45081",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.124004,
+          -3.849587
+        ]
+      },
+      "La Estrella": {
+        "ine": "45065",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.689595,
+          -5.093435
+        ]
+      },
+      "La Guardia": {
+        "ine": "45071",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.78899,
+          -3.478312
+        ]
+      },
+      "La Iglesuela del Tiétar": {
+        "ine": "45079",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.232864,
+          -4.751439
+        ]
+      },
+      "La Mata": {
+        "ine": "45095",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.94376,
+          -4.438158
+        ]
+      },
+      "La Nava de Ricomalillo": {
+        "ine": "45108",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.651613,
+          -4.990121
+        ]
+      },
+      "La Puebla de Almoradiel": {
+        "ine": "45135",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.598433,
+          -3.118288
+        ]
+      },
+      "La Puebla de Montalbán": {
+        "ine": "45136",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.864504,
+          -4.35957
+        ]
+      },
+      "La Pueblanueva": {
+        "ine": "45137",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.912161,
+          -4.67997
+        ]
+      },
+      "La Torre de Esteban Hambrán": {
+        "ine": "45171",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.16909,
+          -4.218307
+        ]
+      },
+      "La Villa de Don Fadrique": {
+        "ine": "45186",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.617881,
+          -3.218259
+        ]
+      },
+      "Lagartera": {
+        "ine": "45082",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.906092,
+          -5.20101
+        ]
+      },
+      "Las Herencias": {
+        "ine": "45072",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.867718,
+          -4.921823
+        ]
+      },
+      "Las Ventas con Peña Aguilera": {
+        "ine": "45182",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.611628,
+          -4.229003
+        ]
+      },
+      "Las Ventas de Retamosa": {
+        "ine": "45183",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.155161,
+          -4.113286
+        ]
+      },
+      "Las Ventas de San Julián": {
+        "ine": "45184",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.00826,
+          -5.294928
+        ]
+      },
+      "Layos": {
+        "ine": "45083",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.776973,
+          -4.064048
+        ]
+      },
+      "Lillo": {
+        "ine": "45084",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.723484,
+          -3.304736
+        ]
+      },
+      "Lominchar": {
+        "ine": "45085",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.089763,
+          -3.966839
+        ]
+      },
+      "Los Cerralbos": {
+        "ine": "45048",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.983738,
+          -4.569199
+        ]
+      },
+      "Los Navalmorales": {
+        "ine": "45112",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.724982,
+          -4.641361
+        ]
+      },
+      "Los Navalucillos": {
+        "ine": "45113",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.666218,
+          -4.641224
+        ]
+      },
+      "Los Yébenes": {
+        "ine": "45200",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.582022,
+          -3.870597
+        ]
+      },
+      "Lucillos": {
+        "ine": "45086",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.984758,
+          -4.612313
+        ]
+      },
+      "Madridejos": {
+        "ine": "45087",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.469665,
+          -3.535391
+        ]
+      },
+      "Magán": {
+        "ine": "45088",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.962163,
+          -3.930955
+        ]
+      },
+      "Malpica de Tajo": {
+        "ine": "45089",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.897271,
+          -4.547265
+        ]
+      },
+      "Manzaneque": {
+        "ine": "45090",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.635698,
+          -3.795118
+        ]
+      },
+      "Maqueda": {
+        "ine": "45091",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.06534,
+          -4.37261
+        ]
+      },
+      "Marjaliza": {
+        "ine": "45092",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.563697,
+          -3.935941
+        ]
+      },
+      "Marrupe": {
+        "ine": "45093",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.090465,
+          -4.794104
+        ]
+      },
+      "Mascaraque": {
+        "ine": "45094",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.71605,
+          -3.813377
+        ]
+      },
+      "Mazarambroz": {
+        "ine": "45096",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.694731,
+          -4.018653
+        ]
+      },
+      "Mejorada": {
+        "ine": "45097",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.010258,
+          -4.883504
+        ]
+      },
+      "Menasalbas": {
+        "ine": "45098",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.641034,
+          -4.284197
+        ]
+      },
+      "Méntrida": {
+        "ine": "45099",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.237549,
+          -4.195209
+        ]
+      },
+      "Mesegar de Tajo": {
+        "ine": "45100",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.925242,
+          -4.501928
+        ]
+      },
+      "Miguel Esteban": {
+        "ine": "45101",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.525839,
+          -3.076035
+        ]
+      },
+      "Mocejón": {
+        "ine": "45102",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.939696,
+          -3.916357
+        ]
+      },
+      "Mohedas de la Jara": {
+        "ine": "45103",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.604004,
+          -5.144489
+        ]
+      },
+      "Montearagón": {
+        "ine": "45104",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.965083,
+          -4.630297
+        ]
+      },
+      "Montesclaros": {
+        "ine": "45105",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.105705,
+          -4.938324
+        ]
+      },
+      "Mora": {
+        "ine": "45106",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.684706,
+          -3.772739
+        ]
+      },
+      "Nambroca": {
+        "ine": "45107",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.798025,
+          -3.944397
+        ]
+      },
+      "Navahermosa": {
+        "ine": "45109",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.633767,
+          -4.472467
+        ]
+      },
+      "Navalcán": {
+        "ine": "45110",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.070039,
+          -5.0921
+        ]
+      },
+      "Navalmoralejo": {
+        "ine": "45111",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.738788,
+          -5.143057
+        ]
+      },
+      "Navamorcuende": {
+        "ine": "45114",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.157296,
+          -4.785741
+        ]
+      },
+      "Noblejas": {
+        "ine": "45115",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.982798,
+          -3.440997
+        ]
+      },
+      "Noez": {
+        "ine": "45116",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.741676,
+          -4.184396
+        ]
+      },
+      "Nombela": {
+        "ine": "45117",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.156908,
+          -4.503188
+        ]
+      },
+      "Novés": {
+        "ine": "45118",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.047046,
+          -4.273725
+        ]
+      },
+      "Numancia de la Sagra": {
+        "ine": "45119",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.076089,
+          -3.854834
+        ]
+      },
+      "Nuño Gómez": {
+        "ine": "45120",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.114501,
+          -4.620688
+        ]
+      },
+      "Ocaña": {
+        "ine": "45121",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.958408,
+          -3.501109
+        ]
+      },
+      "Olías del Rey": {
+        "ine": "45122",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.947051,
+          -3.987385
+        ]
+      },
+      "Ontígola": {
+        "ine": "45123",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.003447,
+          -3.572545
+        ]
+      },
+      "Orgaz": {
+        "ine": "45124",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.646886,
+          -3.874618
+        ]
+      },
+      "Oropesa": {
+        "ine": "45125",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.916895,
+          -5.1748
+        ]
+      },
+      "Otero": {
+        "ine": "45126",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.000899,
+          -4.515304
+        ]
+      },
+      "Palomeque": {
+        "ine": "45127",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.11911,
+          -3.964043
+        ]
+      },
+      "Pantoja": {
+        "ine": "45128",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.044007,
+          -3.836609
+        ]
+      },
+      "Paredes de Escalona": {
+        "ine": "45129",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.205066,
+          -4.430847
+        ]
+      },
+      "Parrillas": {
+        "ine": "45130",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.062894,
+          -5.063187
+        ]
+      },
+      "Pelahustán": {
+        "ine": "45131",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.176551,
+          -4.597956
+        ]
+      },
+      "Pepino": {
+        "ine": "45132",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.031694,
+          -4.803211
+        ]
+      },
+      "Polán": {
+        "ine": "45133",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.789012,
+          -4.168451
+        ]
+      },
+      "Portillo de Toledo": {
+        "ine": "45134",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.063928,
+          -4.229044
+        ]
+      },
+      "Puerto de San Vicente": {
+        "ine": "45139",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.521722,
+          -5.115305
+        ]
+      },
+      "Pulgar": {
+        "ine": "45140",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.694528,
+          -4.152832
+        ]
+      },
+      "Quero": {
+        "ine": "45141",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.509867,
+          -3.247595
+        ]
+      },
+      "Quintanar de la Orden": {
+        "ine": "45142",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.590949,
+          -3.044111
+        ]
+      },
+      "Quismondo": {
+        "ine": "45143",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.105351,
+          -4.324229
+        ]
+      },
+      "Recas": {
+        "ine": "45145",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.053309,
+          -3.992573
+        ]
+      },
+      "Retamoso de la Jara": {
+        "ine": "45146",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.74324,
+          -4.755498
+        ]
+      },
+      "Rielves": {
+        "ine": "45147",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.960673,
+          -4.192785
+        ]
+      },
+      "Robledo del Mazo": {
+        "ine": "45148",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.610035,
+          -4.90492
+        ]
+      },
+      "San Bartolomé de las Abiertas": {
+        "ine": "45150",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.830141,
+          -4.719977
+        ]
+      },
+      "San Martín de Montalbán": {
+        "ine": "45151",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.702497,
+          -4.389276
+        ]
+      },
+      "San Martín de Pusa": {
+        "ine": "45152",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.783407,
+          -4.632004
+        ]
+      },
+      "San Pablo de los Montes": {
+        "ine": "45153",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.539242,
+          -4.331691
+        ]
+      },
+      "San Román de los Montes": {
+        "ine": "45154",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.069021,
+          -4.731586
+        ]
+      },
+      "Santa Ana de Pusa": {
+        "ine": "45155",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.760867,
+          -4.707383
+        ]
+      },
+      "Santa Cruz de la Zarza": {
+        "ine": "45156",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.984848,
+          -3.186807
+        ]
+      },
+      "Santa Cruz del Retamar": {
+        "ine": "45157",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.118688,
+          -4.240989
+        ]
+      },
+      "Santa Olalla": {
+        "ine": "45158",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.024435,
+          -4.428769
+        ]
+      },
+      "Santo Domingo-Caudilla": {
+        "ine": "45901",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.013807,
+          -4.325891
+        ]
+      },
+      "Sartajada": {
+        "ine": "45159",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.212724,
+          -4.793624
+        ]
+      },
+      "Segurilla": {
+        "ine": "45160",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.022572,
+          -4.864944
+        ]
+      },
+      "Seseña": {
+        "ine": "45161",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.104506,
+          -3.697336
+        ]
+      },
+      "Sevilleja de la Jara": {
+        "ine": "45162",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.575782,
+          -4.964154
+        ]
+      },
+      "Sonseca": {
+        "ine": "45163",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.675883,
+          -3.975125
+        ]
+      },
+      "Sotillo de las Palomas": {
+        "ine": "45164",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.104061,
+          -4.827963
+        ]
+      },
+      "Talavera de la Reina": {
+        "ine": "45165",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.958185,
+          -4.83305
+        ]
+      },
+      "Tembleque": {
+        "ine": "45166",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.698366,
+          -3.503594
+        ]
+      },
+      "Toledo": {
+        "ine": "45168",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.856491,
+          -4.025285
+        ]
+      },
+      "Torralba de Oropesa": {
+        "ine": "45169",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.933565,
+          -5.153947
+        ]
+      },
+      "Torrecilla de la Jara": {
+        "ine": "45170",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.703754,
+          -4.77193
+        ]
+      },
+      "Torrico": {
+        "ine": "45172",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.830076,
+          -5.227013
+        ]
+      },
+      "Torrijos": {
+        "ine": "45173",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.982899,
+          -4.287949
+        ]
+      },
+      "Totanés": {
+        "ine": "45174",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.70988,
+          -4.225748
+        ]
+      },
+      "Turleque": {
+        "ine": "45175",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.601053,
+          -3.611793
+        ]
+      },
+      "Ugena": {
+        "ine": "45176",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.155331,
+          -3.876056
+        ]
+      },
+      "Urda": {
+        "ine": "45177",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.412493,
+          -3.716572
+        ]
+      },
+      "Valdeverdeja": {
+        "ine": "45179",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.795594,
+          -5.245842
+        ]
+      },
+      "Valmojado": {
+        "ine": "45180",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.204592,
+          -4.091103
+        ]
+      },
+      "Velada": {
+        "ine": "45181",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.979254,
+          -4.977766
+        ]
+      },
+      "Villacañas": {
+        "ine": "45185",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.625066,
+          -3.334045
+        ]
+      },
+      "Villafranca de los Caballeros": {
+        "ine": "45187",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.426312,
+          -3.359943
+        ]
+      },
+      "Villaluenga de la Sagra": {
+        "ine": "45188",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.027306,
+          -3.912955
+        ]
+      },
+      "Villamiel de Toledo": {
+        "ine": "45189",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.983618,
+          -4.126113
+        ]
+      },
+      "Villaminaya": {
+        "ine": "45190",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.711298,
+          -3.871327
+        ]
+      },
+      "Villamuelas": {
+        "ine": "45191",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.818103,
+          -3.735197
+        ]
+      },
+      "Villanueva de Alcardete": {
+        "ine": "45192",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.673454,
+          -3.012192
+        ]
+      },
+      "Villanueva de Bogas": {
+        "ine": "45193",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.723979,
+          -3.657018
+        ]
+      },
+      "Villarejo de Montalbán": {
+        "ine": "45194",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.769299,
+          -4.572952
+        ]
+      },
+      "Villarrubia de Santiago": {
+        "ine": "45195",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          39.987078,
+          -3.369163
+        ]
+      },
+      "Villaseca de la Sagra": {
+        "ine": "45196",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          39.961966,
+          -3.882445
+        ]
+      },
+      "Villasequilla": {
+        "ine": "45197",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.876071,
+          -3.73112
+        ]
+      },
+      "Villatobas": {
+        "ine": "45198",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.90207,
+          -3.324091
+        ]
+      },
+      "Yeles": {
+        "ine": "45201",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.120048,
+          -3.803976
+        ]
+      },
+      "Yepes": {
+        "ine": "45202",
+        "zones": [
+          "Ciudad Real"
+        ],
+        "coordinates": [
+          39.89966,
+          -3.625676
+        ]
+      },
+      "Yuncler": {
+        "ine": "45203",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.043624,
+          -3.90179
+        ]
+      },
+      "Yunclillos": {
+        "ine": "45204",
+        "zones": [
+          "Toledo"
+        ],
+        "coordinates": [
+          40.022277,
+          -3.990254
+        ]
+      },
+      "Yuncos": {
+        "ine": "45205",
+        "zones": [
+          "Madrid"
+        ],
+        "coordinates": [
+          40.085465,
+          -3.874486
+        ]
+      }
+    }
+  }
+}

@@ -103,7 +103,9 @@
       '',
       'Si hace falta, puedo adjuntar una foto del equipo.'
     ].join('\n');
-    window.location.href='https://wa.me/34670042626?text='+encodeURIComponent(message);
+    const provinceKey=province.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+    const destination=['madrid','toledo','guadalajara','comunidad de madrid'].includes(provinceKey)?'34614789945':'34670042626';
+    window.location.href='https://wa.me/'+destination+'?text='+encodeURIComponent(message);
   });
   form.hidden=false;
 })();
@@ -125,5 +127,51 @@
       const propertyValue=link.getAttribute('data-home-property');
       if(property && propertyValue) property.value=propertyValue;
     });
+  });
+})();
+
+/* Selector de contacto regional, sin cambiar la navegación si el navegador no admite dialog. */
+(()=>{
+  if(typeof document.querySelectorAll!=='function') return;
+  const dialog=document.querySelector('#abaso-contact-dialog');
+  if(!dialog||typeof dialog.showModal!=='function'||typeof dialog.close!=='function') return;
+  const close=dialog.querySelector('[data-zone-contact-close]');
+  if(!close) return;
+  const triggers=[...document.querySelectorAll('[data-zone-contact-open]')];
+  if(!triggers.length) return;
+  let opener=null;
+  const unlock=()=>{
+    document.documentElement.classList.remove('zone-contact-open');
+    if(opener?.isConnected) opener.focus({preventScroll:true});
+    opener=null;
+  };
+  const dismiss=()=>{if(dialog.open)dialog.close();};
+  for(const trigger of triggers){
+    trigger.setAttribute('aria-haspopup','dialog');
+    trigger.setAttribute('aria-controls',dialog.id);
+    trigger.addEventListener('click',event=>{
+      // Modified clicks retain the anchor's ordinary navigation semantics.
+      if(event.button>0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||event.defaultPrevented)return;
+      if(dialog.open){event.preventDefault();return;}
+      try{
+        dialog.showModal();
+      }catch{
+        // The footer remains available when a browser cannot open its native dialog.
+        return;
+      }
+      event.preventDefault();
+      opener=trigger;
+      document.documentElement.classList.add('zone-contact-open');
+      close.focus({preventScroll:true});
+    });
+  }
+  close.addEventListener('click',dismiss);
+  // The native dialog implements focus containment and Escape.
+  dialog.addEventListener('close',unlock);
+  // Backdrop clicks target the dialog; clicks inside its content do not close it.
+  dialog.addEventListener('click',event=>{
+    if(event.target!==dialog)return;
+    const rect=dialog.getBoundingClientRect();
+    if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)dismiss();
   });
 })();

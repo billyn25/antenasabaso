@@ -4,6 +4,7 @@ import {provinces} from '../content/municipios.mjs';
 // not a population ranking, a distance calculation or a claim about demand.
 // The complete alphabetical directories remain the source of every town URL.
 export const FEATURED_TOWN_ORDER = Object.freeze({
+  ...Object.fromEntries(provinces.filter(p=>["madrid","toledo","guadalajara"].includes(p.slug)).map(p=>[p.slug,Object.freeze(p.towns.slice(0,20))])),
   bizkaia: Object.freeze([
     'Bilbao', 'Getxo', 'Barakaldo', 'Zalla', 'Lekeitio', 'Basauri',
     'Santurtzi', 'Portugalete', 'Sestao', 'Sopela', 'Leioa', 'Galdakao',

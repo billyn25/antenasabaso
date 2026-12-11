@@ -1,0 +1,6718 @@
+{
+  "guadalajara": {
+    "Abánades": {
+      "population": 61,
+      "areaKm2": 36.08,
+      "capital": "Abánades",
+      "distanceKm": 103.5,
+      "densityPerKm2": 1.7,
+      "roadKm": 132.8,
+      "roadMinutes": 101,
+      "snappedMetres": 8
+    },
+    "Ablanque": {
+      "population": 73,
+      "areaKm2": 51.4,
+      "capital": "Ablanque",
+      "distanceKm": 124.0,
+      "densityPerKm2": 1.4,
+      "roadKm": 161.4,
+      "roadMinutes": 124,
+      "snappedMetres": 10
+    },
+    "Adobes": {
+      "population": 28,
+      "areaKm2": 32.66,
+      "capital": "Adobes",
+      "distanceKm": 165.0,
+      "densityPerKm2": 0.9,
+      "roadKm": 232.6,
+      "roadMinutes": 186,
+      "snappedMetres": 10
+    },
+    "Alaminos": {
+      "population": 56,
+      "areaKm2": 19.5,
+      "capital": "Alaminos",
+      "distanceKm": 83.6,
+      "densityPerKm2": 2.9,
+      "roadKm": 104.7,
+      "roadMinutes": 75,
+      "snappedMetres": 11
+    },
+    "Alarilla": {
+      "population": 139,
+      "areaKm2": 22.14,
+      "capital": "Alarilla",
+      "distanceKm": 55.3,
+      "densityPerKm2": 6.3,
+      "roadKm": 78.3,
+      "roadMinutes": 69,
+      "snappedMetres": 11
+    },
+    "Albalate de Zorita": {
+      "population": 1150,
+      "areaKm2": 53.32,
+      "capital": "Albalate de Zorita",
+      "distanceKm": 71.4,
+      "densityPerKm2": 21.6,
+      "roadKm": 98.8,
+      "roadMinutes": 96,
+      "snappedMetres": 12
+    },
+    "Albares": {
+      "population": 612,
+      "areaKm2": 29.44,
+      "capital": "Albares",
+      "distanceKm": 58.4,
+      "densityPerKm2": 20.8,
+      "roadKm": 76.6,
+      "roadMinutes": 75,
+      "snappedMetres": 3
+    },
+    "Albendiego": {
+      "population": 44,
+      "areaKm2": 22.91,
+      "capital": "Albendiego",
+      "distanceKm": 89.7,
+      "densityPerKm2": 1.9,
+      "roadKm": 153.5,
+      "roadMinutes": 130,
+      "snappedMetres": 13
+    },
+    "Alcocer": {
+      "population": 322,
+      "areaKm2": 61.19,
+      "capital": "Alcocer",
+      "distanceKm": 86.4,
+      "densityPerKm2": 5.3,
+      "roadKm": 114.4,
+      "roadMinutes": 96,
+      "snappedMetres": 12
+    },
+    "Alcolea de las Peñas": {
+      "population": 14,
+      "areaKm2": 16.66,
+      "capital": "Alcolea de las Peñas",
+      "distanceKm": 102.1,
+      "densityPerKm2": 0.8,
+      "roadKm": 138.6,
+      "roadMinutes": 122,
+      "snappedMetres": 10
+    },
+    "Alcolea del Pinar": {
+      "population": 336,
+      "areaKm2": 113.35,
+      "capital": "Alcolea del Pinar",
+      "distanceKm": 111.7,
+      "densityPerKm2": 3.0,
+      "roadKm": 130.1,
+      "roadMinutes": 90,
+      "snappedMetres": 9
+    },
+    "Alcoroches": {
+      "population": 126,
+      "areaKm2": 32.25,
+      "capital": "Alcoroches",
+      "distanceKm": 159.0,
+      "densityPerKm2": 3.9,
+      "roadKm": 232.6,
+      "roadMinutes": 186,
+      "snappedMetres": 12
+    },
+    "Aldeanueva de Guadalajara": {
+      "population": 106,
+      "areaKm2": 16.06,
+      "capital": "Aldeanueva de Guadalajara",
+      "distanceKm": 51.1,
+      "densityPerKm2": 6.6,
+      "roadKm": 65.9,
+      "roadMinutes": 60,
+      "snappedMetres": 14
+    },
+    "Algar de Mesa": {
+      "population": 46,
+      "areaKm2": 23.83,
+      "capital": "Algar de Mesa",
+      "distanceKm": 154.7,
+      "densityPerKm2": 1.9,
+      "roadKm": 182.4,
+      "roadMinutes": 152,
+      "snappedMetres": 6
+    },
+    "Algora": {
+      "population": 98,
+      "areaKm2": 46.95,
+      "capital": "Algora",
+      "distanceKm": 93.2,
+      "densityPerKm2": 2.1,
+      "roadKm": 110.7,
+      "roadMinutes": 77,
+      "snappedMetres": 9
+    },
+    "Alhóndiga": {
+      "population": 176,
+      "areaKm2": 19.26,
+      "capital": "Alhóndiga",
+      "distanceKm": 67.8,
+      "densityPerKm2": 9.1,
+      "roadKm": 89.7,
+      "roadMinutes": 74,
+      "snappedMetres": 6
+    },
+    "Alique": {
+      "population": 15,
+      "areaKm2": 10.92,
+      "capital": "Alique",
+      "distanceKm": 83.1,
+      "densityPerKm2": 1.4,
+      "roadKm": 118.6,
+      "roadMinutes": 103,
+      "snappedMetres": 9
+    },
+    "Almadrones": {
+      "population": 72,
+      "areaKm2": 21.03,
+      "capital": "Almadrones",
+      "distanceKm": 81.9,
+      "densityPerKm2": 3.4,
+      "roadKm": 102.8,
+      "roadMinutes": 75,
+      "snappedMetres": 7
+    },
+    "Almoguera": {
+      "population": 1389,
+      "areaKm2": 119.42,
+      "capital": "Almoguera",
+      "distanceKm": 61.2,
+      "densityPerKm2": 11.6,
+      "roadKm": 79.7,
+      "roadMinutes": 78,
+      "snappedMetres": 22
+    },
+    "Almonacid de Zorita": {
+      "population": 676,
+      "areaKm2": 44.9,
+      "capital": "Almonacid de Zorita",
+      "distanceKm": 69.9,
+      "densityPerKm2": 15.1,
+      "roadKm": 96.4,
+      "roadMinutes": 93,
+      "snappedMetres": 5
+    },
+    "Alocén": {
+      "population": 156,
+      "areaKm2": 17.88,
+      "capital": "Alocén",
+      "distanceKm": 74.1,
+      "densityPerKm2": 8.7,
+      "roadKm": 101.9,
+      "roadMinutes": 90,
+      "snappedMetres": 13
+    },
+    "Alovera": {
+      "population": 13625,
+      "areaKm2": 13.81,
+      "capital": "Alovera",
+      "distanceKm": 32.4,
+      "densityPerKm2": 986.6,
+      "roadKm": 46.9,
+      "roadMinutes": 41,
+      "snappedMetres": 17
+    },
+    "Alustante": {
+      "population": 151,
+      "areaKm2": 93.04,
+      "capital": "Alustante",
+      "distanceKm": 166.4,
+      "densityPerKm2": 1.6,
+      "roadKm": 238.3,
+      "roadMinutes": 185,
+      "snappedMetres": 11
+    },
+    "Angón": {
+      "population": 7,
+      "areaKm2": 20.41,
+      "capital": "Angón",
+      "distanceKm": 86.9,
+      "densityPerKm2": 0.3,
+      "roadKm": 118.2,
+      "roadMinutes": 104,
+      "snappedMetres": 5
+    },
+    "Anguita": {
+      "population": 157,
+      "areaKm2": 127.22,
+      "capital": "Anguita",
+      "distanceKm": 118.4,
+      "densityPerKm2": 1.2,
+      "roadKm": 138.8,
+      "roadMinutes": 98,
+      "snappedMetres": 14
+    },
+    "Anquela del Ducado": {
+      "population": 51,
+      "areaKm2": 25.66,
+      "capital": "Anquela del Ducado",
+      "distanceKm": 134.5,
+      "densityPerKm2": 2.0,
+      "roadKm": 164.9,
+      "roadMinutes": 119,
+      "snappedMetres": 8
+    },
+    "Anquela del Pedregal": {
+      "population": 29,
+      "areaKm2": 38.23,
+      "capital": "Anquela del Pedregal",
+      "distanceKm": 160.9,
+      "densityPerKm2": 0.8,
+      "roadKm": 211.0,
+      "roadMinutes": 168,
+      "snappedMetres": 15
+    },
+    "Aranzueque": {
+      "population": 399,
+      "areaKm2": 21.24,
+      "capital": "Aranzueque",
+      "distanceKm": 46.8,
+      "densityPerKm2": 18.8,
+      "roadKm": 57.0,
+      "roadMinutes": 61,
+      "snappedMetres": 9
+    },
+    "Arbancón": {
+      "population": 148,
+      "areaKm2": 34.93,
+      "capital": "Arbancón",
+      "distanceKm": 63.2,
+      "densityPerKm2": 4.2,
+      "roadKm": 92.1,
+      "roadMinutes": 82,
+      "snappedMetres": 8
+    },
+    "Arbeteta": {
+      "population": 16,
+      "areaKm2": 63,
+      "capital": "Arbeteta",
+      "distanceKm": 104.1,
+      "densityPerKm2": 0.3,
+      "roadKm": 146.4,
+      "roadMinutes": 131,
+      "snappedMetres": 17
+    },
+    "Argecilla": {
+      "population": 73,
+      "areaKm2": 40.7,
+      "capital": "Argecilla",
+      "distanceKm": 77.7,
+      "densityPerKm2": 1.8,
+      "roadKm": 97.8,
+      "roadMinutes": 76,
+      "snappedMetres": 8
+    },
+    "Armallones": {
+      "population": 54,
+      "areaKm2": 77.75,
+      "capital": "Armallones",
+      "distanceKm": 113.6,
+      "densityPerKm2": 0.7,
+      "roadKm": 164.7,
+      "roadMinutes": 148,
+      "snappedMetres": 12
+    },
+    "Armuña de Tajuña": {
+      "population": 266,
+      "areaKm2": 20.7,
+      "capital": "Armuña de Tajuña",
+      "distanceKm": 50.3,
+      "densityPerKm2": 12.9,
+      "roadKm": 70.7,
+      "roadMinutes": 57,
+      "snappedMetres": 13
+    },
+    "Arroyo de las Fraguas": {
+      "population": 33,
+      "areaKm2": 21.35,
+      "capital": "Arroyo de las Fraguas",
+      "distanceKm": 74.5,
+      "densityPerKm2": 1.5,
+      "roadKm": 112.0,
+      "roadMinutes": 98,
+      "snappedMetres": 10
+    },
+    "Atanzón": {
+      "population": 86,
+      "areaKm2": 28.03,
+      "capital": "Atanzón",
+      "distanceKm": 54.7,
+      "densityPerKm2": 3.1,
+      "roadKm": 70.5,
+      "roadMinutes": 67,
+      "snappedMetres": 25
+    },
+    "Atienza": {
+      "population": 425,
+      "areaKm2": 104.28,
+      "capital": "Atienza",
+      "distanceKm": 96.4,
+      "densityPerKm2": 4.1,
+      "roadKm": 130.4,
+      "roadMinutes": 116,
+      "snappedMetres": 10
+    },
+    "Auñón": {
+      "population": 159,
+      "areaKm2": 52.71,
+      "capital": "Auñón",
+      "distanceKm": 70.7,
+      "densityPerKm2": 3.0,
+      "roadKm": 93.8,
+      "roadMinutes": 76,
+      "snappedMetres": 8
+    },
+    "Azuqueca de Henares": {
+      "population": 35675,
+      "areaKm2": 19.75,
+      "capital": "Azuqueca de Henares",
+      "distanceKm": 30.3,
+      "densityPerKm2": 1806.3,
+      "roadKm": 39.7,
+      "roadMinutes": 36,
+      "snappedMetres": 17
+    },
+    "Baides": {
+      "population": 51,
+      "areaKm2": 29.87,
+      "capital": "Baides",
+      "distanceKm": 88.0,
+      "densityPerKm2": 1.7,
+      "roadKm": 117.6,
+      "roadMinutes": 90,
+      "snappedMetres": 5
+    },
+    "Baños de Tajo": {
+      "population": 14,
+      "areaKm2": 28.28,
+      "capital": "Baños de Tajo",
+      "distanceKm": 141.0,
+      "densityPerKm2": 0.5,
+      "roadKm": 214.7,
+      "roadMinutes": 166,
+      "snappedMetres": 5
+    },
+    "Bañuelos": {
+      "population": 13,
+      "areaKm2": 18.77,
+      "capital": "Bañuelos",
+      "distanceKm": 101.6,
+      "densityPerKm2": 0.7,
+      "roadKm": 146.3,
+      "roadMinutes": 133,
+      "snappedMetres": 7
+    },
+    "Barriopedro": {
+      "population": 24,
+      "areaKm2": 10.68,
+      "capital": "Barriopedro",
+      "distanceKm": 78.4,
+      "densityPerKm2": 2.2,
+      "roadKm": 103.7,
+      "roadMinutes": 82,
+      "snappedMetres": 6
+    },
+    "Berninches": {
+      "population": 44,
+      "areaKm2": 35.36,
+      "capital": "Berninches",
+      "distanceKm": 69.8,
+      "densityPerKm2": 1.2,
+      "roadKm": 92.4,
+      "roadMinutes": 78,
+      "snappedMetres": 6
+    },
+    "Brihuega": {
+      "population": 2858,
+      "areaKm2": 296.41,
+      "capital": "Brihuega",
+      "distanceKm": 68.0,
+      "densityPerKm2": 9.6,
+      "roadKm": 89.8,
+      "roadMinutes": 67,
+      "snappedMetres": 8
+    },
+    "Budia": {
+      "population": 217,
+      "areaKm2": 66.09,
+      "capital": "Budia",
+      "distanceKm": 74.0,
+      "densityPerKm2": 3.3,
+      "roadKm": 98.8,
+      "roadMinutes": 84,
+      "snappedMetres": 7
+    },
+    "Bujalaro": {
+      "population": 52,
+      "areaKm2": 22.53,
+      "capital": "Bujalaro",
+      "distanceKm": 76.1,
+      "densityPerKm2": 2.3,
+      "roadKm": 102.9,
+      "roadMinutes": 89,
+      "snappedMetres": 12
+    },
+    "Bustares": {
+      "population": 68,
+      "areaKm2": 30.38,
+      "capital": "Bustares",
+      "distanceKm": 80.3,
+      "densityPerKm2": 2.2,
+      "roadKm": 119.0,
+      "roadMinutes": 119,
+      "snappedMetres": 11
+    },
+    "Cabanillas del Campo": {
+      "population": 11312,
+      "areaKm2": 34.91,
+      "capital": "Cabanillas del Campo",
+      "distanceKm": 34.6,
+      "densityPerKm2": 324.0,
+      "roadKm": 45.1,
+      "roadMinutes": 38,
+      "snappedMetres": 26
+    },
+    "Campillo de Dueñas": {
+      "population": 74,
+      "areaKm2": 60.63,
+      "capital": "Campillo de Dueñas",
+      "distanceKm": 167.9,
+      "densityPerKm2": 1.2,
+      "roadKm": 213.1,
+      "roadMinutes": 173,
+      "snappedMetres": 12
+    },
+    "Campillo de Ranas": {
+      "population": 153,
+      "areaKm2": 91.69,
+      "capital": "Campillo de Ranas",
+      "distanceKm": 65.3,
+      "densityPerKm2": 1.7,
+      "roadKm": 109.6,
+      "roadMinutes": 104,
+      "snappedMetres": 10
+    },
+    "Campisábalos": {
+      "population": 81,
+      "areaKm2": 54.01,
+      "capital": "Campisábalos",
+      "distanceKm": 89.7,
+      "densityPerKm2": 1.5,
+      "roadKm": 142.4,
+      "roadMinutes": 118,
+      "snappedMetres": 8
+    },
+    "Canredondo": {
+      "population": 81,
+      "areaKm2": 63.52,
+      "capital": "Canredondo",
+      "distanceKm": 100.0,
+      "densityPerKm2": 1.3,
+      "roadKm": 134.6,
+      "roadMinutes": 105,
+      "snappedMetres": 8
+    },
+    "Cantalojas": {
+      "population": 116,
+      "areaKm2": 157.06,
+      "capital": "Cantalojas",
+      "distanceKm": 82.8,
+      "densityPerKm2": 0.7,
+      "roadKm": 148.3,
+      "roadMinutes": 129,
+      "snappedMetres": 9
+    },
+    "Cañizar": {
+      "population": 73,
+      "areaKm2": 15.41,
+      "capital": "Cañizar",
+      "distanceKm": 53.2,
+      "densityPerKm2": 4.7,
+      "roadKm": 76.6,
+      "roadMinutes": 61,
+      "snappedMetres": 9
+    },
+    "Casa de Uceda": {
+      "population": 111,
+      "areaKm2": 21.38,
+      "capital": "Casa de Uceda",
+      "distanceKm": 39.3,
+      "densityPerKm2": 5.2,
+      "roadKm": 47.2,
+      "roadMinutes": 54,
+      "snappedMetres": 0
+    },
+    "Casas de San Galindo": {
+      "population": 20,
+      "areaKm2": 11.61,
+      "capital": "Casas de San Galindo",
+      "distanceKm": 66.9,
+      "densityPerKm2": 1.7,
+      "roadKm": 89.5,
+      "roadMinutes": 73,
+      "snappedMetres": 9
+    },
+    "Caspueñas": {
+      "population": 133,
+      "areaKm2": 14.79,
+      "capital": "Caspueñas",
+      "distanceKm": 57.0,
+      "densityPerKm2": 9.0,
+      "roadKm": 81.5,
+      "roadMinutes": 67,
+      "snappedMetres": 10
+    },
+    "Castejón de Henares": {
+      "population": 59,
+      "areaKm2": 15.95,
+      "capital": "Castejón de Henares",
+      "distanceKm": 83.0,
+      "densityPerKm2": 3.7,
+      "roadKm": 114.5,
+      "roadMinutes": 86,
+      "snappedMetres": 10
+    },
+    "Castellar de la Muela": {
+      "population": 20,
+      "areaKm2": 21.38,
+      "capital": "Castellar de la Muela",
+      "distanceKm": 160.3,
+      "densityPerKm2": 0.9,
+      "roadKm": 202.2,
+      "roadMinutes": 153,
+      "snappedMetres": 10
+    },
+    "Castilforte": {
+      "population": 55,
+      "areaKm2": 33.97,
+      "capital": "Castilforte",
+      "distanceKm": 100.9,
+      "densityPerKm2": 1.6,
+      "roadKm": 134.4,
+      "roadMinutes": 115,
+      "snappedMetres": 13
+    },
+    "Castilnuevo": {
+      "population": 8,
+      "areaKm2": 19.54,
+      "capital": "Castilnuevo",
+      "distanceKm": 152.0,
+      "densityPerKm2": 0.4,
+      "roadKm": 196.3,
+      "roadMinutes": 152,
+      "snappedMetres": 7
+    },
+    "Cendejas de Enmedio": {
+      "population": 72,
+      "areaKm2": 19.02,
+      "capital": "Cendejas de Enmedio",
+      "distanceKm": 79.8,
+      "densityPerKm2": 3.8,
+      "roadKm": 121.7,
+      "roadMinutes": 95,
+      "snappedMetres": 15
+    },
+    "Cendejas de la Torre": {
+      "population": 26,
+      "areaKm2": 14.07,
+      "capital": "Cendejas de la Torre",
+      "distanceKm": 81.1,
+      "densityPerKm2": 1.8,
+      "roadKm": 120.5,
+      "roadMinutes": 93,
+      "snappedMetres": 7
+    },
+    "Centenera": {
+      "population": 142,
+      "areaKm2": 17.41,
+      "capital": "Centenera",
+      "distanceKm": 49.7,
+      "densityPerKm2": 8.2,
+      "roadKm": 64.2,
+      "roadMinutes": 57,
+      "snappedMetres": 17
+    },
+    "Checa": {
+      "population": 273,
+      "areaKm2": 181.43,
+      "capital": "Checa",
+      "distanceKm": 155.1,
+      "densityPerKm2": 1.5,
+      "roadKm": 230.1,
+      "roadMinutes": 180,
+      "snappedMetres": 8
+    },
+    "Chequilla": {
+      "population": 14,
+      "areaKm2": 15.3,
+      "capital": "Chequilla",
+      "distanceKm": 152.0,
+      "densityPerKm2": 0.9,
+      "roadKm": 228.7,
+      "roadMinutes": 179,
+      "snappedMetres": 8
+    },
+    "Chillarón del Rey": {
+      "population": 88,
+      "areaKm2": 17.29,
+      "capital": "Chillarón del Rey",
+      "distanceKm": 79.0,
+      "densityPerKm2": 5.1,
+      "roadKm": 110.1,
+      "roadMinutes": 94,
+      "snappedMetres": 5
+    },
+    "Chiloeches": {
+      "population": 4066,
+      "areaKm2": 45.37,
+      "capital": "Chiloeches",
+      "distanceKm": 39.4,
+      "densityPerKm2": 89.6,
+      "roadKm": 47.6,
+      "roadMinutes": 45,
+      "snappedMetres": 20
+    },
+    "Cifuentes": {
+      "population": 1693,
+      "areaKm2": 220.23,
+      "capital": "Cifuentes",
+      "distanceKm": 88.9,
+      "densityPerKm2": 7.7,
+      "roadKm": 120.6,
+      "roadMinutes": 90,
+      "snappedMetres": 27
+    },
+    "Cincovillas": {
+      "population": 21,
+      "areaKm2": 16.4,
+      "capital": "Cincovillas",
+      "distanceKm": 99.8,
+      "densityPerKm2": 1.3,
+      "roadKm": 134.8,
+      "roadMinutes": 118,
+      "snappedMetres": 9
+    },
+    "Ciruelas": {
+      "population": 140,
+      "areaKm2": 21.68,
+      "capital": "Ciruelas",
+      "distanceKm": 50.6,
+      "densityPerKm2": 6.5,
+      "roadKm": 70.7,
+      "roadMinutes": 56,
+      "snappedMetres": 8
+    },
+    "Ciruelos del Pinar": {
+      "population": 26,
+      "areaKm2": 16.8,
+      "capital": "Ciruelos del Pinar",
+      "distanceKm": 129.0,
+      "densityPerKm2": 1.5,
+      "roadKm": 155.7,
+      "roadMinutes": 116,
+      "snappedMetres": 10
+    },
+    "Cobeta": {
+      "population": 103,
+      "areaKm2": 43.59,
+      "capital": "Cobeta",
+      "distanceKm": 130.0,
+      "densityPerKm2": 2.4,
+      "roadKm": 179.1,
+      "roadMinutes": 135,
+      "snappedMetres": 10
+    },
+    "Cogollor": {
+      "population": 20,
+      "areaKm2": 8.32,
+      "capital": "Cogollor",
+      "distanceKm": 81.5,
+      "densityPerKm2": 2.4,
+      "roadKm": 107.5,
+      "roadMinutes": 78,
+      "snappedMetres": 7
+    },
+    "Cogolludo": {
+      "population": 562,
+      "areaKm2": 96.87,
+      "capital": "Cogolludo",
+      "distanceKm": 63.5,
+      "densityPerKm2": 5.8,
+      "roadKm": 87.9,
+      "roadMinutes": 76,
+      "snappedMetres": 12
+    },
+    "Condemios de Abajo": {
+      "population": 14,
+      "areaKm2": 12.07,
+      "capital": "Condemios de Abajo",
+      "distanceKm": 86.5,
+      "densityPerKm2": 1.2,
+      "roadKm": 133.1,
+      "roadMinutes": 132,
+      "snappedMetres": 6
+    },
+    "Condemios de Arriba": {
+      "population": 113,
+      "areaKm2": 43.11,
+      "capital": "Condemios de Arriba",
+      "distanceKm": 85.4,
+      "densityPerKm2": 2.6,
+      "roadKm": 132.9,
+      "roadMinutes": 131,
+      "snappedMetres": 14
+    },
+    "Congostrina": {
+      "population": 17,
+      "areaKm2": 26.04,
+      "capital": "Congostrina",
+      "distanceKm": 76.7,
+      "densityPerKm2": 0.7,
+      "roadKm": 104.6,
+      "roadMinutes": 92,
+      "snappedMetres": 11
+    },
+    "Copernal": {
+      "population": 47,
+      "areaKm2": 10.1,
+      "capital": "Copernal",
+      "distanceKm": 59.7,
+      "densityPerKm2": 4.7,
+      "roadKm": 85.7,
+      "roadMinutes": 74,
+      "snappedMetres": 10
+    },
+    "Corduente": {
+      "population": 291,
+      "areaKm2": 232.92,
+      "capital": "Corduente",
+      "distanceKm": 142.7,
+      "densityPerKm2": 1.2,
+      "roadKm": 191.8,
+      "roadMinutes": 143,
+      "snappedMetres": 17
+    },
+    "Driebes": {
+      "population": 343,
+      "areaKm2": 37.91,
+      "capital": "Driebes",
+      "distanceKm": 59.8,
+      "densityPerKm2": 9.0,
+      "roadKm": 87.4,
+      "roadMinutes": 73,
+      "snappedMetres": 9
+    },
+    "Durón": {
+      "population": 112,
+      "areaKm2": 23.32,
+      "capital": "Durón",
+      "distanceKm": 76.6,
+      "densityPerKm2": 4.8,
+      "roadKm": 101.7,
+      "roadMinutes": 87,
+      "snappedMetres": 7
+    },
+    "El Cardoso de la Sierra": {
+      "population": 51,
+      "areaKm2": 186.7,
+      "capital": "El Cardoso de la Sierra",
+      "distanceKm": 62.6,
+      "densityPerKm2": 0.3,
+      "roadKm": 88.0,
+      "roadMinutes": 74,
+      "snappedMetres": 7
+    },
+    "El Casar": {
+      "population": 13582,
+      "areaKm2": 52.11,
+      "capital": "El Casar",
+      "distanceKm": 24.0,
+      "densityPerKm2": 260.6,
+      "roadKm": 29.8,
+      "roadMinutes": 34,
+      "snappedMetres": 13
+    },
+    "El Cubillo de Uceda": {
+      "population": 109,
+      "areaKm2": 32.27,
+      "capital": "El Cubillo de Uceda",
+      "distanceKm": 35.9,
+      "densityPerKm2": 3.4,
+      "roadKm": 43.3,
+      "roadMinutes": 49,
+      "snappedMetres": 10
+    },
+    "El Olivar": {
+      "population": 84,
+      "areaKm2": 17.27,
+      "capital": "El Olivar",
+      "distanceKm": 74.3,
+      "densityPerKm2": 4.9,
+      "roadKm": 97.9,
+      "roadMinutes": 84,
+      "snappedMetres": 7
+    },
+    "El Ordial": {
+      "population": 48,
+      "areaKm2": 29.98,
+      "capital": "El Ordial",
+      "distanceKm": 77.6,
+      "densityPerKm2": 1.6,
+      "roadKm": 116.9,
+      "roadMinutes": 106,
+      "snappedMetres": 9
+    },
+    "El Pedregal": {
+      "population": 63,
+      "areaKm2": 23.2,
+      "capital": "El Pedregal",
+      "distanceKm": 175.3,
+      "densityPerKm2": 2.7,
+      "roadKm": 219.7,
+      "roadMinutes": 169,
+      "snappedMetres": 8
+    },
+    "El Pobo de Dueñas": {
+      "population": 102,
+      "areaKm2": 55.28,
+      "capital": "El Pobo de Dueñas",
+      "distanceKm": 168.6,
+      "densityPerKm2": 1.8,
+      "roadKm": 214.2,
+      "roadMinutes": 164,
+      "snappedMetres": 10
+    },
+    "El Recuenco": {
+      "population": 64,
+      "areaKm2": 75.18,
+      "capital": "El Recuenco",
+      "distanceKm": 109.0,
+      "densityPerKm2": 0.9,
+      "roadKm": 149.1,
+      "roadMinutes": 130,
+      "snappedMetres": 10
+    },
+    "El Sotillo": {
+      "population": 31,
+      "areaKm2": 24.25,
+      "capital": "El Sotillo",
+      "distanceKm": 91.5,
+      "densityPerKm2": 1.3,
+      "roadKm": 114.3,
+      "roadMinutes": 94,
+      "snappedMetres": 6
+    },
+    "Embid": {
+      "population": 33,
+      "areaKm2": 36.2,
+      "capital": "Embid",
+      "distanceKm": 168.0,
+      "densityPerKm2": 0.9,
+      "roadKm": 216.3,
+      "roadMinutes": 166,
+      "snappedMetres": 21
+    },
+    "Escamilla": {
+      "population": 66,
+      "areaKm2": 39.27,
+      "capital": "Escamilla",
+      "distanceKm": 89.9,
+      "densityPerKm2": 1.7,
+      "roadKm": 126.9,
+      "roadMinutes": 110,
+      "snappedMetres": 5
+    },
+    "Escariche": {
+      "population": 185,
+      "areaKm2": 30.09,
+      "capital": "Escariche",
+      "distanceKm": 50.7,
+      "densityPerKm2": 6.1,
+      "roadKm": 74.8,
+      "roadMinutes": 73,
+      "snappedMetres": 8
+    },
+    "Escopete": {
+      "population": 78,
+      "areaKm2": 19.01,
+      "capital": "Escopete",
+      "distanceKm": 54.3,
+      "densityPerKm2": 4.1,
+      "roadKm": 79.4,
+      "roadMinutes": 79,
+      "snappedMetres": 6
+    },
+    "Espinosa de Henares": {
+      "population": 688,
+      "areaKm2": 39.42,
+      "capital": "Espinosa de Henares",
+      "distanceKm": 61.3,
+      "densityPerKm2": 17.5,
+      "roadKm": 88.1,
+      "roadMinutes": 76,
+      "snappedMetres": 11
+    },
+    "Esplegares": {
+      "population": 33,
+      "areaKm2": 37.45,
+      "capital": "Esplegares",
+      "distanceKm": 111.3,
+      "densityPerKm2": 0.9,
+      "roadKm": 146.7,
+      "roadMinutes": 119,
+      "snappedMetres": 19
+    },
+    "Establés": {
+      "population": 34,
+      "areaKm2": 52.27,
+      "capital": "Establés",
+      "distanceKm": 144.3,
+      "densityPerKm2": 0.7,
+      "roadKm": 177.9,
+      "roadMinutes": 134,
+      "snappedMetres": 4
+    },
+    "Estriégana": {
+      "population": 11,
+      "areaKm2": 16.19,
+      "capital": "Estriégana",
+      "distanceKm": 108.7,
+      "densityPerKm2": 0.7,
+      "roadKm": 128.1,
+      "roadMinutes": 91,
+      "snappedMetres": 7
+    },
+    "Fontanar": {
+      "population": 2642,
+      "areaKm2": 15.49,
+      "capital": "Fontanar",
+      "distanceKm": 42.9,
+      "densityPerKm2": 170.6,
+      "roadKm": 59.7,
+      "roadMinutes": 47,
+      "snappedMetres": 8
+    },
+    "Fuembellida": {
+      "population": 14,
+      "areaKm2": 26.05,
+      "capital": "Fuembellida",
+      "distanceKm": 139.2,
+      "densityPerKm2": 0.5,
+      "roadKm": 207.9,
+      "roadMinutes": 161,
+      "snappedMetres": 7
+    },
+    "Fuencemillán": {
+      "population": 89,
+      "areaKm2": 7.25,
+      "capital": "Fuencemillán",
+      "distanceKm": 60.9,
+      "densityPerKm2": 12.3,
+      "roadKm": 84.9,
+      "roadMinutes": 72,
+      "snappedMetres": 10
+    },
+    "Fuentelahiguera de Albatages": {
+      "population": 121,
+      "areaKm2": 52.54,
+      "capital": "Fuentelahiguera de Albatages",
+      "distanceKm": 37.7,
+      "densityPerKm2": 2.3,
+      "roadKm": 68.7,
+      "roadMinutes": 58,
+      "snappedMetres": 12
+    },
+    "Fuentelencina": {
+      "population": 342,
+      "areaKm2": 44.3,
+      "capital": "Fuentelencina",
+      "distanceKm": 63.0,
+      "densityPerKm2": 7.7,
+      "roadKm": 89.4,
+      "roadMinutes": 73,
+      "snappedMetres": 21
+    },
+    "Fuentelsaz": {
+      "population": 86,
+      "areaKm2": 40.41,
+      "capital": "Fuentelsaz",
+      "distanceKm": 161.9,
+      "densityPerKm2": 2.1,
+      "roadKm": 199.8,
+      "roadMinutes": 158,
+      "snappedMetres": 9
+    },
+    "Fuentelviejo": {
+      "population": 56,
+      "areaKm2": 12.88,
+      "capital": "Fuentelviejo",
+      "distanceKm": 54.2,
+      "densityPerKm2": 4.3,
+      "roadKm": 78.3,
+      "roadMinutes": 67,
+      "snappedMetres": 3
+    },
+    "Fuentenovilla": {
+      "population": 606,
+      "areaKm2": 37.34,
+      "capital": "Fuentenovilla",
+      "distanceKm": 49.4,
+      "densityPerKm2": 16.2,
+      "roadKm": 69.7,
+      "roadMinutes": 67,
+      "snappedMetres": 10
+    },
+    "Gajanejos": {
+      "population": 55,
+      "areaKm2": 25.49,
+      "capital": "Gajanejos",
+      "distanceKm": 70.0,
+      "densityPerKm2": 2.2,
+      "roadKm": 86.8,
+      "roadMinutes": 62,
+      "snappedMetres": 11
+    },
+    "Galápagos": {
+      "population": 2782,
+      "areaKm2": 33.91,
+      "capital": "Galápagos",
+      "distanceKm": 29.4,
+      "densityPerKm2": 82.0,
+      "roadKm": 41.3,
+      "roadMinutes": 50,
+      "snappedMetres": 19
+    },
+    "Galve de Sorbe": {
+      "population": 97,
+      "areaKm2": 49.36,
+      "capital": "Galve de Sorbe",
+      "distanceKm": 83.9,
+      "densityPerKm2": 2.0,
+      "roadKm": 147.5,
+      "roadMinutes": 129,
+      "snappedMetres": 12
+    },
+    "Gascueña de Bornova": {
+      "population": 25,
+      "areaKm2": 26.52,
+      "capital": "Gascueña de Bornova",
+      "distanceKm": 83.5,
+      "densityPerKm2": 0.9,
+      "roadKm": 120.4,
+      "roadMinutes": 114,
+      "snappedMetres": 10
+    },
+    "Guadalajara": {
+      "population": 90878,
+      "areaKm2": 235.49,
+      "capital": "Guadalajara",
+      "distanceKm": 39.9,
+      "densityPerKm2": 385.9,
+      "roadKm": 50.8,
+      "roadMinutes": 42,
+      "snappedMetres": 68
+    },
+    "Henche": {
+      "population": 84,
+      "areaKm2": 23.05,
+      "capital": "Henche",
+      "distanceKm": 79.7,
+      "densityPerKm2": 3.6,
+      "roadKm": 113.2,
+      "roadMinutes": 102,
+      "snappedMetres": 0
+    },
+    "Heras de Ayuso": {
+      "population": 247,
+      "areaKm2": 10.24,
+      "capital": "Heras de Ayuso",
+      "distanceKm": 52.0,
+      "densityPerKm2": 24.1,
+      "roadKm": 74.6,
+      "roadMinutes": 60,
+      "snappedMetres": 5
+    },
+    "Herrería": {
+      "population": 17,
+      "areaKm2": 19.14,
+      "capital": "Herrería",
+      "distanceKm": 145.4,
+      "densityPerKm2": 0.9,
+      "roadKm": 181.9,
+      "roadMinutes": 133,
+      "snappedMetres": 11
+    },
+    "Hiendelaencina": {
+      "population": 113,
+      "areaKm2": 19.22,
+      "capital": "Hiendelaencina",
+      "distanceKm": 79.2,
+      "densityPerKm2": 5.9,
+      "roadKm": 111.2,
+      "roadMinutes": 98,
+      "snappedMetres": 12
+    },
+    "Hijes": {
+      "population": 21,
+      "areaKm2": 20.71,
+      "capital": "Hijes",
+      "distanceKm": 94.4,
+      "densityPerKm2": 1.0,
+      "roadKm": 144.9,
+      "roadMinutes": 131,
+      "snappedMetres": 6
+    },
+    "Hita": {
+      "population": 327,
+      "areaKm2": 56.49,
+      "capital": "Hita",
+      "distanceKm": 57.6,
+      "densityPerKm2": 5.8,
+      "roadKm": 79.6,
+      "roadMinutes": 64,
+      "snappedMetres": 8
+    },
+    "Hombrados": {
+      "population": 45,
+      "areaKm2": 37.84,
+      "capital": "Hombrados",
+      "distanceKm": 166.1,
+      "densityPerKm2": 1.2,
+      "roadKm": 210.4,
+      "roadMinutes": 161,
+      "snappedMetres": 8
+    },
+    "Hontoba": {
+      "population": 438,
+      "areaKm2": 32.14,
+      "capital": "Hontoba",
+      "distanceKm": 50.4,
+      "densityPerKm2": 13.6,
+      "roadKm": 63.7,
+      "roadMinutes": 72,
+      "snappedMetres": 13
+    },
+    "Horche": {
+      "population": 2932,
+      "areaKm2": 44.44,
+      "capital": "Horche",
+      "distanceKm": 47.6,
+      "densityPerKm2": 66.0,
+      "roadKm": 62.2,
+      "roadMinutes": 51,
+      "snappedMetres": 6
+    },
+    "Hortezuela de Océn": {
+      "population": 34,
+      "areaKm2": 19.89,
+      "capital": "Hortezuela de Océn",
+      "distanceKm": 111.5,
+      "densityPerKm2": 1.7,
+      "roadKm": 141.4,
+      "roadMinutes": 100,
+      "snappedMetres": 9
+    },
+    "Huérmeces del Cerro": {
+      "population": 43,
+      "areaKm2": 19.83,
+      "capital": "Huérmeces del Cerro",
+      "distanceKm": 89.7,
+      "densityPerKm2": 2.2,
+      "roadKm": 123.8,
+      "roadMinutes": 98,
+      "snappedMetres": 9
+    },
+    "Huertahernando": {
+      "population": 59,
+      "areaKm2": 51.32,
+      "capital": "Huertahernando",
+      "distanceKm": 117.0,
+      "densityPerKm2": 1.1,
+      "roadKm": 166.0,
+      "roadMinutes": 124,
+      "snappedMetres": 13
+    },
+    "Hueva": {
+      "population": 115,
+      "areaKm2": 31.76,
+      "capital": "Hueva",
+      "distanceKm": 57.1,
+      "densityPerKm2": 3.6,
+      "roadKm": 87.2,
+      "roadMinutes": 75,
+      "snappedMetres": 8
+    },
+    "Humanes": {
+      "population": 1797,
+      "areaKm2": 48.02,
+      "capital": "Humanes",
+      "distanceKm": 50.5,
+      "densityPerKm2": 37.4,
+      "roadKm": 72.0,
+      "roadMinutes": 60,
+      "snappedMetres": 12
+    },
+    "Illana": {
+      "population": 939,
+      "areaKm2": 70.33,
+      "capital": "Illana",
+      "distanceKm": 73.0,
+      "densityPerKm2": 13.4,
+      "roadKm": 101.6,
+      "roadMinutes": 94,
+      "snappedMetres": 9
+    },
+    "Iniéstola": {
+      "population": 18,
+      "areaKm2": 10.05,
+      "capital": "Iniéstola",
+      "distanceKm": 116.8,
+      "densityPerKm2": 1.8,
+      "roadKm": 145.3,
+      "roadMinutes": 106,
+      "snappedMetres": 7
+    },
+    "Irueste": {
+      "population": 87,
+      "areaKm2": 14.25,
+      "capital": "Irueste",
+      "distanceKm": 62.6,
+      "densityPerKm2": 6.1,
+      "roadKm": 85.3,
+      "roadMinutes": 78,
+      "snappedMetres": 9
+    },
+    "Jadraque": {
+      "population": 1478,
+      "areaKm2": 38.98,
+      "capital": "Jadraque",
+      "distanceKm": 72.6,
+      "densityPerKm2": 37.9,
+      "roadKm": 98.6,
+      "roadMinutes": 84,
+      "snappedMetres": 8
+    },
+    "Jirueque": {
+      "population": 48,
+      "areaKm2": 10.58,
+      "capital": "Jirueque",
+      "distanceKm": 76.6,
+      "densityPerKm2": 4.5,
+      "roadKm": 103.9,
+      "roadMinutes": 90,
+      "snappedMetres": 12
+    },
+    "La Bodera": {
+      "population": 20,
+      "areaKm2": 21.76,
+      "capital": "La Bodera",
+      "distanceKm": 90.2,
+      "densityPerKm2": 0.9,
+      "roadKm": 130.9,
+      "roadMinutes": 119,
+      "snappedMetres": 7
+    },
+    "La Huerce": {
+      "population": 55,
+      "areaKm2": 41.04,
+      "capital": "La Huerce",
+      "distanceKm": 77.4,
+      "densityPerKm2": 1.3,
+      "roadKm": 126.0,
+      "roadMinutes": 120,
+      "snappedMetres": 5
+    },
+    "La Mierla": {
+      "population": 38,
+      "areaKm2": 19.7,
+      "capital": "La Mierla",
+      "distanceKm": 54.4,
+      "densityPerKm2": 1.9,
+      "roadKm": 71.0,
+      "roadMinutes": 78,
+      "snappedMetres": 10
+    },
+    "La Miñosa": {
+      "population": 32,
+      "areaKm2": 44,
+      "capital": "La Miñosa",
+      "distanceKm": 91.3,
+      "densityPerKm2": 0.7,
+      "roadKm": 135.8,
+      "roadMinutes": 122,
+      "snappedMetres": 7
+    },
+    "La Olmeda de Jadraque": {
+      "population": 19,
+      "areaKm2": 11.71,
+      "capital": "La Olmeda de Jadraque",
+      "distanceKm": 98.5,
+      "densityPerKm2": 1.6,
+      "roadKm": 140.1,
+      "roadMinutes": 109,
+      "snappedMetres": 5
+    },
+    "La Toba": {
+      "population": 75,
+      "areaKm2": 36.6,
+      "capital": "La Toba",
+      "distanceKm": 74.3,
+      "densityPerKm2": 2.0,
+      "roadKm": 107.6,
+      "roadMinutes": 96,
+      "snappedMetres": 7
+    },
+    "La Yunta": {
+      "population": 92,
+      "areaKm2": 56.19,
+      "capital": "La Yunta",
+      "distanceKm": 168.6,
+      "densityPerKm2": 1.6,
+      "roadKm": 211.1,
+      "roadMinutes": 170,
+      "snappedMetres": 8
+    },
+    "Las Inviernas": {
+      "population": 53,
+      "areaKm2": 34.09,
+      "capital": "Las Inviernas",
+      "distanceKm": 88.3,
+      "densityPerKm2": 1.6,
+      "roadKm": 113.4,
+      "roadMinutes": 92,
+      "snappedMetres": 7
+    },
+    "Las Navas de Jadraque": {
+      "population": 38,
+      "areaKm2": 9.03,
+      "capital": "Las Navas de Jadraque",
+      "distanceKm": 76.7,
+      "densityPerKm2": 4.2,
+      "roadKm": 115.1,
+      "roadMinutes": 113,
+      "snappedMetres": 7
+    },
+    "Ledanca": {
+      "population": 102,
+      "areaKm2": 47.32,
+      "capital": "Ledanca",
+      "distanceKm": 75.0,
+      "densityPerKm2": 2.2,
+      "roadKm": 94.1,
+      "roadMinutes": 69,
+      "snappedMetres": 6
+    },
+    "Loranca de Tajuña": {
+      "population": 1619,
+      "areaKm2": 36.33,
+      "capital": "Loranca de Tajuña",
+      "distanceKm": 44.5,
+      "densityPerKm2": 44.6,
+      "roadKm": 56.6,
+      "roadMinutes": 62,
+      "snappedMetres": 7
+    },
+    "Lupiana": {
+      "population": 323,
+      "areaKm2": 30.92,
+      "capital": "Lupiana",
+      "distanceKm": 48.9,
+      "densityPerKm2": 10.4,
+      "roadKm": 63.1,
+      "roadMinutes": 55,
+      "snappedMetres": 8
+    },
+    "Luzaga": {
+      "population": 68,
+      "areaKm2": 29.7,
+      "capital": "Luzaga",
+      "distanceKm": 110.1,
+      "densityPerKm2": 2.3,
+      "roadKm": 137.6,
+      "roadMinutes": 97,
+      "snappedMetres": 17
+    },
+    "Luzón": {
+      "population": 57,
+      "areaKm2": 56.98,
+      "capital": "Luzón",
+      "distanceKm": 125.5,
+      "densityPerKm2": 1.0,
+      "roadKm": 150.0,
+      "roadMinutes": 107,
+      "snappedMetres": 9
+    },
+    "Majaelrayo": {
+      "population": 57,
+      "areaKm2": 54.94,
+      "capital": "Majaelrayo",
+      "distanceKm": 68.5,
+      "densityPerKm2": 1.0,
+      "roadKm": 112.8,
+      "roadMinutes": 109,
+      "snappedMetres": 10
+    },
+    "Málaga del Fresno": {
+      "population": 171,
+      "areaKm2": 24.04,
+      "capital": "Málaga del Fresno",
+      "distanceKm": 41.7,
+      "densityPerKm2": 7.1,
+      "roadKm": 70.5,
+      "roadMinutes": 60,
+      "snappedMetres": 6
+    },
+    "Malaguilla": {
+      "population": 209,
+      "areaKm2": 28.51,
+      "capital": "Malaguilla",
+      "distanceKm": 43.6,
+      "densityPerKm2": 7.3,
+      "roadKm": 58.4,
+      "roadMinutes": 65,
+      "snappedMetres": 4
+    },
+    "Mandayona": {
+      "population": 299,
+      "areaKm2": 33.18,
+      "capital": "Mandayona",
+      "distanceKm": 86.7,
+      "densityPerKm2": 9.0,
+      "roadKm": 108.7,
+      "roadMinutes": 78,
+      "snappedMetres": 9
+    },
+    "Mantiel": {
+      "population": 32,
+      "areaKm2": 15.33,
+      "capital": "Mantiel",
+      "distanceKm": 81.8,
+      "densityPerKm2": 2.1,
+      "roadKm": 114.4,
+      "roadMinutes": 99,
+      "snappedMetres": 11
+    },
+    "Maranchón": {
+      "population": 219,
+      "areaKm2": 153.21,
+      "capital": "Maranchón",
+      "distanceKm": 131.9,
+      "densityPerKm2": 1.4,
+      "roadKm": 153.3,
+      "roadMinutes": 108,
+      "snappedMetres": 8
+    },
+    "Marchamalo": {
+      "population": 8442,
+      "areaKm2": 30.9,
+      "capital": "Marchamalo",
+      "distanceKm": 38.3,
+      "densityPerKm2": 273.2,
+      "roadKm": 52.3,
+      "roadMinutes": 42,
+      "snappedMetres": 10
+    },
+    "Masegoso de Tajuña": {
+      "population": 80,
+      "areaKm2": 17.39,
+      "capital": "Masegoso de Tajuña",
+      "distanceKm": 84.3,
+      "densityPerKm2": 4.6,
+      "roadKm": 112.4,
+      "roadMinutes": 82,
+      "snappedMetres": 9
+    },
+    "Matarrubia": {
+      "population": 79,
+      "areaKm2": 28.21,
+      "capital": "Matarrubia",
+      "distanceKm": 45.4,
+      "densityPerKm2": 2.8,
+      "roadKm": 55.4,
+      "roadMinutes": 62,
+      "snappedMetres": 10
+    },
+    "Matillas": {
+      "population": 116,
+      "areaKm2": 10.52,
+      "capital": "Matillas",
+      "distanceKm": 79.9,
+      "densityPerKm2": 11.0,
+      "roadKm": 116.9,
+      "roadMinutes": 87,
+      "snappedMetres": 6
+    },
+    "Mazarete": {
+      "population": 27,
+      "areaKm2": 56.17,
+      "capital": "Mazarete",
+      "distanceKm": 133.4,
+      "densityPerKm2": 0.5,
+      "roadKm": 160.5,
+      "roadMinutes": 115,
+      "snappedMetres": 10
+    },
+    "Mazuecos": {
+      "population": 287,
+      "areaKm2": 23.77,
+      "capital": "Mazuecos",
+      "distanceKm": 61.2,
+      "densityPerKm2": 12.1,
+      "roadKm": 91.8,
+      "roadMinutes": 78,
+      "snappedMetres": 6
+    },
+    "Medranda": {
+      "population": 73,
+      "areaKm2": 11.44,
+      "capital": "Medranda",
+      "distanceKm": 75.5,
+      "densityPerKm2": 6.4,
+      "roadKm": 106.8,
+      "roadMinutes": 95,
+      "snappedMetres": 9
+    },
+    "Megina": {
+      "population": 28,
+      "areaKm2": 27.89,
+      "capital": "Megina",
+      "distanceKm": 148.7,
+      "densityPerKm2": 1.0,
+      "roadKm": 219.1,
+      "roadMinutes": 169,
+      "snappedMetres": 13
+    },
+    "Membrillera": {
+      "population": 97,
+      "areaKm2": 38.33,
+      "capital": "Membrillera",
+      "distanceKm": 70.3,
+      "densityPerKm2": 2.5,
+      "roadKm": 99.8,
+      "roadMinutes": 87,
+      "snappedMetres": 12
+    },
+    "Miedes de Atienza": {
+      "population": 59,
+      "areaKm2": 42.99,
+      "capital": "Miedes de Atienza",
+      "distanceKm": 97.5,
+      "densityPerKm2": 1.4,
+      "roadKm": 141.8,
+      "roadMinutes": 126,
+      "snappedMetres": 11
+    },
+    "Millana": {
+      "population": 127,
+      "areaKm2": 27.81,
+      "capital": "Millana",
+      "distanceKm": 89.3,
+      "densityPerKm2": 4.6,
+      "roadKm": 120.5,
+      "roadMinutes": 102,
+      "snappedMetres": 10
+    },
+    "Milmarcos": {
+      "population": 70,
+      "areaKm2": 43.91,
+      "capital": "Milmarcos",
+      "distanceKm": 159.0,
+      "densityPerKm2": 1.6,
+      "roadKm": 194.8,
+      "roadMinutes": 151,
+      "snappedMetres": 12
+    },
+    "Mirabueno": {
+      "population": 86,
+      "areaKm2": 19.46,
+      "capital": "Mirabueno",
+      "distanceKm": 87.8,
+      "densityPerKm2": 4.4,
+      "roadKm": 106.5,
+      "roadMinutes": 76,
+      "snappedMetres": 10
+    },
+    "Miralrío": {
+      "population": 55,
+      "areaKm2": 8.21,
+      "capital": "Miralrío",
+      "distanceKm": 69.0,
+      "densityPerKm2": 6.7,
+      "roadKm": 91.9,
+      "roadMinutes": 75,
+      "snappedMetres": 9
+    },
+    "Mochales": {
+      "population": 36,
+      "areaKm2": 32.65,
+      "capital": "Mochales",
+      "distanceKm": 148.7,
+      "densityPerKm2": 1.1,
+      "roadKm": 176.8,
+      "roadMinutes": 144,
+      "snappedMetres": 7
+    },
+    "Mohernando": {
+      "population": 167,
+      "areaKm2": 26.35,
+      "capital": "Mohernando",
+      "distanceKm": 47.5,
+      "densityPerKm2": 6.3,
+      "roadKm": 68.6,
+      "roadMinutes": 56,
+      "snappedMetres": 13
+    },
+    "Molina de Aragón": {
+      "population": 3352,
+      "areaKm2": 168.33,
+      "capital": "Molina de Aragón",
+      "distanceKm": 150.1,
+      "densityPerKm2": 19.9,
+      "roadKm": 190.3,
+      "roadMinutes": 142,
+      "snappedMetres": 13
+    },
+    "Monasterio": {
+      "population": 15,
+      "areaKm2": 21.47,
+      "capital": "Monasterio",
+      "distanceKm": 66.0,
+      "densityPerKm2": 0.7,
+      "roadKm": 94.7,
+      "roadMinutes": 86,
+      "snappedMetres": 8
+    },
+    "Mondéjar": {
+      "population": 2927,
+      "areaKm2": 48.43,
+      "capital": "Mondéjar",
+      "distanceKm": 50.4,
+      "densityPerKm2": 60.4,
+      "roadKm": 68.1,
+      "roadMinutes": 66,
+      "snappedMetres": 10
+    },
+    "Montarrón": {
+      "population": 32,
+      "areaKm2": 11.17,
+      "capital": "Montarrón",
+      "distanceKm": 59.0,
+      "densityPerKm2": 2.9,
+      "roadKm": 82.3,
+      "roadMinutes": 70,
+      "snappedMetres": 8
+    },
+    "Moratilla de los Meleros": {
+      "population": 98,
+      "areaKm2": 29.15,
+      "capital": "Moratilla de los Meleros",
+      "distanceKm": 58.0,
+      "densityPerKm2": 3.4,
+      "roadKm": 81.5,
+      "roadMinutes": 70,
+      "snappedMetres": 8
+    },
+    "Morenilla": {
+      "population": 51,
+      "areaKm2": 28.37,
+      "capital": "Morenilla",
+      "distanceKm": 164.0,
+      "densityPerKm2": 1.8,
+      "roadKm": 208.2,
+      "roadMinutes": 159,
+      "snappedMetres": 10
+    },
+    "Muduex": {
+      "population": 111,
+      "areaKm2": 22.23,
+      "capital": "Muduex",
+      "distanceKm": 64.3,
+      "densityPerKm2": 5.0,
+      "roadKm": 86.7,
+      "roadMinutes": 66,
+      "snappedMetres": 12
+    },
+    "Negredo": {
+      "population": 13,
+      "areaKm2": 18.34,
+      "capital": "Negredo",
+      "distanceKm": 83.8,
+      "densityPerKm2": 0.7,
+      "roadKm": 113.0,
+      "roadMinutes": 99,
+      "snappedMetres": 7
+    },
+    "Ocentejo": {
+      "population": 14,
+      "areaKm2": 30.95,
+      "capital": "Ocentejo",
+      "distanceKm": 106.6,
+      "densityPerKm2": 0.5,
+      "roadKm": 151.2,
+      "roadMinutes": 128,
+      "snappedMetres": 9
+    },
+    "Olmeda de Cobeta": {
+      "population": 57,
+      "areaKm2": 39.62,
+      "capital": "Olmeda de Cobeta",
+      "distanceKm": 126.5,
+      "densityPerKm2": 1.4,
+      "roadKm": 180.6,
+      "roadMinutes": 138,
+      "snappedMetres": 5
+    },
+    "Orea": {
+      "population": 196,
+      "areaKm2": 71.25,
+      "capital": "Orea",
+      "distanceKm": 160.4,
+      "densityPerKm2": 2.8,
+      "roadKm": 238.1,
+      "roadMinutes": 189,
+      "snappedMetres": 11
+    },
+    "Pálmaces de Jadraque": {
+      "population": 46,
+      "areaKm2": 29.41,
+      "capital": "Pálmaces de Jadraque",
+      "distanceKm": 82.7,
+      "densityPerKm2": 1.6,
+      "roadKm": 117.6,
+      "roadMinutes": 108,
+      "snappedMetres": 11
+    },
+    "Pardos": {
+      "population": 35,
+      "areaKm2": 23.15,
+      "capital": "Pardos",
+      "distanceKm": 150.0,
+      "densityPerKm2": 1.5,
+      "roadKm": 208.0,
+      "roadMinutes": 163,
+      "snappedMetres": 5
+    },
+    "Paredes de Sigüenza": {
+      "population": 22,
+      "areaKm2": 32.95,
+      "capital": "Paredes de Sigüenza",
+      "distanceKm": 107.7,
+      "densityPerKm2": 0.7,
+      "roadKm": 152.6,
+      "roadMinutes": 126,
+      "snappedMetres": 11
+    },
+    "Pareja": {
+      "population": 475,
+      "areaKm2": 91.6,
+      "capital": "Pareja",
+      "distanceKm": 82.6,
+      "densityPerKm2": 5.2,
+      "roadKm": 114.8,
+      "roadMinutes": 97,
+      "snappedMetres": 15
+    },
+    "Pastrana": {
+      "population": 921,
+      "areaKm2": 95.7,
+      "capital": "Pastrana",
+      "distanceKm": 61.1,
+      "densityPerKm2": 9.6,
+      "roadKm": 94.2,
+      "roadMinutes": 84,
+      "snappedMetres": 10
+    },
+    "Peñalén": {
+      "population": 76,
+      "areaKm2": 59.18,
+      "capital": "Peñalén",
+      "distanceKm": 132.0,
+      "densityPerKm2": 1.3,
+      "roadKm": 175.0,
+      "roadMinutes": 153,
+      "snappedMetres": 10
+    },
+    "Peñalver": {
+      "population": 187,
+      "areaKm2": 40.98,
+      "capital": "Peñalver",
+      "distanceKm": 62.4,
+      "densityPerKm2": 4.6,
+      "roadKm": 85.2,
+      "roadMinutes": 71,
+      "snappedMetres": 9
+    },
+    "Peralejos de las Truchas": {
+      "population": 163,
+      "areaKm2": 70.76,
+      "capital": "Peralejos de las Truchas",
+      "distanceKm": 145.1,
+      "densityPerKm2": 2.3,
+      "roadKm": 225.9,
+      "roadMinutes": 184,
+      "snappedMetres": 10
+    },
+    "Peralveche": {
+      "population": 75,
+      "areaKm2": 81.31,
+      "capital": "Peralveche",
+      "distanceKm": 99.5,
+      "densityPerKm2": 0.9,
+      "roadKm": 136.8,
+      "roadMinutes": 119,
+      "snappedMetres": 24
+    },
+    "Pinilla de Jadraque": {
+      "population": 54,
+      "areaKm2": 13.27,
+      "capital": "Pinilla de Jadraque",
+      "distanceKm": 77.9,
+      "densityPerKm2": 4.1,
+      "roadKm": 111.4,
+      "roadMinutes": 103,
+      "snappedMetres": 8
+    },
+    "Pinilla de Molina": {
+      "population": 12,
+      "areaKm2": 23.18,
+      "capital": "Pinilla de Molina",
+      "distanceKm": 148.1,
+      "densityPerKm2": 0.5,
+      "roadKm": 213.7,
+      "roadMinutes": 163,
+      "snappedMetres": 8
+    },
+    "Pioz": {
+      "population": 5351,
+      "areaKm2": 19.54,
+      "capital": "Pioz",
+      "distanceKm": 39.2,
+      "densityPerKm2": 273.8,
+      "roadKm": 50.2,
+      "roadMinutes": 50,
+      "snappedMetres": 12
+    },
+    "Piqueras": {
+      "population": 33,
+      "areaKm2": 32.31,
+      "capital": "Piqueras",
+      "distanceKm": 161.3,
+      "densityPerKm2": 1.0,
+      "roadKm": 237.4,
+      "roadMinutes": 193,
+      "snappedMetres": 10
+    },
+    "Poveda de la Sierra": {
+      "population": 104,
+      "areaKm2": 51.7,
+      "capital": "Poveda de la Sierra",
+      "distanceKm": 135.3,
+      "densityPerKm2": 2.0,
+      "roadKm": 183.8,
+      "roadMinutes": 163,
+      "snappedMetres": 11
+    },
+    "Pozo de Almoguera": {
+      "population": 110,
+      "areaKm2": 16.72,
+      "capital": "Pozo de Almoguera",
+      "distanceKm": 55.4,
+      "densityPerKm2": 6.6,
+      "roadKm": 77.0,
+      "roadMinutes": 75,
+      "snappedMetres": 7
+    },
+    "Pozo de Guadalajara": {
+      "population": 1710,
+      "areaKm2": 11.76,
+      "capital": "Pozo de Guadalajara",
+      "distanceKm": 38.1,
+      "densityPerKm2": 145.4,
+      "roadKm": 46.8,
+      "roadMinutes": 45,
+      "snappedMetres": 10
+    },
+    "Prádena de Atienza": {
+      "population": 52,
+      "areaKm2": 28.86,
+      "capital": "Prádena de Atienza",
+      "distanceKm": 86.8,
+      "densityPerKm2": 1.8,
+      "roadKm": 126.0,
+      "roadMinutes": 121,
+      "snappedMetres": 6
+    },
+    "Prados Redondos": {
+      "population": 50,
+      "areaKm2": 53.43,
+      "capital": "Prados Redondos",
+      "distanceKm": 156.8,
+      "densityPerKm2": 0.9,
+      "roadKm": 203.2,
+      "roadMinutes": 156,
+      "snappedMetres": 8
+    },
+    "Puebla de Beleña": {
+      "population": 57,
+      "areaKm2": 29.21,
+      "capital": "Puebla de Beleña",
+      "distanceKm": 51.2,
+      "densityPerKm2": 2.0,
+      "roadKm": 61.7,
+      "roadMinutes": 66,
+      "snappedMetres": 10
+    },
+    "Puebla de Valles": {
+      "population": 61,
+      "areaKm2": 27.52,
+      "capital": "Puebla de Valles",
+      "distanceKm": 50.2,
+      "densityPerKm2": 2.2,
+      "roadKm": 71.9,
+      "roadMinutes": 77,
+      "snappedMetres": 11
+    },
+    "Quer": {
+      "population": 1049,
+      "areaKm2": 14.32,
+      "capital": "Quer",
+      "distanceKm": 30.2,
+      "densityPerKm2": 73.3,
+      "roadKm": 47.9,
+      "roadMinutes": 42,
+      "snappedMetres": 13
+    },
+    "Rebollosa de Jadraque": {
+      "population": 10,
+      "areaKm2": 7.67,
+      "capital": "Rebollosa de Jadraque",
+      "distanceKm": 89.4,
+      "densityPerKm2": 1.3,
+      "roadKm": 119.9,
+      "roadMinutes": 104,
+      "snappedMetres": 29
+    },
+    "Renera": {
+      "population": 104,
+      "areaKm2": 20.23,
+      "capital": "Renera",
+      "distanceKm": 52.0,
+      "densityPerKm2": 5.1,
+      "roadKm": 81.2,
+      "roadMinutes": 69,
+      "snappedMetres": 8
+    },
+    "Retiendas": {
+      "population": 54,
+      "areaKm2": 20.99,
+      "capital": "Retiendas",
+      "distanceKm": 55.6,
+      "densityPerKm2": 2.6,
+      "roadKm": 75.9,
+      "roadMinutes": 80,
+      "snappedMetres": 9
+    },
+    "Riba de Saelices": {
+      "population": 94,
+      "areaKm2": 66.68,
+      "capital": "Riba de Saelices",
+      "distanceKm": 119.1,
+      "densityPerKm2": 1.4,
+      "roadKm": 153.8,
+      "roadMinutes": 113,
+      "snappedMetres": 9
+    },
+    "Rillo de Gallo": {
+      "population": 43,
+      "areaKm2": 25.9,
+      "capital": "Rillo de Gallo",
+      "distanceKm": 146.8,
+      "densityPerKm2": 1.7,
+      "roadKm": 185.4,
+      "roadMinutes": 137,
+      "snappedMetres": 7
+    },
+    "Riofrío del Llano": {
+      "population": 60,
+      "areaKm2": 42.93,
+      "capital": "Riofrío del Llano",
+      "distanceKm": 94.1,
+      "densityPerKm2": 1.4,
+      "roadKm": 126.4,
+      "roadMinutes": 111,
+      "snappedMetres": 6
+    },
+    "Robledillo de Mohernando": {
+      "population": 187,
+      "areaKm2": 29.65,
+      "capital": "Robledillo de Mohernando",
+      "distanceKm": 47.4,
+      "densityPerKm2": 6.3,
+      "roadKm": 62.6,
+      "roadMinutes": 69,
+      "snappedMetres": 6
+    },
+    "Robledo de Corpes": {
+      "population": 41,
+      "areaKm2": 41.11,
+      "capital": "Robledo de Corpes",
+      "distanceKm": 85.2,
+      "densityPerKm2": 1.0,
+      "roadKm": 117.1,
+      "roadMinutes": 103,
+      "snappedMetres": 6
+    },
+    "Romanillos de Atienza": {
+      "population": 33,
+      "areaKm2": 23.84,
+      "capital": "Romanillos de Atienza",
+      "distanceKm": 101.5,
+      "densityPerKm2": 1.4,
+      "roadKm": 141.8,
+      "roadMinutes": 131,
+      "snappedMetres": 13
+    },
+    "Romanones": {
+      "population": 118,
+      "areaKm2": 28.88,
+      "capital": "Romanones",
+      "distanceKm": 53.7,
+      "densityPerKm2": 4.1,
+      "roadKm": 74.8,
+      "roadMinutes": 63,
+      "snappedMetres": 7
+    },
+    "Rueda de la Sierra": {
+      "population": 37,
+      "areaKm2": 51.01,
+      "capital": "Rueda de la Sierra",
+      "distanceKm": 154.9,
+      "densityPerKm2": 0.7,
+      "roadKm": 200.3,
+      "roadMinutes": 151,
+      "snappedMetres": 8
+    },
+    "Sacecorbo": {
+      "population": 95,
+      "areaKm2": 72.44,
+      "capital": "Sacecorbo",
+      "distanceKm": 106.8,
+      "densityPerKm2": 1.3,
+      "roadKm": 142.3,
+      "roadMinutes": 115,
+      "snappedMetres": 5
+    },
+    "Sacedón": {
+      "population": 1621,
+      "areaKm2": 111.32,
+      "capital": "Sacedón",
+      "distanceKm": 75.9,
+      "densityPerKm2": 14.6,
+      "roadKm": 102.5,
+      "roadMinutes": 86,
+      "snappedMetres": 12
+    },
+    "Saelices de la Sal": {
+      "population": 48,
+      "areaKm2": 19.37,
+      "capital": "Saelices de la Sal",
+      "distanceKm": 116.8,
+      "densityPerKm2": 2.5,
+      "roadKm": 152.9,
+      "roadMinutes": 112,
+      "snappedMetres": 9
+    },
+    "Salmerón": {
+      "population": 148,
+      "areaKm2": 36.39,
+      "capital": "Salmerón",
+      "distanceKm": 95.7,
+      "densityPerKm2": 4.1,
+      "roadKm": 128.9,
+      "roadMinutes": 109,
+      "snappedMetres": 9
+    },
+    "San Andrés del Congosto": {
+      "population": 69,
+      "areaKm2": 15.27,
+      "capital": "San Andrés del Congosto",
+      "distanceKm": 71.2,
+      "densityPerKm2": 4.5,
+      "roadKm": 98.7,
+      "roadMinutes": 89,
+      "snappedMetres": 8
+    },
+    "San Andrés del Rey": {
+      "population": 37,
+      "areaKm2": 14.71,
+      "capital": "San Andrés del Rey",
+      "distanceKm": 68.8,
+      "densityPerKm2": 2.5,
+      "roadKm": 96.5,
+      "roadMinutes": 87,
+      "snappedMetres": 7
+    },
+    "Santiuste": {
+      "population": 17,
+      "areaKm2": 10.53,
+      "capital": "Santiuste",
+      "distanceKm": 91.0,
+      "densityPerKm2": 1.6,
+      "roadKm": 128.1,
+      "roadMinutes": 104,
+      "snappedMetres": 8
+    },
+    "Saúca": {
+      "population": 48,
+      "areaKm2": 48.96,
+      "capital": "Saúca",
+      "distanceKm": 106.8,
+      "densityPerKm2": 1.0,
+      "roadKm": 124.8,
+      "roadMinutes": 86,
+      "snappedMetres": 15
+    },
+    "Sayatón": {
+      "population": 72,
+      "areaKm2": 45.38,
+      "capital": "Sayatón",
+      "distanceKm": 68.2,
+      "densityPerKm2": 1.6,
+      "roadKm": 97.4,
+      "roadMinutes": 95,
+      "snappedMetres": 8
+    },
+    "Selas": {
+      "population": 35,
+      "areaKm2": 44.82,
+      "capital": "Selas",
+      "distanceKm": 135.9,
+      "densityPerKm2": 0.8,
+      "roadKm": 168.6,
+      "roadMinutes": 123,
+      "snappedMetres": 10
+    },
+    "Semillas": {
+      "population": 28,
+      "areaKm2": 49.91,
+      "capital": "Semillas",
+      "distanceKm": 71.1,
+      "densityPerKm2": 0.6,
+      "roadKm": 108.7,
+      "roadMinutes": 95,
+      "snappedMetres": 14
+    },
+    "Setiles": {
+      "population": 84,
+      "areaKm2": 56.77,
+      "capital": "Setiles",
+      "distanceKm": 170.8,
+      "densityPerKm2": 1.5,
+      "roadKm": 219.5,
+      "roadMinutes": 169,
+      "snappedMetres": 11
+    },
+    "Sienes": {
+      "population": 44,
+      "areaKm2": 29.5,
+      "capital": "Sienes",
+      "distanceKm": 109.4,
+      "densityPerKm2": 1.5,
+      "roadKm": 147.1,
+      "roadMinutes": 118,
+      "snappedMetres": 7
+    },
+    "Sigüenza": {
+      "population": 4778,
+      "areaKm2": 386.87,
+      "capital": "Sigüenza",
+      "distanceKm": 101.2,
+      "densityPerKm2": 12.4,
+      "roadKm": 125.8,
+      "roadMinutes": 94,
+      "snappedMetres": 26
+    },
+    "Solanillos del Extremo": {
+      "population": 78,
+      "areaKm2": 34.83,
+      "capital": "Solanillos del Extremo",
+      "distanceKm": 81.5,
+      "densityPerKm2": 2.2,
+      "roadKm": 108.6,
+      "roadMinutes": 95,
+      "snappedMetres": 7
+    },
+    "Somolinos": {
+      "population": 26,
+      "areaKm2": 14.78,
+      "capital": "Somolinos",
+      "distanceKm": 91.1,
+      "densityPerKm2": 1.8,
+      "roadKm": 150.8,
+      "roadMinutes": 125,
+      "snappedMetres": 11
+    },
+    "Sotodosos": {
+      "population": 32,
+      "areaKm2": 28.95,
+      "capital": "Sotodosos",
+      "distanceKm": 112.0,
+      "densityPerKm2": 1.1,
+      "roadKm": 147.1,
+      "roadMinutes": 107,
+      "snappedMetres": 6
+    },
+    "Tamajón": {
+      "population": 155,
+      "areaKm2": 116.28,
+      "capital": "Tamajón",
+      "distanceKm": 59.6,
+      "densityPerKm2": 1.3,
+      "roadKm": 77.9,
+      "roadMinutes": 82,
+      "snappedMetres": 11
+    },
+    "Taragudo": {
+      "population": 47,
+      "areaKm2": 6.42,
+      "capital": "Taragudo",
+      "distanceKm": 55.4,
+      "densityPerKm2": 7.3,
+      "roadKm": 79.0,
+      "roadMinutes": 66,
+      "snappedMetres": 10
+    },
+    "Taravilla": {
+      "population": 41,
+      "areaKm2": 60.68,
+      "capital": "Taravilla",
+      "distanceKm": 141.0,
+      "densityPerKm2": 0.7,
+      "roadKm": 212.0,
+      "roadMinutes": 162,
+      "snappedMetres": 10
+    },
+    "Tartanedo": {
+      "population": 157,
+      "areaKm2": 148.18,
+      "capital": "Tartanedo",
+      "distanceKm": 151.7,
+      "densityPerKm2": 1.1,
+      "roadKm": 192.8,
+      "roadMinutes": 152,
+      "snappedMetres": 13
+    },
+    "Tendilla": {
+      "population": 342,
+      "areaKm2": 22.84,
+      "capital": "Tendilla",
+      "distanceKm": 56.4,
+      "densityPerKm2": 15.0,
+      "roadKm": 75.9,
+      "roadMinutes": 61,
+      "snappedMetres": 19
+    },
+    "Terzaga": {
+      "population": 20,
+      "areaKm2": 33.81,
+      "capital": "Terzaga",
+      "distanceKm": 146.3,
+      "densityPerKm2": 0.6,
+      "roadKm": 211.0,
+      "roadMinutes": 161,
+      "snappedMetres": 12
+    },
+    "Tierzo": {
+      "population": 34,
+      "areaKm2": 40.06,
+      "capital": "Tierzo",
+      "distanceKm": 144.8,
+      "densityPerKm2": 0.8,
+      "roadKm": 203.6,
+      "roadMinutes": 154,
+      "snappedMetres": 4
+    },
+    "Tordellego": {
+      "population": 40,
+      "areaKm2": 33.47,
+      "capital": "Tordellego",
+      "distanceKm": 166.2,
+      "densityPerKm2": 1.2,
+      "roadKm": 224.2,
+      "roadMinutes": 175,
+      "snappedMetres": 17
+    },
+    "Tordelrábano": {
+      "population": 11,
+      "areaKm2": 11.62,
+      "capital": "Tordelrábano",
+      "distanceKm": 104.4,
+      "densityPerKm2": 0.9,
+      "roadKm": 141.1,
+      "roadMinutes": 124,
+      "snappedMetres": 16
+    },
+    "Tordesilos": {
+      "population": 90,
+      "areaKm2": 46.49,
+      "capital": "Tordesilos",
+      "distanceKm": 172.1,
+      "densityPerKm2": 1.9,
+      "roadKm": 227.9,
+      "roadMinutes": 176,
+      "snappedMetres": 15
+    },
+    "Torija": {
+      "population": 1757,
+      "areaKm2": 35.07,
+      "capital": "Torija",
+      "distanceKm": 54.8,
+      "densityPerKm2": 50.1,
+      "roadKm": 71.4,
+      "roadMinutes": 52,
+      "snappedMetres": 16
+    },
+    "Torre del Burgo": {
+      "population": 544,
+      "areaKm2": 4.91,
+      "capital": "Torre del Burgo",
+      "distanceKm": 53.6,
+      "densityPerKm2": 110.8,
+      "roadKm": 75.1,
+      "roadMinutes": 60,
+      "snappedMetres": 11
+    },
+    "Torrecuadrada de Molina": {
+      "population": 22,
+      "areaKm2": 35.8,
+      "capital": "Torrecuadrada de Molina",
+      "distanceKm": 155.2,
+      "densityPerKm2": 0.6,
+      "roadKm": 207.6,
+      "roadMinutes": 162,
+      "snappedMetres": 10
+    },
+    "Torrecuadradilla": {
+      "population": 28,
+      "areaKm2": 32.88,
+      "capital": "Torrecuadradilla",
+      "distanceKm": 98.3,
+      "densityPerKm2": 0.9,
+      "roadKm": 140.7,
+      "roadMinutes": 114,
+      "snappedMetres": 9
+    },
+    "Torrejón del Rey": {
+      "population": 6310,
+      "areaKm2": 25.52,
+      "capital": "Torrejón del Rey",
+      "distanceKm": 26.7,
+      "densityPerKm2": 247.3,
+      "roadKm": 52.6,
+      "roadMinutes": 43,
+      "snappedMetres": 11
+    },
+    "Torremocha de Jadraque": {
+      "population": 23,
+      "areaKm2": 11.17,
+      "capital": "Torremocha de Jadraque",
+      "distanceKm": 80.6,
+      "densityPerKm2": 2.1,
+      "roadKm": 112.7,
+      "roadMinutes": 100,
+      "snappedMetres": 8
+    },
+    "Torremocha del Campo": {
+      "population": 184,
+      "areaKm2": 141.25,
+      "capital": "Torremocha del Campo",
+      "distanceKm": 97.5,
+      "densityPerKm2": 1.3,
+      "roadKm": 114.9,
+      "roadMinutes": 79,
+      "snappedMetres": 6
+    },
+    "Torremocha del Pinar": {
+      "population": 35,
+      "areaKm2": 50.47,
+      "capital": "Torremocha del Pinar",
+      "distanceKm": 138.6,
+      "densityPerKm2": 0.7,
+      "roadKm": 178.3,
+      "roadMinutes": 134,
+      "snappedMetres": 8
+    },
+    "Torremochuela": {
+      "population": 8,
+      "areaKm2": 17.82,
+      "capital": "Torremochuela",
+      "distanceKm": 152.5,
+      "densityPerKm2": 0.4,
+      "roadKm": 208.2,
+      "roadMinutes": 164,
+      "snappedMetres": 7
+    },
+    "Torrubia": {
+      "population": 26,
+      "areaKm2": 28.18,
+      "capital": "Torrubia",
+      "distanceKm": 152.6,
+      "densityPerKm2": 0.9,
+      "roadKm": 197.0,
+      "roadMinutes": 158,
+      "snappedMetres": 13
+    },
+    "Tórtola de Henares": {
+      "population": 1382,
+      "areaKm2": 26.77,
+      "capital": "Tórtola de Henares",
+      "distanceKm": 45.8,
+      "densityPerKm2": 51.6,
+      "roadKm": 63.8,
+      "roadMinutes": 48,
+      "snappedMetres": 15
+    },
+    "Tortuera": {
+      "population": 158,
+      "areaKm2": 82.21,
+      "capital": "Tortuera",
+      "distanceKm": 161.0,
+      "densityPerKm2": 1.9,
+      "roadKm": 208.4,
+      "roadMinutes": 159,
+      "snappedMetres": 11
+    },
+    "Tortuero": {
+      "population": 21,
+      "areaKm2": 46.86,
+      "capital": "Tortuero",
+      "distanceKm": 48.9,
+      "densityPerKm2": 0.4,
+      "roadKm": 70.1,
+      "roadMinutes": 66,
+      "snappedMetres": 7
+    },
+    "Traíd": {
+      "population": 19,
+      "areaKm2": 48.59,
+      "capital": "Traíd",
+      "distanceKm": 154.0,
+      "densityPerKm2": 0.4,
+      "roadKm": 223.3,
+      "roadMinutes": 175,
+      "snappedMetres": 6
+    },
+    "Trijueque": {
+      "population": 1640,
+      "areaKm2": 35.63,
+      "capital": "Trijueque",
+      "distanceKm": 59.0,
+      "densityPerKm2": 46.0,
+      "roadKm": 76.2,
+      "roadMinutes": 55,
+      "snappedMetres": 14
+    },
+    "Trillo": {
+      "population": 1401,
+      "areaKm2": 161.59,
+      "capital": "Trillo",
+      "distanceKm": 88.9,
+      "densityPerKm2": 8.7,
+      "roadKm": 131.6,
+      "roadMinutes": 101,
+      "snappedMetres": 9
+    },
+    "Uceda": {
+      "population": 3302,
+      "areaKm2": 46.77,
+      "capital": "Uceda",
+      "distanceKm": 35.5,
+      "densityPerKm2": 70.6,
+      "roadKm": 52.5,
+      "roadMinutes": 46,
+      "snappedMetres": 9
+    },
+    "Ujados": {
+      "population": 28,
+      "areaKm2": 11.84,
+      "capital": "Ujados",
+      "distanceKm": 92.6,
+      "densityPerKm2": 2.4,
+      "roadKm": 142.8,
+      "roadMinutes": 127,
+      "snappedMetres": 7
+    },
+    "Utande": {
+      "population": 31,
+      "areaKm2": 19.04,
+      "capital": "Utande",
+      "distanceKm": 67.7,
+      "densityPerKm2": 1.6,
+      "roadKm": 87.6,
+      "roadMinutes": 67,
+      "snappedMetres": 12
+    },
+    "Valdarachas": {
+      "population": 55,
+      "areaKm2": 9.69,
+      "capital": "Valdarachas",
+      "distanceKm": 42.4,
+      "densityPerKm2": 5.7,
+      "roadKm": 54.1,
+      "roadMinutes": 57,
+      "snappedMetres": 12
+    },
+    "Valdearenas": {
+      "population": 90,
+      "areaKm2": 15.44,
+      "capital": "Valdearenas",
+      "distanceKm": 61.0,
+      "densityPerKm2": 5.8,
+      "roadKm": 83.5,
+      "roadMinutes": 70,
+      "snappedMetres": 10
+    },
+    "Valdeavellano": {
+      "population": 97,
+      "areaKm2": 24.02,
+      "capital": "Valdeavellano",
+      "distanceKm": 57.0,
+      "densityPerKm2": 4.0,
+      "roadKm": 76.0,
+      "roadMinutes": 74,
+      "snappedMetres": 13
+    },
+    "Valdeaveruelo": {
+      "population": 1286,
+      "areaKm2": 17.25,
+      "capital": "Valdeaveruelo",
+      "distanceKm": 27.9,
+      "densityPerKm2": 74.6,
+      "roadKm": 50.9,
+      "roadMinutes": 41,
+      "snappedMetres": 11
+    },
+    "Valdeconcha": {
+      "population": 45,
+      "areaKm2": 23.47,
+      "capital": "Valdeconcha",
+      "distanceKm": 64.2,
+      "densityPerKm2": 1.9,
+      "roadKm": 99.2,
+      "roadMinutes": 84,
+      "snappedMetres": 8
+    },
+    "Valdegrudas": {
+      "population": 52,
+      "areaKm2": 13.92,
+      "capital": "Valdegrudas",
+      "distanceKm": 54.8,
+      "densityPerKm2": 3.7,
+      "roadKm": 75.9,
+      "roadMinutes": 59,
+      "snappedMetres": 14
+    },
+    "Valdelcubo": {
+      "population": 41,
+      "areaKm2": 13.83,
+      "capital": "Valdelcubo",
+      "distanceKm": 110.0,
+      "densityPerKm2": 3.0,
+      "roadKm": 148.0,
+      "roadMinutes": 119,
+      "snappedMetres": 14
+    },
+    "Valdenuño Fernández": {
+      "population": 335,
+      "areaKm2": 24.86,
+      "capital": "Valdenuño Fernández",
+      "distanceKm": 31.6,
+      "densityPerKm2": 13.5,
+      "roadKm": 38.9,
+      "roadMinutes": 48,
+      "snappedMetres": 11
+    },
+    "Valdepeñas de la Sierra": {
+      "population": 148,
+      "areaKm2": 70.05,
+      "capital": "Valdepeñas de la Sierra",
+      "distanceKm": 44.9,
+      "densityPerKm2": 2.1,
+      "roadKm": 66.3,
+      "roadMinutes": 60,
+      "snappedMetres": 7
+    },
+    "Valderrebollo": {
+      "population": 25,
+      "areaKm2": 14.61,
+      "capital": "Valderrebollo",
+      "distanceKm": 81.1,
+      "densityPerKm2": 1.7,
+      "roadKm": 115.6,
+      "roadMinutes": 89,
+      "snappedMetres": 8
+    },
+    "Valdesotos": {
+      "population": 31,
+      "areaKm2": 27.3,
+      "capital": "Valdesotos",
+      "distanceKm": 52.0,
+      "densityPerKm2": 1.1,
+      "roadKm": 77.8,
+      "roadMinutes": 87,
+      "snappedMetres": 103
+    },
+    "Valfermoso de Tajuña": {
+      "population": 75,
+      "areaKm2": 29.45,
+      "capital": "Valfermoso de Tajuña",
+      "distanceKm": 57.3,
+      "densityPerKm2": 2.5,
+      "roadKm": 84.4,
+      "roadMinutes": 74,
+      "snappedMetres": 4
+    },
+    "Valhermoso": {
+      "population": 19,
+      "areaKm2": 29.09,
+      "capital": "Valhermoso",
+      "distanceKm": 142.9,
+      "densityPerKm2": 0.7,
+      "roadKm": 203.2,
+      "roadMinutes": 156,
+      "snappedMetres": 6
+    },
+    "Valtablado del Río": {
+      "population": 8,
+      "areaKm2": 25.21,
+      "capital": "Valtablado del Río",
+      "distanceKm": 105.0,
+      "densityPerKm2": 0.3,
+      "roadKm": 159.1,
+      "roadMinutes": 139,
+      "snappedMetres": 13
+    },
+    "Valverde de los Arroyos": {
+      "population": 91,
+      "areaKm2": 45.21,
+      "capital": "Valverde de los Arroyos",
+      "distanceKm": 72.6,
+      "densityPerKm2": 2.0,
+      "roadKm": 102.6,
+      "roadMinutes": 122,
+      "snappedMetres": 13
+    },
+    "Viana de Jadraque": {
+      "population": 41,
+      "areaKm2": 24.43,
+      "capital": "Viana de Jadraque",
+      "distanceKm": 89.6,
+      "densityPerKm2": 1.7,
+      "roadKm": 120.2,
+      "roadMinutes": 93,
+      "snappedMetres": 10
+    },
+    "Villanueva de Alcorón": {
+      "population": 153,
+      "areaKm2": 99.17,
+      "capital": "Villanueva de Alcorón",
+      "distanceKm": 116.9,
+      "densityPerKm2": 1.5,
+      "roadKm": 156.6,
+      "roadMinutes": 136,
+      "snappedMetres": 13
+    },
+    "Villanueva de Argecilla": {
+      "population": 32,
+      "areaKm2": 5.28,
+      "capital": "Villanueva de Argecilla",
+      "distanceKm": 71.8,
+      "densityPerKm2": 6.1,
+      "roadKm": 94.7,
+      "roadMinutes": 79,
+      "snappedMetres": 10
+    },
+    "Villanueva de la Torre": {
+      "population": 6696,
+      "areaKm2": 11.21,
+      "capital": "Villanueva de la Torre",
+      "distanceKm": 27.7,
+      "densityPerKm2": 597.3,
+      "roadKm": 42.0,
+      "roadMinutes": 43,
+      "snappedMetres": 31
+    },
+    "Villares de Jadraque": {
+      "population": 47,
+      "areaKm2": 17.2,
+      "capital": "Villares de Jadraque",
+      "distanceKm": 79.6,
+      "densityPerKm2": 2.7,
+      "roadKm": 117.8,
+      "roadMinutes": 112,
+      "snappedMetres": 8
+    },
+    "Villaseca de Henares": {
+      "population": 29,
+      "areaKm2": 17.19,
+      "capital": "Villaseca de Henares",
+      "distanceKm": 83.5,
+      "densityPerKm2": 1.7,
+      "roadKm": 113.9,
+      "roadMinutes": 85,
+      "snappedMetres": 9
+    },
+    "Villaseca de Uceda": {
+      "population": 57,
+      "areaKm2": 13.28,
+      "capital": "Villaseca de Uceda",
+      "distanceKm": 38.2,
+      "densityPerKm2": 4.3,
+      "roadKm": 50.4,
+      "roadMinutes": 58,
+      "snappedMetres": 11
+    },
+    "Villel de Mesa": {
+      "population": 167,
+      "areaKm2": 37.1,
+      "capital": "Villel de Mesa",
+      "distanceKm": 152.0,
+      "densityPerKm2": 4.5,
+      "roadKm": 178.7,
+      "roadMinutes": 147,
+      "snappedMetres": 6
+    },
+    "Viñuelas": {
+      "population": 183,
+      "areaKm2": 15.46,
+      "capital": "Viñuelas",
+      "distanceKm": 36.4,
+      "densityPerKm2": 11.8,
+      "roadKm": 49.7,
+      "roadMinutes": 56,
+      "snappedMetres": 6
+    },
+    "Yebes": {
+      "population": 5400,
+      "areaKm2": 17.49,
+      "capital": "Yebes",
+      "distanceKm": 43.6,
+      "densityPerKm2": 308.7,
+      "roadKm": 67.2,
+      "roadMinutes": 59,
+      "snappedMetres": 14
+    },
+    "Yebra": {
+      "population": 508,
+      "areaKm2": 56.49,
+      "capital": "Yebra",
+      "distanceKm": 59.8,
+      "densityPerKm2": 9.0,
+      "roadKm": 81.2,
+      "roadMinutes": 77,
+      "snappedMetres": 20
+    },
+    "Yélamos de Abajo": {
+      "population": 58,
+      "areaKm2": 12.46,
+      "capital": "Yélamos de Abajo",
+      "distanceKm": 65.7,
+      "densityPerKm2": 4.7,
+      "roadKm": 89.4,
+      "roadMinutes": 86,
+      "snappedMetres": 6
+    },
+    "Yélamos de Arriba": {
+      "population": 90,
+      "areaKm2": 18.32,
+      "capital": "Yélamos de Arriba",
+      "distanceKm": 66.9,
+      "densityPerKm2": 4.9,
+      "roadKm": 90.8,
+      "roadMinutes": 87,
+      "snappedMetres": 7
+    },
+    "Yunquera de Henares": {
+      "population": 4553,
+      "areaKm2": 31.06,
+      "capital": "Yunquera de Henares",
+      "distanceKm": 45.0,
+      "densityPerKm2": 146.6,
+      "roadKm": 62.7,
+      "roadMinutes": 52,
+      "snappedMetres": 16
+    },
+    "Zaorejas": {
+      "population": 116,
+      "areaKm2": 189.14,
+      "capital": "Zaorejas",
+      "distanceKm": 122.5,
+      "densityPerKm2": 0.6,
+      "roadKm": 167.8,
+      "roadMinutes": 147,
+      "snappedMetres": 5
+    },
+    "Zarzuela de Jadraque": {
+      "population": 52,
+      "areaKm2": 32.04,
+      "capital": "Zarzuela de Jadraque",
+      "distanceKm": 75.9,
+      "densityPerKm2": 1.6,
+      "roadKm": 108.9,
+      "roadMinutes": 101,
+      "snappedMetres": 14
+    },
+    "Zorita de los Canes": {
+      "population": 66,
+      "areaKm2": 20.23,
+      "capital": "Zorita de los Canes",
+      "distanceKm": 66.9,
+      "densityPerKm2": 3.3,
+      "roadKm": 92.2,
+      "roadMinutes": 91,
+      "snappedMetres": 2
+    }
+  },
+  "madrid": {
+    "Ajalvir": {
+      "population": 4946,
+      "areaKm2": 19.62,
+      "capital": "Ajalvir",
+      "distanceKm": 12.4,
+      "densityPerKm2": 252.1,
+      "roadKm": 18.3,
+      "roadMinutes": 20,
+      "snappedMetres": 6
+    },
+    "Alameda del Valle": {
+      "population": 256,
+      "areaKm2": 25.01,
+      "capital": "Alameda del Valle",
+      "distanceKm": 45.1,
+      "densityPerKm2": 10.2,
+      "roadKm": 77.0,
+      "roadMinutes": 64,
+      "snappedMetres": 10
+    },
+    "Alcalá de Henares": {
+      "population": 199804,
+      "areaKm2": 87.72,
+      "capital": "Alcalá de Henares",
+      "distanceKm": 23.3,
+      "densityPerKm2": 2277.7,
+      "roadKm": 30.8,
+      "roadMinutes": 34,
+      "snappedMetres": 119
+    },
+    "Alcobendas": {
+      "population": 121446,
+      "areaKm2": 44.98,
+      "capital": "Alcobendas",
+      "distanceKm": 1.3,
+      "densityPerKm2": 2700.0,
+      "roadKm": 1.8,
+      "roadMinutes": 4,
+      "snappedMetres": 30
+    },
+    "Alcorcón": {
+      "population": 174740,
+      "areaKm2": 33.73,
+      "capital": "Alcorcón",
+      "distanceKm": 27.9,
+      "densityPerKm2": 5180.6,
+      "roadKm": 38.1,
+      "roadMinutes": 35,
+      "snappedMetres": 16
+    },
+    "Aldea del Fresno": {
+      "population": 3422,
+      "areaKm2": 51.78,
+      "capital": "Aldea del Fresno",
+      "distanceKm": 54.8,
+      "densityPerKm2": 66.1,
+      "roadKm": 73.9,
+      "roadMinutes": 62,
+      "snappedMetres": 30
+    },
+    "Algete": {
+      "population": 21134,
+      "areaKm2": 37.88,
+      "capital": "Algete",
+      "distanceKm": 12.1,
+      "densityPerKm2": 557.9,
+      "roadKm": 13.9,
+      "roadMinutes": 17,
+      "snappedMetres": 9
+    },
+    "Alpedrete": {
+      "population": 15655,
+      "areaKm2": 12.64,
+      "capital": "Alpedrete",
+      "distanceKm": 35.7,
+      "densityPerKm2": 1238.5,
+      "roadKm": 52.3,
+      "roadMinutes": 45,
+      "snappedMetres": 13
+    },
+    "Ambite": {
+      "population": 701,
+      "areaKm2": 26,
+      "capital": "Ambite",
+      "distanceKm": 44.8,
+      "densityPerKm2": 27.0,
+      "roadKm": 59.3,
+      "roadMinutes": 56,
+      "snappedMetres": 5
+    },
+    "Anchuelo": {
+      "population": 1393,
+      "areaKm2": 21.55,
+      "capital": "Anchuelo",
+      "distanceKm": 31.6,
+      "densityPerKm2": 64.6,
+      "roadKm": 41.8,
+      "roadMinutes": 40,
+      "snappedMetres": 9
+    },
+    "Aranjuez": {
+      "population": 62508,
+      "areaKm2": 201.11,
+      "capital": "Aranjuez",
+      "distanceKm": 57.3,
+      "densityPerKm2": 310.8,
+      "roadKm": 64.8,
+      "roadMinutes": 57,
+      "snappedMetres": 29
+    },
+    "Arganda del Rey": {
+      "population": 59209,
+      "areaKm2": 79.65,
+      "capital": "Arganda del Rey",
+      "distanceKm": 31.8,
+      "densityPerKm2": 743.4,
+      "roadKm": 42.4,
+      "roadMinutes": 39,
+      "snappedMetres": 14
+    },
+    "Arroyomolinos": {
+      "population": 37299,
+      "areaKm2": 20.66,
+      "capital": "Arroyomolinos",
+      "distanceKm": 39.8,
+      "densityPerKm2": 1805.4,
+      "roadKm": 50.3,
+      "roadMinutes": 45,
+      "snappedMetres": 49
+    },
+    "Batres": {
+      "population": 1957,
+      "areaKm2": 21.37,
+      "capital": "Batres",
+      "distanceKm": 45.1,
+      "densityPerKm2": 91.6,
+      "roadKm": 56.2,
+      "roadMinutes": 49,
+      "snappedMetres": 17
+    },
+    "Becerril de la Sierra": {
+      "population": 6553,
+      "areaKm2": 30.35,
+      "capital": "Becerril de la Sierra",
+      "distanceKm": 35.9,
+      "densityPerKm2": 215.9,
+      "roadKm": 45.3,
+      "roadMinutes": 48,
+      "snappedMetres": 18
+    },
+    "Belmonte de Tajo": {
+      "population": 1919,
+      "areaKm2": 23.71,
+      "capital": "Belmonte de Tajo",
+      "distanceKm": 52.0,
+      "densityPerKm2": 80.9,
+      "roadKm": 72.4,
+      "roadMinutes": 58,
+      "snappedMetres": 8
+    },
+    "Berzosa del Lozoya": {
+      "population": 234,
+      "areaKm2": 14.32,
+      "capital": "Berzosa del Lozoya",
+      "distanceKm": 48.4,
+      "densityPerKm2": 16.3,
+      "roadKm": 71.2,
+      "roadMinutes": 66,
+      "snappedMetres": 11
+    },
+    "Boadilla del Monte": {
+      "population": 65528,
+      "areaKm2": 47.2,
+      "capital": "Boadilla del Monte",
+      "distanceKm": 26.4,
+      "densityPerKm2": 1388.3,
+      "roadKm": 31.7,
+      "roadMinutes": 31,
+      "snappedMetres": 24
+    },
+    "Braojos": {
+      "population": 219,
+      "areaKm2": 24.93,
+      "capital": "Braojos",
+      "distanceKm": 54.7,
+      "densityPerKm2": 8.8,
+      "roadKm": 68.0,
+      "roadMinutes": 51,
+      "snappedMetres": 7
+    },
+    "Brea de Tajo": {
+      "population": 567,
+      "areaKm2": 44.33,
+      "capital": "Brea de Tajo",
+      "distanceKm": 56.2,
+      "densityPerKm2": 12.8,
+      "roadKm": 80.3,
+      "roadMinutes": 67,
+      "snappedMetres": 13
+    },
+    "Brunete": {
+      "population": 11263,
+      "areaKm2": 48.94,
+      "capital": "Brunete",
+      "distanceKm": 35.2,
+      "densityPerKm2": 230.1,
+      "roadKm": 42.2,
+      "roadMinutes": 42,
+      "snappedMetres": 11
+    },
+    "Buitrago del Lozoya": {
+      "population": 1970,
+      "areaKm2": 26.5,
+      "capital": "Buitrago del Lozoya",
+      "distanceKm": 49.6,
+      "densityPerKm2": 74.3,
+      "roadKm": 60.8,
+      "roadMinutes": 45,
+      "snappedMetres": 14
+    },
+    "Bustarviejo": {
+      "population": 2833,
+      "areaKm2": 57.32,
+      "capital": "Bustarviejo",
+      "distanceKm": 35.3,
+      "densityPerKm2": 49.4,
+      "roadKm": 54.5,
+      "roadMinutes": 44,
+      "snappedMetres": 14
+    },
+    "Cabanillas de la Sierra": {
+      "population": 949,
+      "areaKm2": 14.07,
+      "capital": "Cabanillas de la Sierra",
+      "distanceKm": 30.2,
+      "densityPerKm2": 67.4,
+      "roadKm": 40.6,
+      "roadMinutes": 31,
+      "snappedMetres": 11
+    },
+    "Cadalso de los Vidrios": {
+      "population": 3274,
+      "areaKm2": 47.64,
+      "capital": "Cadalso de los Vidrios",
+      "distanceKm": 74.2,
+      "densityPerKm2": 68.7,
+      "roadKm": 99.3,
+      "roadMinutes": 88,
+      "snappedMetres": 10
+    },
+    "Camarma de Esteruelas": {
+      "population": 8107,
+      "areaKm2": 35.43,
+      "capital": "Camarma de Esteruelas",
+      "distanceKm": 20.9,
+      "densityPerKm2": 228.8,
+      "roadKm": 35.0,
+      "roadMinutes": 36,
+      "snappedMetres": 20
+    },
+    "Campo Real": {
+      "population": 6766,
+      "areaKm2": 61.75,
+      "capital": "Campo Real",
+      "distanceKm": 31.2,
+      "densityPerKm2": 109.6,
+      "roadKm": 47.2,
+      "roadMinutes": 41,
+      "snappedMetres": 11
+    },
+    "Canencia": {
+      "population": 468,
+      "areaKm2": 52.7,
+      "capital": "Canencia",
+      "distanceKm": 41.4,
+      "densityPerKm2": 8.9,
+      "roadKm": 66.9,
+      "roadMinutes": 54,
+      "snappedMetres": 10
+    },
+    "Carabaña": {
+      "population": 2375,
+      "areaKm2": 47.58,
+      "capital": "Carabaña",
+      "distanceKm": 46.1,
+      "densityPerKm2": 49.9,
+      "roadKm": 64.6,
+      "roadMinutes": 56,
+      "snappedMetres": 6
+    },
+    "Casarrubuelos": {
+      "population": 4225,
+      "areaKm2": 5.32,
+      "capital": "Casarrubuelos",
+      "distanceKm": 45.4,
+      "densityPerKm2": 794.2,
+      "roadKm": 54.1,
+      "roadMinutes": 48,
+      "snappedMetres": 9
+    },
+    "Cenicientos": {
+      "population": 2141,
+      "areaKm2": 67.49,
+      "capital": "Cenicientos",
+      "distanceKm": 77.9,
+      "densityPerKm2": 31.7,
+      "roadKm": 104.8,
+      "roadMinutes": 96,
+      "snappedMetres": 7
+    },
+    "Cercedilla": {
+      "population": 7646,
+      "areaKm2": 35.78,
+      "capital": "Cercedilla",
+      "distanceKm": 42.1,
+      "densityPerKm2": 213.7,
+      "roadKm": 52.9,
+      "roadMinutes": 54,
+      "snappedMetres": 21
+    },
+    "Cervera de Buitrago": {
+      "population": 161,
+      "areaKm2": 12.02,
+      "capital": "Cervera de Buitrago",
+      "distanceKm": 42.5,
+      "densityPerKm2": 13.4,
+      "roadKm": 64.0,
+      "roadMinutes": 58,
+      "snappedMetres": 9
+    },
+    "Chapinería": {
+      "population": 2634,
+      "areaKm2": 25.4,
+      "capital": "Chapinería",
+      "distanceKm": 52.8,
+      "densityPerKm2": 103.7,
+      "roadKm": 68.1,
+      "roadMinutes": 56,
+      "snappedMetres": 14
+    },
+    "Chinchón": {
+      "population": 5820,
+      "areaKm2": 115.91,
+      "capital": "Chinchón",
+      "distanceKm": 48.5,
+      "densityPerKm2": 50.2,
+      "roadKm": 60.2,
+      "roadMinutes": 57,
+      "snappedMetres": 15
+    },
+    "Ciempozuelos": {
+      "population": 26046,
+      "areaKm2": 49.64,
+      "capital": "Ciempozuelos",
+      "distanceKm": 43.2,
+      "densityPerKm2": 524.7,
+      "roadKm": 52.4,
+      "roadMinutes": 49,
+      "snappedMetres": 13
+    },
+    "Cobeña": {
+      "population": 7742,
+      "areaKm2": 20.84,
+      "capital": "Cobeña",
+      "distanceKm": 10.5,
+      "densityPerKm2": 371.5,
+      "roadKm": 14.5,
+      "roadMinutes": 17,
+      "snappedMetres": 9
+    },
+    "Collado Mediano": {
+      "population": 7564,
+      "areaKm2": 22.57,
+      "capital": "Collado Mediano",
+      "distanceKm": 37.3,
+      "densityPerKm2": 335.1,
+      "roadKm": 55.8,
+      "roadMinutes": 49,
+      "snappedMetres": 10
+    },
+    "Collado Villalba": {
+      "population": 67323,
+      "areaKm2": 26.52,
+      "capital": "Collado Villalba",
+      "distanceKm": 32.7,
+      "densityPerKm2": 2538.6,
+      "roadKm": 51.3,
+      "roadMinutes": 44,
+      "snappedMetres": 42
+    },
+    "Colmenar de Oreja": {
+      "population": 8982,
+      "areaKm2": 114.32,
+      "capital": "Colmenar de Oreja",
+      "distanceKm": 52.9,
+      "densityPerKm2": 78.6,
+      "roadKm": 71.9,
+      "roadMinutes": 59,
+      "snappedMetres": 15
+    },
+    "Colmenar del Arroyo": {
+      "population": 2013,
+      "areaKm2": 50.57,
+      "capital": "Colmenar del Arroyo",
+      "distanceKm": 50.5,
+      "densityPerKm2": 39.8,
+      "roadKm": 71.8,
+      "roadMinutes": 59,
+      "snappedMetres": 41
+    },
+    "Colmenar Viejo": {
+      "population": 56878,
+      "areaKm2": 182.56,
+      "capital": "Colmenar Viejo",
+      "distanceKm": 17.1,
+      "densityPerKm2": 311.6,
+      "roadKm": 24.0,
+      "roadMinutes": 27,
+      "snappedMetres": 23
+    },
+    "Colmenarejo": {
+      "population": 9741,
+      "areaKm2": 31.7,
+      "capital": "Colmenarejo",
+      "distanceKm": 33.0,
+      "densityPerKm2": 307.3,
+      "roadKm": 45.6,
+      "roadMinutes": 44,
+      "snappedMetres": 12
+    },
+    "Corpa": {
+      "population": 795,
+      "areaKm2": 25.91,
+      "capital": "Corpa",
+      "distanceKm": 33.6,
+      "densityPerKm2": 30.7,
+      "roadKm": 44.0,
+      "roadMinutes": 45,
+      "snappedMetres": 11
+    },
+    "Coslada": {
+      "population": 80688,
+      "areaKm2": 12.01,
+      "capital": "Coslada",
+      "distanceKm": 14.4,
+      "densityPerKm2": 6718.4,
+      "roadKm": 20.1,
+      "roadMinutes": 21,
+      "snappedMetres": 37
+    },
+    "Cubas de la Sagra": {
+      "population": 6984,
+      "areaKm2": 12.82,
+      "capital": "Cubas de la Sagra",
+      "distanceKm": 43.5,
+      "densityPerKm2": 544.8,
+      "roadKm": 56.3,
+      "roadMinutes": 50,
+      "snappedMetres": 5
+    },
+    "Daganzo de Arriba": {
+      "population": 10673,
+      "areaKm2": 43.77,
+      "capital": "Daganzo de Arriba",
+      "distanceKm": 14.2,
+      "densityPerKm2": 243.8,
+      "roadKm": 20.1,
+      "roadMinutes": 23,
+      "snappedMetres": 22
+    },
+    "El Álamo": {
+      "population": 10413,
+      "areaKm2": 22.25,
+      "capital": "El Álamo",
+      "distanceKm": 46.9,
+      "densityPerKm2": 468.0,
+      "roadKm": 62.3,
+      "roadMinutes": 52,
+      "snappedMetres": 11
+    },
+    "El Atazar": {
+      "population": 107,
+      "areaKm2": 29.55,
+      "capital": "El Atazar",
+      "distanceKm": 44.9,
+      "densityPerKm2": 3.6,
+      "roadKm": 69.1,
+      "roadMinutes": 65,
+      "snappedMetres": 7
+    },
+    "El Berrueco": {
+      "population": 828,
+      "areaKm2": 28.8,
+      "capital": "El Berrueco",
+      "distanceKm": 38.2,
+      "densityPerKm2": 28.8,
+      "roadKm": 50.5,
+      "roadMinutes": 37,
+      "snappedMetres": 16
+    },
+    "El Boalo": {
+      "population": 8548,
+      "areaKm2": 39.59,
+      "capital": "El Boalo",
+      "distanceKm": 31.1,
+      "densityPerKm2": 215.9,
+      "roadKm": 43.4,
+      "roadMinutes": 43,
+      "snappedMetres": 10
+    },
+    "El Escorial": {
+      "population": 17262,
+      "areaKm2": 68.75,
+      "capital": "El Escorial",
+      "distanceKm": 42.7,
+      "densityPerKm2": 251.1,
+      "roadKm": 55.0,
+      "roadMinutes": 50,
+      "snappedMetres": 14
+    },
+    "El Molar": {
+      "population": 10079,
+      "areaKm2": 50.29,
+      "capital": "El Molar",
+      "distanceKm": 20.9,
+      "densityPerKm2": 200.4,
+      "roadKm": 28.1,
+      "roadMinutes": 22,
+      "snappedMetres": 7
+    },
+    "El Vellón": {
+      "population": 2160,
+      "areaKm2": 34.14,
+      "capital": "El Vellón",
+      "distanceKm": 24.6,
+      "densityPerKm2": 63.3,
+      "roadKm": 32.8,
+      "roadMinutes": 26,
+      "snappedMetres": 8
+    },
+    "Estremera": {
+      "population": 1451,
+      "areaKm2": 79.1,
+      "capital": "Estremera",
+      "distanceKm": 59.7,
+      "densityPerKm2": 18.3,
+      "roadKm": 87.7,
+      "roadMinutes": 67,
+      "snappedMetres": 12
+    },
+    "Fresnedillas de la Oliva": {
+      "population": 1833,
+      "areaKm2": 28.2,
+      "capital": "Fresnedillas de la Oliva",
+      "distanceKm": 46.6,
+      "densityPerKm2": 65.0,
+      "roadKm": 62.7,
+      "roadMinutes": 61,
+      "snappedMetres": 13
+    },
+    "Fresno de Torote": {
+      "population": 2547,
+      "areaKm2": 31.59,
+      "capital": "Fresno de Torote",
+      "distanceKm": 18.8,
+      "densityPerKm2": 80.6,
+      "roadKm": 26.7,
+      "roadMinutes": 29,
+      "snappedMetres": 16
+    },
+    "Fuenlabrada": {
+      "population": 190496,
+      "areaKm2": 39.41,
+      "capital": "Fuenlabrada",
+      "distanceKm": 32.8,
+      "densityPerKm2": 4833.7,
+      "roadKm": 38.9,
+      "roadMinutes": 42,
+      "snappedMetres": 35
+    },
+    "Fuente el Saz de Jarama": {
+      "population": 7384,
+      "areaKm2": 33.23,
+      "capital": "Fuente el Saz de Jarama",
+      "distanceKm": 13.5,
+      "densityPerKm2": 222.2,
+      "roadKm": 20.0,
+      "roadMinutes": 21,
+      "snappedMetres": 14
+    },
+    "Fuentidueña de Tajo": {
+      "population": 2319,
+      "areaKm2": 60.59,
+      "capital": "Fuentidueña de Tajo",
+      "distanceKm": 62.0,
+      "densityPerKm2": 38.3,
+      "roadKm": 78.3,
+      "roadMinutes": 59,
+      "snappedMetres": 12
+    },
+    "Galapagar": {
+      "population": 36112,
+      "areaKm2": 64.99,
+      "capital": "Galapagar",
+      "distanceKm": 32.3,
+      "densityPerKm2": 555.7,
+      "roadKm": 44.4,
+      "roadMinutes": 43,
+      "snappedMetres": 17
+    },
+    "Garganta de los Montes": {
+      "population": 415,
+      "areaKm2": 39.66,
+      "capital": "Garganta de los Montes",
+      "distanceKm": 41.9,
+      "densityPerKm2": 10.5,
+      "roadKm": 64.0,
+      "roadMinutes": 51,
+      "snappedMetres": 9
+    },
+    "Gargantilla del Lozoya y Pinilla de Buitrago": {
+      "population": 401,
+      "areaKm2": 24.12,
+      "capital": "Gargantilla del Lozoya",
+      "distanceKm": 47.0,
+      "densityPerKm2": 16.6,
+      "roadKm": 66.2,
+      "roadMinutes": 51,
+      "snappedMetres": 7
+    },
+    "Gascones": {
+      "population": 236,
+      "areaKm2": 20.04,
+      "capital": "Gascones",
+      "distanceKm": 52.3,
+      "densityPerKm2": 11.8,
+      "roadKm": 65.9,
+      "roadMinutes": 49,
+      "snappedMetres": 10
+    },
+    "Getafe": {
+      "population": 191560,
+      "areaKm2": 78.38,
+      "capital": "Getafe",
+      "distanceKm": 28.4,
+      "densityPerKm2": 2444.0,
+      "roadKm": 35.2,
+      "roadMinutes": 35,
+      "snappedMetres": 38
+    },
+    "Griñón": {
+      "population": 10714,
+      "areaKm2": 17.42,
+      "capital": "Griñón",
+      "distanceKm": 41.8,
+      "densityPerKm2": 615.0,
+      "roadKm": 54.3,
+      "roadMinutes": 50,
+      "snappedMetres": 17
+    },
+    "Guadalix de la Sierra": {
+      "population": 6912,
+      "areaKm2": 61.05,
+      "capital": "Guadalix de la Sierra",
+      "distanceKm": 27.0,
+      "densityPerKm2": 113.2,
+      "roadKm": 43.7,
+      "roadMinutes": 34,
+      "snappedMetres": 12
+    },
+    "Guadarrama": {
+      "population": 17069,
+      "areaKm2": 56.98,
+      "capital": "Guadarrama",
+      "distanceKm": 41.4,
+      "densityPerKm2": 299.6,
+      "roadKm": 58.8,
+      "roadMinutes": 48,
+      "snappedMetres": 10
+    },
+    "Horcajo de la Sierra-Aoslos": {
+      "population": 231,
+      "areaKm2": 20.57,
+      "capital": "Horcajo de la Sierra",
+      "distanceKm": 57.8,
+      "densityPerKm2": 11.2,
+      "roadKm": 73.5,
+      "roadMinutes": 54,
+      "snappedMetres": 9
+    },
+    "Horcajuelo de la Sierra": {
+      "population": 111,
+      "areaKm2": 24.39,
+      "capital": "Horcajuelo de la Sierra",
+      "distanceKm": 57.4,
+      "densityPerKm2": 4.6,
+      "roadKm": 77.5,
+      "roadMinutes": 61,
+      "snappedMetres": 14
+    },
+    "Hoyo de Manzanares": {
+      "population": 9186,
+      "areaKm2": 45.31,
+      "capital": "Hoyo de Manzanares",
+      "distanceKm": 25.2,
+      "densityPerKm2": 202.7,
+      "roadKm": 45.1,
+      "roadMinutes": 42,
+      "snappedMetres": 15
+    },
+    "Humanes de Madrid": {
+      "population": 20054,
+      "areaKm2": 19.46,
+      "capital": "Humanes de Madrid",
+      "distanceKm": 37.2,
+      "densityPerKm2": 1030.5,
+      "roadKm": 47.6,
+      "roadMinutes": 47,
+      "snappedMetres": 29
+    },
+    "La Acebeda": {
+      "population": 68,
+      "areaKm2": 22.06,
+      "capital": "La Acebeda",
+      "distanceKm": 60.0,
+      "densityPerKm2": 3.1,
+      "roadKm": 73.2,
+      "roadMinutes": 55,
+      "snappedMetres": 8
+    },
+    "La Cabrera": {
+      "population": 2952,
+      "areaKm2": 22.4,
+      "capital": "La Cabrera",
+      "distanceKm": 35.2,
+      "densityPerKm2": 131.8,
+      "roadKm": 45.1,
+      "roadMinutes": 34,
+      "snappedMetres": 21
+    },
+    "La Hiruela": {
+      "population": 84,
+      "areaKm2": 17.18,
+      "capital": "La Hiruela",
+      "distanceKm": 60.7,
+      "densityPerKm2": 4.9,
+      "roadKm": 86.8,
+      "roadMinutes": 69,
+      "snappedMetres": 8
+    },
+    "La Serna del Monte": {
+      "population": 105,
+      "areaKm2": 5.44,
+      "capital": "La Serna del Monte",
+      "distanceKm": 53.6,
+      "densityPerKm2": 19.3,
+      "roadKm": 65.6,
+      "roadMinutes": 47,
+      "snappedMetres": 9
+    },
+    "Las Rozas de Madrid": {
+      "population": 99193,
+      "areaKm2": 58.31,
+      "capital": "Las Rozas de Madrid",
+      "distanceKm": 21.8,
+      "densityPerKm2": 1701.1,
+      "roadKm": 28.2,
+      "roadMinutes": 27,
+      "snappedMetres": 26
+    },
+    "Leganés": {
+      "population": 193934,
+      "areaKm2": 43.09,
+      "capital": "Leganés",
+      "distanceKm": 26.9,
+      "densityPerKm2": 4500.7,
+      "roadKm": 33.3,
+      "roadMinutes": 35,
+      "snappedMetres": 41
+    },
+    "Loeches": {
+      "population": 9253,
+      "areaKm2": 44.06,
+      "capital": "Loeches",
+      "distanceKm": 25.9,
+      "densityPerKm2": 210.0,
+      "roadKm": 39.1,
+      "roadMinutes": 37,
+      "snappedMetres": 7
+    },
+    "Los Molinos": {
+      "population": 4812,
+      "areaKm2": 19.56,
+      "capital": "Los Molinos",
+      "distanceKm": 42.1,
+      "densityPerKm2": 246.0,
+      "roadKm": 64.1,
+      "roadMinutes": 54,
+      "snappedMetres": 8
+    },
+    "Los Santos de la Humosa": {
+      "population": 2797,
+      "areaKm2": 34.89,
+      "capital": "Los Santos de la Humosa",
+      "distanceKm": 31.6,
+      "densityPerKm2": 80.2,
+      "roadKm": 39.8,
+      "roadMinutes": 38,
+      "snappedMetres": 9
+    },
+    "Lozoya": {
+      "population": 620,
+      "areaKm2": 57.94,
+      "capital": "Lozoya",
+      "distanceKm": 47.0,
+      "densityPerKm2": 10.7,
+      "roadKm": 70.6,
+      "roadMinutes": 56,
+      "snappedMetres": 11
+    },
+    "Lozoyuela-Navas-Sieteiglesias": {
+      "population": 1479,
+      "areaKm2": 51.28,
+      "capital": "Lozoyuela",
+      "distanceKm": 42.1,
+      "densityPerKm2": 28.8,
+      "roadKm": 52.6,
+      "roadMinutes": 38,
+      "snappedMetres": 13
+    },
+    "Madarcos": {
+      "population": 70,
+      "areaKm2": 8.46,
+      "capital": "Madarcos",
+      "distanceKm": 55.7,
+      "densityPerKm2": 8.3,
+      "roadKm": 72.5,
+      "roadMinutes": 57,
+      "snappedMetres": 7
+    },
+    "Madrid": {
+      "population": 3422416,
+      "areaKm2": 605.77,
+      "capital": "Madrid",
+      "distanceKm": 15.3,
+      "densityPerKm2": 5649.7,
+      "roadKm": 18.6,
+      "roadMinutes": 22,
+      "snappedMetres": 51
+    },
+    "Majadahonda": {
+      "population": 73547,
+      "areaKm2": 38.47,
+      "capital": "Majadahonda",
+      "distanceKm": 22.4,
+      "densityPerKm2": 1911.8,
+      "roadKm": 29.5,
+      "roadMinutes": 32,
+      "snappedMetres": 35
+    },
+    "Manzanares el Real": {
+      "population": 9539,
+      "areaKm2": 126.7,
+      "capital": "Manzanares el Real",
+      "distanceKm": 28.3,
+      "densityPerKm2": 75.3,
+      "roadKm": 40.0,
+      "roadMinutes": 42,
+      "snappedMetres": 9
+    },
+    "Meco": {
+      "population": 15812,
+      "areaKm2": 35.11,
+      "capital": "Meco",
+      "distanceKm": 25.5,
+      "densityPerKm2": 450.4,
+      "roadKm": 34.4,
+      "roadMinutes": 29,
+      "snappedMetres": 20
+    },
+    "Mejorada del Campo": {
+      "population": 24632,
+      "areaKm2": 17.21,
+      "capital": "Mejorada del Campo",
+      "distanceKm": 20.7,
+      "densityPerKm2": 1431.3,
+      "roadKm": 34.2,
+      "roadMinutes": 31,
+      "snappedMetres": 21
+    },
+    "Miraflores de la Sierra": {
+      "population": 7209,
+      "areaKm2": 56.66,
+      "capital": "Miraflores de la Sierra",
+      "distanceKm": 31.9,
+      "densityPerKm2": 127.2,
+      "roadKm": 45.6,
+      "roadMinutes": 47,
+      "snappedMetres": 9
+    },
+    "Montejo de la Sierra": {
+      "population": 374,
+      "areaKm2": 31.95,
+      "capital": "Montejo de la Sierra",
+      "distanceKm": 57.5,
+      "densityPerKm2": 11.7,
+      "roadKm": 76.2,
+      "roadMinutes": 58,
+      "snappedMetres": 19
+    },
+    "Moraleja de Enmedio": {
+      "population": 5630,
+      "areaKm2": 31.29,
+      "capital": "Moraleja de Enmedio",
+      "distanceKm": 37.7,
+      "densityPerKm2": 179.9,
+      "roadKm": 48.0,
+      "roadMinutes": 46,
+      "snappedMetres": 24
+    },
+    "Moralzarzal": {
+      "population": 14504,
+      "areaKm2": 42.56,
+      "capital": "Moralzarzal",
+      "distanceKm": 32.6,
+      "densityPerKm2": 340.8,
+      "roadKm": 44.6,
+      "roadMinutes": 46,
+      "snappedMetres": 15
+    },
+    "Morata de Tajuña": {
+      "population": 8294,
+      "areaKm2": 45.2,
+      "capital": "Morata de Tajuña",
+      "distanceKm": 38.8,
+      "densityPerKm2": 183.5,
+      "roadKm": 49.3,
+      "roadMinutes": 42,
+      "snappedMetres": 13
+    },
+    "Móstoles": {
+      "population": 213268,
+      "areaKm2": 45.36,
+      "capital": "Móstoles",
+      "distanceKm": 32.2,
+      "densityPerKm2": 4701.7,
+      "roadKm": 45.7,
+      "roadMinutes": 42,
+      "snappedMetres": 17
+    },
+    "Navacerrada": {
+      "population": 3307,
+      "areaKm2": 27.29,
+      "capital": "Navacerrada",
+      "distanceKm": 38.5,
+      "densityPerKm2": 121.2,
+      "roadKm": 48.6,
+      "roadMinutes": 49,
+      "snappedMetres": 11
+    },
+    "Navalafuente": {
+      "population": 1703,
+      "areaKm2": 11.75,
+      "capital": "Navalafuente",
+      "distanceKm": 31.0,
+      "densityPerKm2": 144.9,
+      "roadKm": 44.8,
+      "roadMinutes": 37,
+      "snappedMetres": 14
+    },
+    "Navalagamella": {
+      "population": 3119,
+      "areaKm2": 76.05,
+      "capital": "Navalagamella",
+      "distanceKm": 42.9,
+      "densityPerKm2": 41.0,
+      "roadKm": 57.1,
+      "roadMinutes": 54,
+      "snappedMetres": 24
+    },
+    "Navalcarnero": {
+      "population": 32684,
+      "areaKm2": 100.22,
+      "capital": "Navalcarnero",
+      "distanceKm": 43.6,
+      "densityPerKm2": 326.1,
+      "roadKm": 56.7,
+      "roadMinutes": 46,
+      "snappedMetres": 38
+    },
+    "Navarredonda y San Mamés": {
+      "population": 154,
+      "areaKm2": 27.44,
+      "capital": "Navarredonda",
+      "distanceKm": 50.0,
+      "densityPerKm2": 5.6,
+      "roadKm": 71.2,
+      "roadMinutes": 53,
+      "snappedMetres": 11
+    },
+    "Navas del Rey": {
+      "population": 3344,
+      "areaKm2": 50.78,
+      "capital": "Navas del Rey",
+      "distanceKm": 55.9,
+      "densityPerKm2": 65.9,
+      "roadKm": 71.4,
+      "roadMinutes": 59,
+      "snappedMetres": 18
+    },
+    "Nuevo Baztán": {
+      "population": 7393,
+      "areaKm2": 20.2,
+      "capital": "Nuevo Baztán",
+      "distanceKm": 38.2,
+      "densityPerKm2": 366.0,
+      "roadKm": 49.2,
+      "roadMinutes": 46,
+      "snappedMetres": 12
+    },
+    "Olmeda de las Fuentes": {
+      "population": 409,
+      "areaKm2": 16.57,
+      "capital": "Olmeda de las Fuentes",
+      "distanceKm": 39.6,
+      "densityPerKm2": 24.7,
+      "roadKm": 54.1,
+      "roadMinutes": 54,
+      "snappedMetres": 12
+    },
+    "Orusco de Tajuña": {
+      "population": 1504,
+      "areaKm2": 21.51,
+      "capital": "Orusco de Tajuña",
+      "distanceKm": 45.9,
+      "densityPerKm2": 69.9,
+      "roadKm": 64.8,
+      "roadMinutes": 56,
+      "snappedMetres": 6
+    },
+    "Paracuellos de Jarama": {
+      "population": 27241,
+      "areaKm2": 43.92,
+      "capital": "Paracuellos de Jarama",
+      "distanceKm": 9.3,
+      "densityPerKm2": 620.2,
+      "roadKm": 17.2,
+      "roadMinutes": 19,
+      "snappedMetres": 14
+    },
+    "Parla": {
+      "population": 134876,
+      "areaKm2": 24.51,
+      "capital": "Parla",
+      "distanceKm": 36.6,
+      "densityPerKm2": 5502.9,
+      "roadKm": 44.6,
+      "roadMinutes": 41,
+      "snappedMetres": 19
+    },
+    "Patones": {
+      "population": 604,
+      "areaKm2": 34.47,
+      "capital": "Patones",
+      "distanceKm": 36.3,
+      "densityPerKm2": 17.5,
+      "roadKm": 50.3,
+      "roadMinutes": 41,
+      "snappedMetres": 26
+    },
+    "Pedrezuela": {
+      "population": 6475,
+      "areaKm2": 28.35,
+      "capital": "Pedrezuela",
+      "distanceKm": 22.1,
+      "densityPerKm2": 228.4,
+      "roadKm": 30.8,
+      "roadMinutes": 26,
+      "snappedMetres": 10
+    },
+    "Pelayos de la Presa": {
+      "population": 3106,
+      "areaKm2": 7.58,
+      "capital": "Pelayos de la Presa",
+      "distanceKm": 63.4,
+      "densityPerKm2": 409.8,
+      "roadKm": 82.6,
+      "roadMinutes": 73,
+      "snappedMetres": 10
+    },
+    "Perales de Tajuña": {
+      "population": 3195,
+      "areaKm2": 48.92,
+      "capital": "Perales de Tajuña",
+      "distanceKm": 41.8,
+      "densityPerKm2": 65.3,
+      "roadKm": 54.8,
+      "roadMinutes": 45,
+      "snappedMetres": 14
+    },
+    "Pezuela de las Torres": {
+      "population": 990,
+      "areaKm2": 41.44,
+      "capital": "Pezuela de las Torres",
+      "distanceKm": 40.6,
+      "densityPerKm2": 23.9,
+      "roadKm": 51.1,
+      "roadMinutes": 55,
+      "snappedMetres": 7
+    },
+    "Pinilla del Valle": {
+      "population": 199,
+      "areaKm2": 25.84,
+      "capital": "Pinilla del Valle",
+      "distanceKm": 45.1,
+      "densityPerKm2": 7.7,
+      "roadKm": 76.1,
+      "roadMinutes": 63,
+      "snappedMetres": 12
+    },
+    "Pinto": {
+      "population": 55989,
+      "areaKm2": 62.04,
+      "capital": "Pinto",
+      "distanceKm": 34.7,
+      "densityPerKm2": 902.5,
+      "roadKm": 39.4,
+      "roadMinutes": 37,
+      "snappedMetres": 13
+    },
+    "Piñuécar-Gandullas": {
+      "population": 185,
+      "areaKm2": 18.19,
+      "capital": "Piñuécar",
+      "distanceKm": 54.1,
+      "densityPerKm2": 10.2,
+      "roadKm": 67.5,
+      "roadMinutes": 50,
+      "snappedMetres": 9
+    },
+    "Pozuelo de Alarcón": {
+      "population": 89123,
+      "areaKm2": 43.2,
+      "capital": "Pozuelo de Alarcón",
+      "distanceKm": 20.2,
+      "densityPerKm2": 2063.0,
+      "roadKm": 25.5,
+      "roadMinutes": 26,
+      "snappedMetres": 28
+    },
+    "Pozuelo del Rey": {
+      "population": 1302,
+      "areaKm2": 31,
+      "capital": "Pozuelo del Rey",
+      "distanceKm": 32.7,
+      "densityPerKm2": 42.0,
+      "roadKm": 45.1,
+      "roadMinutes": 44,
+      "snappedMetres": 11
+    },
+    "Prádena del Rincón": {
+      "population": 139,
+      "areaKm2": 22.48,
+      "capital": "Prádena del Rincón",
+      "distanceKm": 55.6,
+      "densityPerKm2": 6.2,
+      "roadKm": 73.9,
+      "roadMinutes": 56,
+      "snappedMetres": 10
+    },
+    "Puebla de la Sierra": {
+      "population": 93,
+      "areaKm2": 57.7,
+      "capital": "Puebla de la Sierra",
+      "distanceKm": 53.9,
+      "densityPerKm2": 1.6,
+      "roadKm": 95.1,
+      "roadMinutes": 86,
+      "snappedMetres": 9
+    },
+    "Puentes Viejas": {
+      "population": 774,
+      "areaKm2": 58.33,
+      "capital": "Manjirón",
+      "distanceKm": 46.6,
+      "densityPerKm2": 13.3,
+      "roadKm": 59.5,
+      "roadMinutes": 48,
+      "snappedMetres": 10
+    },
+    "Quijorna": {
+      "population": 3987,
+      "areaKm2": 25.71,
+      "capital": "Quijorna",
+      "distanceKm": 38.8,
+      "densityPerKm2": 155.1,
+      "roadKm": 51.8,
+      "roadMinutes": 48,
+      "snappedMetres": 7
+    },
+    "Rascafría": {
+      "population": 1712,
+      "areaKm2": 150.28,
+      "capital": "Rascafría",
+      "distanceKm": 45.0,
+      "densityPerKm2": 11.4,
+      "roadKm": 80.1,
+      "roadMinutes": 67,
+      "snappedMetres": 14
+    },
+    "Redueña": {
+      "population": 292,
+      "areaKm2": 12.87,
+      "capital": "Redueña",
+      "distanceKm": 30.0,
+      "densityPerKm2": 22.7,
+      "roadKm": 40.5,
+      "roadMinutes": 31,
+      "snappedMetres": 6
+    },
+    "Ribatejada": {
+      "population": 911,
+      "areaKm2": 31.82,
+      "capital": "Ribatejada",
+      "distanceKm": 23.8,
+      "densityPerKm2": 28.6,
+      "roadKm": 35.2,
+      "roadMinutes": 40,
+      "snappedMetres": 7
+    },
+    "Rivas-Vaciamadrid": {
+      "population": 101637,
+      "areaKm2": 67.38,
+      "capital": "Vaciamadrid",
+      "distanceKm": 26.1,
+      "densityPerKm2": 1508.4,
+      "roadKm": 35.1,
+      "roadMinutes": 32,
+      "snappedMetres": 7
+    },
+    "Robledillo de la Jara": {
+      "population": 132,
+      "areaKm2": 20.35,
+      "capital": "Robledillo de la Jara",
+      "distanceKm": 45.8,
+      "densityPerKm2": 6.5,
+      "roadKm": 66.1,
+      "roadMinutes": 61,
+      "snappedMetres": 8
+    },
+    "Robledo de Chavela": {
+      "population": 4763,
+      "areaKm2": 93.01,
+      "capital": "Robledo de Chavela",
+      "distanceKm": 52.0,
+      "densityPerKm2": 51.2,
+      "roadKm": 72.5,
+      "roadMinutes": 69,
+      "snappedMetres": 23
+    },
+    "Robregordo": {
+      "population": 73,
+      "areaKm2": 18.36,
+      "capital": "Robregordo",
+      "distanceKm": 62.1,
+      "densityPerKm2": 4.0,
+      "roadKm": 74.3,
+      "roadMinutes": 53,
+      "snappedMetres": 8
+    },
+    "Rozas de Puerto Real": {
+      "population": 581,
+      "areaKm2": 30.15,
+      "capital": "Rozas de Puerto Real",
+      "distanceKm": 77.8,
+      "densityPerKm2": 19.3,
+      "roadKm": 104.0,
+      "roadMinutes": 90,
+      "snappedMetres": 17
+    },
+    "San Agustín del Guadalix": {
+      "population": 13849,
+      "areaKm2": 38.28,
+      "capital": "San Agustín del Guadalix",
+      "distanceKm": 14.6,
+      "densityPerKm2": 361.8,
+      "roadKm": 21.2,
+      "roadMinutes": 18,
+      "snappedMetres": 14
+    },
+    "San Fernando de Henares": {
+      "population": 38969,
+      "areaKm2": 39.86,
+      "capital": "San Fernando de Henares",
+      "distanceKm": 15.7,
+      "densityPerKm2": 977.6,
+      "roadKm": 21.3,
+      "roadMinutes": 23,
+      "snappedMetres": 6
+    },
+    "San Lorenzo de El Escorial": {
+      "population": 18772,
+      "areaKm2": 56.4,
+      "capital": "San Lorenzo de El Escorial",
+      "distanceKm": 44.4,
+      "densityPerKm2": 332.8,
+      "roadKm": 56.9,
+      "roadMinutes": 54,
+      "snappedMetres": 12
+    },
+    "San Martín de la Vega": {
+      "population": 20664,
+      "areaKm2": 105.93,
+      "capital": "San Martín de la Vega",
+      "distanceKm": 38.1,
+      "densityPerKm2": 195.1,
+      "roadKm": 48.8,
+      "roadMinutes": 45,
+      "snappedMetres": 21
+    },
+    "San Martín de Valdeiglesias": {
+      "population": 9120,
+      "areaKm2": 115.48,
+      "capital": "San Martín de Valdeiglesias",
+      "distanceKm": 68.4,
+      "densityPerKm2": 79.0,
+      "roadKm": 89.5,
+      "roadMinutes": 76,
+      "snappedMetres": 6
+    },
+    "San Sebastián de los Reyes": {
+      "population": 94942,
+      "areaKm2": 58.66,
+      "capital": "San Sebastián de los Reyes",
+      "distanceKm": 0.0,
+      "densityPerKm2": 1618.5,
+      "roadKm": 0.0,
+      "roadMinutes": 0,
+      "snappedMetres": 13
+    },
+    "Santa María de la Alameda": {
+      "population": 1516,
+      "areaKm2": 74.41,
+      "capital": "Santa María de la Alameda",
+      "distanceKm": 53.6,
+      "densityPerKm2": 20.4,
+      "roadKm": 73.8,
+      "roadMinutes": 74,
+      "snappedMetres": 10
+    },
+    "Santorcaz": {
+      "population": 998,
+      "areaKm2": 27.98,
+      "capital": "Santorcaz",
+      "distanceKm": 34.3,
+      "densityPerKm2": 35.7,
+      "roadKm": 45.4,
+      "roadMinutes": 44,
+      "snappedMetres": 9
+    },
+    "Serranillos del Valle": {
+      "population": 4632,
+      "areaKm2": 13.29,
+      "capital": "Serranillos del Valle",
+      "distanceKm": 44.0,
+      "densityPerKm2": 348.5,
+      "roadKm": 54.0,
+      "roadMinutes": 47,
+      "snappedMetres": 24
+    },
+    "Sevilla la Nueva": {
+      "population": 9694,
+      "areaKm2": 25.13,
+      "capital": "Sevilla la Nueva",
+      "distanceKm": 40.6,
+      "densityPerKm2": 385.8,
+      "roadKm": 53.7,
+      "roadMinutes": 46,
+      "snappedMetres": 23
+    },
+    "Somosierra": {
+      "population": 98,
+      "areaKm2": 20.42,
+      "capital": "Somosierra",
+      "distanceKm": 65.2,
+      "densityPerKm2": 4.8,
+      "roadKm": 77.5,
+      "roadMinutes": 56,
+      "snappedMetres": 39
+    },
+    "Soto del Real": {
+      "population": 9436,
+      "areaKm2": 43.21,
+      "capital": "Soto del Real",
+      "distanceKm": 26.6,
+      "densityPerKm2": 218.4,
+      "roadKm": 35.4,
+      "roadMinutes": 38,
+      "snappedMetres": 21
+    },
+    "Talamanca de Jarama": {
+      "population": 4526,
+      "areaKm2": 39.36,
+      "capital": "Talamanca de Jarama",
+      "distanceKm": 24.0,
+      "densityPerKm2": 115.0,
+      "roadKm": 28.8,
+      "roadMinutes": 29,
+      "snappedMetres": 10
+    },
+    "Tielmes": {
+      "population": 2807,
+      "areaKm2": 26.88,
+      "capital": "Tielmes",
+      "distanceKm": 42.7,
+      "densityPerKm2": 104.4,
+      "roadKm": 60.9,
+      "roadMinutes": 49,
+      "snappedMetres": 9
+    },
+    "Titulcia": {
+      "population": 1393,
+      "areaKm2": 9.95,
+      "capital": "Titulcia",
+      "distanceKm": 45.9,
+      "densityPerKm2": 140.0,
+      "roadKm": 57.9,
+      "roadMinutes": 53,
+      "snappedMetres": 18
+    },
+    "Torrejón de Ardoz": {
+      "population": 141047,
+      "areaKm2": 32.62,
+      "capital": "Torrejón de Ardoz",
+      "distanceKm": 15.8,
+      "densityPerKm2": 4323.9,
+      "roadKm": 25.0,
+      "roadMinutes": 24,
+      "snappedMetres": 61
+    },
+    "Torrejón de la Calzada": {
+      "population": 10366,
+      "areaKm2": 8.98,
+      "capital": "Torrejón de la Calzada",
+      "distanceKm": 41.2,
+      "densityPerKm2": 1154.3,
+      "roadKm": 49.4,
+      "roadMinutes": 44,
+      "snappedMetres": 15
+    },
+    "Torrejón de Velasco": {
+      "population": 4887,
+      "areaKm2": 52.32,
+      "capital": "Torrejón de Velasco",
+      "distanceKm": 42.1,
+      "densityPerKm2": 93.4,
+      "roadKm": 50.3,
+      "roadMinutes": 46,
+      "snappedMetres": 20
+    },
+    "Torrelaguna": {
+      "population": 4992,
+      "areaKm2": 43.4,
+      "capital": "Torrelaguna",
+      "distanceKm": 32.0,
+      "densityPerKm2": 115.0,
+      "roadKm": 44.8,
+      "roadMinutes": 35,
+      "snappedMetres": 20
+    },
+    "Torrelodones": {
+      "population": 25250,
+      "areaKm2": 21.95,
+      "capital": "Torrelodones",
+      "distanceKm": 25.8,
+      "densityPerKm2": 1150.3,
+      "roadKm": 38.4,
+      "roadMinutes": 33,
+      "snappedMetres": 19
+    },
+    "Torremocha de Jarama": {
+      "population": 1134,
+      "areaKm2": 18.49,
+      "capital": "Torremocha de Jarama",
+      "distanceKm": 33.8,
+      "densityPerKm2": 61.3,
+      "roadKm": 49.0,
+      "roadMinutes": 40,
+      "snappedMetres": 14
+    },
+    "Torres de la Alameda": {
+      "population": 7742,
+      "areaKm2": 43.61,
+      "capital": "Torres de la Alameda",
+      "distanceKm": 27.3,
+      "densityPerKm2": 177.5,
+      "roadKm": 39.4,
+      "roadMinutes": 36,
+      "snappedMetres": 10
+    },
+    "Tres Cantos": {
+      "population": 52825,
+      "areaKm2": 37.93,
+      "capital": "Tres Cantos",
+      "distanceKm": 9.2,
+      "densityPerKm2": 1392.7,
+      "roadKm": 14.5,
+      "roadMinutes": 19,
+      "snappedMetres": 37
+    },
+    "Valdaracete": {
+      "population": 653,
+      "areaKm2": 64.31,
+      "capital": "Valdaracete",
+      "distanceKm": 52.3,
+      "densityPerKm2": 10.2,
+      "roadKm": 75.4,
+      "roadMinutes": 60,
+      "snappedMetres": 8
+    },
+    "Valdeavero": {
+      "population": 1817,
+      "areaKm2": 18.79,
+      "capital": "Valdeavero",
+      "distanceKm": 26.5,
+      "densityPerKm2": 96.7,
+      "roadKm": 54.3,
+      "roadMinutes": 46,
+      "snappedMetres": 8
+    },
+    "Valdelaguna": {
+      "population": 1079,
+      "areaKm2": 42.13,
+      "capital": "Valdelaguna",
+      "distanceKm": 48.2,
+      "densityPerKm2": 25.6,
+      "roadKm": 65.1,
+      "roadMinutes": 53,
+      "snappedMetres": 20
+    },
+    "Valdemanco": {
+      "population": 1065,
+      "areaKm2": 17.58,
+      "capital": "Valdemanco",
+      "distanceKm": 36.3,
+      "densityPerKm2": 60.6,
+      "roadKm": 50.1,
+      "roadMinutes": 39,
+      "snappedMetres": 11
+    },
+    "Valdemaqueda": {
+      "population": 836,
+      "areaKm2": 52.2,
+      "capital": "Valdemaqueda",
+      "distanceKm": 56.7,
+      "densityPerKm2": 16.0,
+      "roadKm": 78.3,
+      "roadMinutes": 78,
+      "snappedMetres": 19
+    },
+    "Valdemorillo": {
+      "population": 14139,
+      "areaKm2": 93.68,
+      "capital": "Valdemorillo",
+      "distanceKm": 37.7,
+      "densityPerKm2": 150.9,
+      "roadKm": 50.1,
+      "roadMinutes": 48,
+      "snappedMetres": 14
+    },
+    "Valdemoro": {
+      "population": 83582,
+      "areaKm2": 64.17,
+      "capital": "Valdemoro",
+      "distanceKm": 39.9,
+      "densityPerKm2": 1302.5,
+      "roadKm": 44.5,
+      "roadMinutes": 41,
+      "snappedMetres": 11
+    },
+    "Valdeolmos-Alalpardo": {
+      "population": 4579,
+      "areaKm2": 26.81,
+      "capital": "Alalpardo",
+      "distanceKm": 15.7,
+      "densityPerKm2": 170.8,
+      "roadKm": 18.5,
+      "roadMinutes": 23,
+      "snappedMetres": 10
+    },
+    "Valdepiélagos": {
+      "population": 623,
+      "areaKm2": 17.59,
+      "capital": "Valdepiélagos",
+      "distanceKm": 27.3,
+      "densityPerKm2": 35.4,
+      "roadKm": 32.8,
+      "roadMinutes": 34,
+      "snappedMetres": 11
+    },
+    "Valdetorres de Jarama": {
+      "population": 5050,
+      "areaKm2": 33.52,
+      "capital": "Valdetorres de Jarama",
+      "distanceKm": 19.0,
+      "densityPerKm2": 150.7,
+      "roadKm": 23.3,
+      "roadMinutes": 24,
+      "snappedMetres": 14
+    },
+    "Valdilecha": {
+      "population": 3228,
+      "areaKm2": 42.48,
+      "capital": "Valdilecha",
+      "distanceKm": 39.1,
+      "densityPerKm2": 76.0,
+      "roadKm": 56.6,
+      "roadMinutes": 51,
+      "snappedMetres": 9
+    },
+    "Valverde de Alcalá": {
+      "population": 555,
+      "areaKm2": 13.53,
+      "capital": "Valverde de Alcalá",
+      "distanceKm": 31.1,
+      "densityPerKm2": 41.0,
+      "roadKm": 41.7,
+      "roadMinutes": 39,
+      "snappedMetres": 8
+    },
+    "Velilla de San Antonio": {
+      "population": 14008,
+      "areaKm2": 14.35,
+      "capital": "Velilla de San Antonio",
+      "distanceKm": 23.3,
+      "densityPerKm2": 976.2,
+      "roadKm": 33.7,
+      "roadMinutes": 31,
+      "snappedMetres": 26
+    },
+    "Venturada": {
+      "population": 2577,
+      "areaKm2": 9.79,
+      "capital": "Venturada",
+      "distanceKm": 27.9,
+      "densityPerKm2": 263.2,
+      "roadKm": 37.5,
+      "roadMinutes": 28,
+      "snappedMetres": 18
+    },
+    "Villa del Prado": {
+      "population": 7424,
+      "areaKm2": 78.42,
+      "capital": "Villa del Prado",
+      "distanceKm": 64.9,
+      "densityPerKm2": 94.7,
+      "roadKm": 85.0,
+      "roadMinutes": 72,
+      "snappedMetres": 14
+    },
+    "Villaconejos": {
+      "population": 3487,
+      "areaKm2": 32.97,
+      "capital": "Villaconejos",
+      "distanceKm": 50.7,
+      "densityPerKm2": 105.8,
+      "roadKm": 67.0,
+      "roadMinutes": 61,
+      "snappedMetres": 5
+    },
+    "Villalbilla": {
+      "population": 17967,
+      "areaKm2": 34.46,
+      "capital": "Villalbilla",
+      "distanceKm": 30.5,
+      "densityPerKm2": 521.4,
+      "roadKm": 39.2,
+      "roadMinutes": 37,
+      "snappedMetres": 11
+    },
+    "Villamanrique de Tajo": {
+      "population": 820,
+      "areaKm2": 29.32,
+      "capital": "Villamanrique de Tajo",
+      "distanceKm": 62.5,
+      "densityPerKm2": 28.0,
+      "roadKm": 79.1,
+      "roadMinutes": 65,
+      "snappedMetres": 10
+    },
+    "Villamanta": {
+      "population": 2855,
+      "areaKm2": 63.15,
+      "capital": "Villamanta",
+      "distanceKm": 49.4,
+      "densityPerKm2": 45.2,
+      "roadKm": 65.6,
+      "roadMinutes": 54,
+      "snappedMetres": 14
+    },
+    "Villamantilla": {
+      "population": 1620,
+      "areaKm2": 23.99,
+      "capital": "Villamantilla",
+      "distanceKm": 48.6,
+      "densityPerKm2": 67.5,
+      "roadKm": 64.8,
+      "roadMinutes": 55,
+      "snappedMetres": 9
+    },
+    "Villanueva de la Cañada": {
+      "population": 23714,
+      "areaKm2": 34.92,
+      "capital": "Villanueva de la Cañada",
+      "distanceKm": 34.0,
+      "densityPerKm2": 679.1,
+      "roadKm": 46.0,
+      "roadMinutes": 42,
+      "snappedMetres": 14
+    },
+    "Villanueva de Perales": {
+      "population": 1718,
+      "areaKm2": 31.18,
+      "capital": "Villanueva de Perales",
+      "distanceKm": 46.0,
+      "densityPerKm2": 55.1,
+      "roadKm": 61.1,
+      "roadMinutes": 52,
+      "snappedMetres": 14
+    },
+    "Villanueva del Pardillo": {
+      "population": 17994,
+      "areaKm2": 25.35,
+      "capital": "Villanueva del Pardillo",
+      "distanceKm": 29.3,
+      "densityPerKm2": 709.8,
+      "roadKm": 38.6,
+      "roadMinutes": 37,
+      "snappedMetres": 19
+    },
+    "Villar del Olmo": {
+      "population": 2274,
+      "areaKm2": 27.62,
+      "capital": "Villar del Olmo",
+      "distanceKm": 40.5,
+      "densityPerKm2": 82.3,
+      "roadKm": 52.8,
+      "roadMinutes": 50,
+      "snappedMetres": 7
+    },
+    "Villarejo de Salvanés": {
+      "population": 7887,
+      "areaKm2": 118.62,
+      "capital": "Villarejo de Salvanés",
+      "distanceKm": 51.5,
+      "densityPerKm2": 66.5,
+      "roadKm": 66.0,
+      "roadMinutes": 51,
+      "snappedMetres": 21
+    },
+    "Villaviciosa de Odón": {
+      "population": 29294,
+      "areaKm2": 68.05,
+      "capital": "Villaviciosa de Odón",
+      "distanceKm": 31.4,
+      "densityPerKm2": 430.5,
+      "roadKm": 43.3,
+      "roadMinutes": 40,
+      "snappedMetres": 14
+    },
+    "Villavieja del Lozoya": {
+      "population": 327,
+      "areaKm2": 23.29,
+      "capital": "Villavieja del Lozoya",
+      "distanceKm": 51.2,
+      "densityPerKm2": 14.0,
+      "roadKm": 65.9,
+      "roadMinutes": 48,
+      "snappedMetres": 8
+    },
+    "Zarzalejo": {
+      "population": 1870,
+      "areaKm2": 20.63,
+      "capital": "Zarzalejo",
+      "distanceKm": 46.9,
+      "densityPerKm2": 90.6,
+      "roadKm": 66.3,
+      "roadMinutes": 63,
+      "snappedMetres": 12
+    }
+  },
+  "toledo": {
+    "Ajofrín": {
+      "population": 2364,
+      "areaKm2": 35.1,
+      "capital": "Ajofrín",
+      "distanceKm": 97.6,
+      "densityPerKm2": 67.4,
+      "roadKm": 111.4,
+      "roadMinutes": 87,
+      "snappedMetres": 16
+    },
+    "Alameda de la Sagra": {
+      "population": 4236,
+      "areaKm2": 32.99,
+      "capital": "Alameda de la Sagra",
+      "distanceKm": 61.1,
+      "densityPerKm2": 128.4,
+      "roadKm": 74.3,
+      "roadMinutes": 61,
+      "snappedMetres": 12
+    },
+    "Albarreal de Tajo": {
+      "population": 759,
+      "areaKm2": 41.48,
+      "capital": "Albarreal de Tajo",
+      "distanceKm": 88.6,
+      "densityPerKm2": 18.3,
+      "roadKm": 113.3,
+      "roadMinutes": 88,
+      "snappedMetres": 14
+    },
+    "Alcabón": {
+      "population": 765,
+      "areaKm2": 8.02,
+      "capital": "Alcabón",
+      "distanceKm": 87.4,
+      "densityPerKm2": 95.4,
+      "roadKm": 108.3,
+      "roadMinutes": 81,
+      "snappedMetres": 19
+    },
+    "Alcañizo": {
+      "population": 276,
+      "areaKm2": 13.51,
+      "capital": "Alcañizo",
+      "distanceKm": 144.4,
+      "densityPerKm2": 20.4,
+      "roadKm": 173.2,
+      "roadMinutes": 120,
+      "snappedMetres": 8
+    },
+    "Alcaudete de la Jara": {
+      "population": 1679,
+      "areaKm2": 156.12,
+      "capital": "Alcaudete de la Jara",
+      "distanceKm": 135.3,
+      "densityPerKm2": 10.8,
+      "roadKm": 162.6,
+      "roadMinutes": 121,
+      "snappedMetres": 12
+    },
+    "Alcolea de Tajo": {
+      "population": 831,
+      "areaKm2": 64.47,
+      "capital": "Alcolea de Tajo",
+      "distanceKm": 153.1,
+      "densityPerKm2": 12.9,
+      "roadKm": 180.8,
+      "roadMinutes": 133,
+      "snappedMetres": 1
+    },
+    "Aldea en Cabo": {
+      "population": 207,
+      "areaKm2": 25.5,
+      "capital": "Aldea en Cabo",
+      "distanceKm": 81.1,
+      "densityPerKm2": 8.1,
+      "roadKm": 117.3,
+      "roadMinutes": 92,
+      "snappedMetres": 22
+    },
+    "Aldeanueva de Barbarroya": {
+      "population": 464,
+      "areaKm2": 91.8,
+      "capital": "Aldeanueva de Barbarroya",
+      "distanceKm": 147.5,
+      "densityPerKm2": 5.1,
+      "roadKm": 177.3,
+      "roadMinutes": 133,
+      "snappedMetres": 8
+    },
+    "Aldeanueva de San Bartolomé": {
+      "population": 407,
+      "areaKm2": 34.61,
+      "capital": "Aldeanueva de San Bartolomé",
+      "distanceKm": 162.0,
+      "densityPerKm2": 11.8,
+      "roadKm": 195.5,
+      "roadMinutes": 157,
+      "snappedMetres": 11
+    },
+    "Almendral de la Cañada": {
+      "population": 346,
+      "areaKm2": 33.61,
+      "capital": "Almendral de la Cañada",
+      "distanceKm": 102.7,
+      "densityPerKm2": 10.3,
+      "roadKm": 152.3,
+      "roadMinutes": 121,
+      "snappedMetres": 8
+    },
+    "Almonacid de Toledo": {
+      "population": 979,
+      "areaKm2": 95.58,
+      "capital": "Almonacid de Toledo",
+      "distanceKm": 90.5,
+      "densityPerKm2": 10.2,
+      "roadKm": 113.4,
+      "roadMinutes": 85,
+      "snappedMetres": 8
+    },
+    "Almorox": {
+      "population": 2484,
+      "areaKm2": 64.77,
+      "capital": "Almorox",
+      "distanceKm": 73.5,
+      "densityPerKm2": 38.4,
+      "roadKm": 99.6,
+      "roadMinutes": 86,
+      "snappedMetres": 12
+    },
+    "Añover de Tajo": {
+      "population": 5375,
+      "areaKm2": 40.25,
+      "capital": "Añover de Tajo",
+      "distanceKm": 63.2,
+      "densityPerKm2": 133.5,
+      "roadKm": 78.4,
+      "roadMinutes": 65,
+      "snappedMetres": 8
+    },
+    "Arcicóllar": {
+      "population": 1084,
+      "areaKm2": 30.56,
+      "capital": "Arcicóllar",
+      "distanceKm": 68.7,
+      "densityPerKm2": 35.5,
+      "roadKm": 98.9,
+      "roadMinutes": 81,
+      "snappedMetres": 12
+    },
+    "Argés": {
+      "population": 7065,
+      "areaKm2": 24,
+      "capital": "Argés",
+      "distanceKm": 90.2,
+      "densityPerKm2": 294.4,
+      "roadKm": 107.4,
+      "roadMinutes": 83,
+      "snappedMetres": 10
+    },
+    "Azután": {
+      "population": 290,
+      "areaKm2": 21.61,
+      "capital": "Azután",
+      "distanceKm": 153.1,
+      "densityPerKm2": 13.4,
+      "roadKm": 188.3,
+      "roadMinutes": 142,
+      "snappedMetres": 12
+    },
+    "Barcience": {
+      "population": 1079,
+      "areaKm2": 18.97,
+      "capital": "Barcience",
+      "distanceKm": 81.3,
+      "densityPerKm2": 56.9,
+      "roadKm": 107.0,
+      "roadMinutes": 82,
+      "snappedMetres": 9
+    },
+    "Bargas": {
+      "population": 11132,
+      "areaKm2": 89.76,
+      "capital": "Bargas",
+      "distanceKm": 75.3,
+      "densityPerKm2": 124.0,
+      "roadKm": 85.6,
+      "roadMinutes": 67,
+      "snappedMetres": 22
+    },
+    "Belvís de la Jara": {
+      "population": 1430,
+      "areaKm2": 114.02,
+      "capital": "Belvís de la Jara",
+      "distanceKm": 142.5,
+      "densityPerKm2": 12.5,
+      "roadKm": 170.9,
+      "roadMinutes": 127,
+      "snappedMetres": 10
+    },
+    "Borox": {
+      "population": 4295,
+      "areaKm2": 60.05,
+      "capital": "Borox",
+      "distanceKm": 54.0,
+      "densityPerKm2": 71.5,
+      "roadKm": 69.5,
+      "roadMinutes": 62,
+      "snappedMetres": 0
+    },
+    "Buenaventura": {
+      "population": 376,
+      "areaKm2": 35.93,
+      "capital": "Buenaventura",
+      "distanceKm": 111.5,
+      "densityPerKm2": 10.5,
+      "roadKm": 165.0,
+      "roadMinutes": 123,
+      "snappedMetres": 7
+    },
+    "Burguillos de Toledo": {
+      "population": 3744,
+      "areaKm2": 28.43,
+      "capital": "Burguillos de Toledo",
+      "distanceKm": 89.1,
+      "densityPerKm2": 131.7,
+      "roadKm": 102.0,
+      "roadMinutes": 78,
+      "snappedMetres": 18
+    },
+    "Burujón": {
+      "population": 1329,
+      "areaKm2": 35.45,
+      "capital": "Burujón",
+      "distanceKm": 91.7,
+      "densityPerKm2": 37.5,
+      "roadKm": 120.7,
+      "roadMinutes": 96,
+      "snappedMetres": 15
+    },
+    "Cabañas de la Sagra": {
+      "population": 2135,
+      "areaKm2": 16.4,
+      "capital": "Cabañas de la Sagra",
+      "distanceKm": 65.9,
+      "densityPerKm2": 130.2,
+      "roadKm": 75.2,
+      "roadMinutes": 60,
+      "snappedMetres": 8
+    },
+    "Cabañas de Yepes": {
+      "population": 306,
+      "areaKm2": 17.97,
+      "capital": "Cabañas de Yepes",
+      "distanceKm": 73.6,
+      "densityPerKm2": 17.0,
+      "roadKm": 87.1,
+      "roadMinutes": 74,
+      "snappedMetres": 6
+    },
+    "Cabezamesada": {
+      "population": 345,
+      "areaKm2": 59.83,
+      "capital": "Cabezamesada",
+      "distanceKm": 92.7,
+      "densityPerKm2": 5.8,
+      "roadKm": 127.9,
+      "roadMinutes": 96,
+      "snappedMetres": 17
+    },
+    "Calera y Chozas": {
+      "population": 4768,
+      "areaKm2": 219.04,
+      "capital": "Calera y Chozas",
+      "distanceKm": 136.6,
+      "densityPerKm2": 21.8,
+      "roadKm": 164.6,
+      "roadMinutes": 116,
+      "snappedMetres": 7
+    },
+    "Caleruela": {
+      "population": 201,
+      "areaKm2": 9.42,
+      "capital": "Caleruela",
+      "distanceKm": 157.2,
+      "densityPerKm2": 21.3,
+      "roadKm": 186.6,
+      "roadMinutes": 130,
+      "snappedMetres": 7
+    },
+    "Calzada de Oropesa": {
+      "population": 518,
+      "areaKm2": 142.17,
+      "capital": "Calzada de Oropesa",
+      "distanceKm": 157.8,
+      "densityPerKm2": 3.6,
+      "roadKm": 186.2,
+      "roadMinutes": 127,
+      "snappedMetres": 9
+    },
+    "Camarena": {
+      "population": 4634,
+      "areaKm2": 66.14,
+      "capital": "Camarena",
+      "distanceKm": 65.6,
+      "densityPerKm2": 70.1,
+      "roadKm": 91.0,
+      "roadMinutes": 83,
+      "snappedMetres": 7
+    },
+    "Camarenilla": {
+      "population": 605,
+      "areaKm2": 24.32,
+      "capital": "Camarenilla",
+      "distanceKm": 70.1,
+      "densityPerKm2": 24.9,
+      "roadKm": 93.5,
+      "roadMinutes": 75,
+      "snappedMetres": 11
+    },
+    "Camuñas": {
+      "population": 1749,
+      "areaKm2": 102.03,
+      "capital": "Camuñas",
+      "distanceKm": 125.3,
+      "densityPerKm2": 17.1,
+      "roadKm": 143.5,
+      "roadMinutes": 105,
+      "snappedMetres": 6
+    },
+    "Cardiel de los Montes": {
+      "population": 392,
+      "areaKm2": 24.31,
+      "capital": "Cardiel de los Montes",
+      "distanceKm": 102.4,
+      "densityPerKm2": 16.1,
+      "roadKm": 128.2,
+      "roadMinutes": 93,
+      "snappedMetres": 9
+    },
+    "Carmena": {
+      "population": 849,
+      "areaKm2": 46.7,
+      "capital": "Carmena",
+      "distanceKm": 93.1,
+      "densityPerKm2": 18.2,
+      "roadKm": 114.9,
+      "roadMinutes": 88,
+      "snappedMetres": 16
+    },
+    "Carranque": {
+      "population": 5419,
+      "areaKm2": 24.73,
+      "capital": "Carranque",
+      "distanceKm": 47.9,
+      "densityPerKm2": 219.1,
+      "roadKm": 58.4,
+      "roadMinutes": 54,
+      "snappedMetres": 19
+    },
+    "Carriches": {
+      "population": 270,
+      "areaKm2": 18.67,
+      "capital": "Carriches",
+      "distanceKm": 95.9,
+      "densityPerKm2": 14.5,
+      "roadKm": 115.9,
+      "roadMinutes": 89,
+      "snappedMetres": 12
+    },
+    "Casarrubios del Monte": {
+      "population": 7174,
+      "areaKm2": 92.42,
+      "capital": "Casarrubios del Monte",
+      "distanceKm": 53.3,
+      "densityPerKm2": 77.6,
+      "roadKm": 71.3,
+      "roadMinutes": 60,
+      "snappedMetres": 12
+    },
+    "Casasbuenas": {
+      "population": 193,
+      "areaKm2": 30.46,
+      "capital": "Casasbuenas",
+      "distanceKm": 97.3,
+      "densityPerKm2": 6.3,
+      "roadKm": 117.6,
+      "roadMinutes": 93,
+      "snappedMetres": 11
+    },
+    "Castillo de Bayuela": {
+      "population": 937,
+      "areaKm2": 37.32,
+      "capital": "Castillo de Bayuela",
+      "distanceKm": 102.6,
+      "densityPerKm2": 25.1,
+      "roadKm": 133.4,
+      "roadMinutes": 99,
+      "snappedMetres": 10
+    },
+    "Cazalegas": {
+      "population": 2123,
+      "areaKm2": 29.52,
+      "capital": "Cazalegas",
+      "distanceKm": 107.3,
+      "densityPerKm2": 71.9,
+      "roadKm": 128.0,
+      "roadMinutes": 91,
+      "snappedMetres": 8
+    },
+    "Cebolla": {
+      "population": 3238,
+      "areaKm2": 36.77,
+      "capital": "Cebolla",
+      "distanceKm": 104.4,
+      "densityPerKm2": 88.1,
+      "roadKm": 126.0,
+      "roadMinutes": 98,
+      "snappedMetres": 15
+    },
+    "Cedillo del Condado": {
+      "population": 4426,
+      "areaKm2": 26.53,
+      "capital": "Cedillo del Condado",
+      "distanceKm": 54.3,
+      "densityPerKm2": 166.8,
+      "roadKm": 69.2,
+      "roadMinutes": 57,
+      "snappedMetres": 10
+    },
+    "Cervera de los Montes": {
+      "population": 497,
+      "areaKm2": 31.69,
+      "capital": "Cervera de los Montes",
+      "distanceKm": 114.6,
+      "densityPerKm2": 15.7,
+      "roadKm": 148.1,
+      "roadMinutes": 105,
+      "snappedMetres": 9
+    },
+    "Chozas de Canales": {
+      "population": 4862,
+      "areaKm2": 32.69,
+      "capital": "Chozas de Canales",
+      "distanceKm": 61.0,
+      "densityPerKm2": 148.7,
+      "roadKm": 81.7,
+      "roadMinutes": 68,
+      "snappedMetres": 11
+    },
+    "Chueca": {
+      "population": 249,
+      "areaKm2": 11.12,
+      "capital": "Chueca",
+      "distanceKm": 94.6,
+      "densityPerKm2": 22.4,
+      "roadKm": 112.1,
+      "roadMinutes": 88,
+      "snappedMetres": 13
+    },
+    "Ciruelos": {
+      "population": 702,
+      "areaKm2": 22.94,
+      "capital": "Ciruelos",
+      "distanceKm": 67.7,
+      "densityPerKm2": 30.6,
+      "roadKm": 77.8,
+      "roadMinutes": 66,
+      "snappedMetres": 12
+    },
+    "Cobeja": {
+      "population": 2667,
+      "areaKm2": 17.66,
+      "capital": "Cobeja",
+      "distanceKm": 61.6,
+      "densityPerKm2": 151.0,
+      "roadKm": 72.8,
+      "roadMinutes": 64,
+      "snappedMetres": 18
+    },
+    "Cobisa": {
+      "population": 4510,
+      "areaKm2": 14.8,
+      "capital": "Cobisa",
+      "distanceKm": 89.3,
+      "densityPerKm2": 304.7,
+      "roadKm": 104.3,
+      "roadMinutes": 80,
+      "snappedMetres": 15
+    },
+    "Consuegra": {
+      "population": 9796,
+      "areaKm2": 358.49,
+      "capital": "Consuegra",
+      "distanceKm": 120.9,
+      "densityPerKm2": 27.3,
+      "roadKm": 146.6,
+      "roadMinutes": 109,
+      "snappedMetres": 14
+    },
+    "Corral de Almaguer": {
+      "population": 5329,
+      "areaKm2": 328.7,
+      "capital": "Corral de Almaguer",
+      "distanceKm": 96.1,
+      "densityPerKm2": 16.2,
+      "roadKm": 120.8,
+      "roadMinutes": 93,
+      "snappedMetres": 21
+    },
+    "Cuerva": {
+      "population": 1280,
+      "areaKm2": 37.51,
+      "capital": "Cuerva",
+      "distanceKm": 110.1,
+      "densityPerKm2": 34.1,
+      "roadKm": 129.0,
+      "roadMinutes": 104,
+      "snappedMetres": 16
+    },
+    "Domingo Pérez": {
+      "population": 396,
+      "areaKm2": 12.93,
+      "capital": "Domingo Pérez",
+      "distanceKm": 98.0,
+      "densityPerKm2": 30.6,
+      "roadKm": 116.9,
+      "roadMinutes": 85,
+      "snappedMetres": 11
+    },
+    "Dosbarrios": {
+      "population": 2236,
+      "areaKm2": 111.59,
+      "capital": "Dosbarrios",
+      "distanceKm": 75.0,
+      "densityPerKm2": 20.0,
+      "roadKm": 89.4,
+      "roadMinutes": 70,
+      "snappedMetres": 15
+    },
+    "El Campillo de la Jara": {
+      "population": 325,
+      "areaKm2": 88.06,
+      "capital": "El Campillo de la Jara",
+      "distanceKm": 161.6,
+      "densityPerKm2": 3.7,
+      "roadKm": 196.6,
+      "roadMinutes": 147,
+      "snappedMetres": 12
+    },
+    "El Carpio de Tajo": {
+      "population": 1870,
+      "areaKm2": 113.58,
+      "capital": "El Carpio de Tajo",
+      "distanceKm": 101.6,
+      "densityPerKm2": 16.5,
+      "roadKm": 122.0,
+      "roadMinutes": 95,
+      "snappedMetres": 10
+    },
+    "El Casar de Escalona": {
+      "population": 2123,
+      "areaKm2": 39.55,
+      "capital": "El Casar de Escalona",
+      "distanceKm": 94.5,
+      "densityPerKm2": 53.7,
+      "roadKm": 115.5,
+      "roadMinutes": 84,
+      "snappedMetres": 10
+    },
+    "El Puente del Arzobispo": {
+      "population": 1155,
+      "areaKm2": 0.98,
+      "capital": "El Puente del Arzobispo",
+      "distanceKm": 155.2,
+      "densityPerKm2": 1178.6,
+      "roadKm": 183.5,
+      "roadMinutes": 136,
+      "snappedMetres": 9
+    },
+    "El Real de San Vicente": {
+      "population": 974,
+      "areaKm2": 53.77,
+      "capital": "El Real de San Vicente",
+      "distanceKm": 101.1,
+      "densityPerKm2": 18.1,
+      "roadKm": 138.6,
+      "roadMinutes": 105,
+      "snappedMetres": 6
+    },
+    "El Romeral": {
+      "population": 549,
+      "areaKm2": 78.92,
+      "capital": "El Romeral",
+      "distanceKm": 94.9,
+      "densityPerKm2": 7.0,
+      "roadKm": 111.2,
+      "roadMinutes": 87,
+      "snappedMetres": 9
+    },
+    "El Toboso": {
+      "population": 1738,
+      "areaKm2": 143.94,
+      "capital": "El Toboso",
+      "distanceKm": 127.0,
+      "densityPerKm2": 12.1,
+      "roadKm": 154.9,
+      "roadMinutes": 117,
+      "snappedMetres": 16
+    },
+    "El Viso de San Juan": {
+      "population": 6215,
+      "areaKm2": 53.06,
+      "capital": "El Viso de San Juan",
+      "distanceKm": 51.5,
+      "densityPerKm2": 117.1,
+      "roadKm": 63.9,
+      "roadMinutes": 57,
+      "snappedMetres": 7
+    },
+    "Erustes": {
+      "population": 230,
+      "areaKm2": 9.52,
+      "capital": "Erustes",
+      "distanceKm": 98.9,
+      "densityPerKm2": 24.2,
+      "roadKm": 119.4,
+      "roadMinutes": 87,
+      "snappedMetres": 11
+    },
+    "Escalona": {
+      "population": 3807,
+      "areaKm2": 73.15,
+      "capital": "Escalona",
+      "distanceKm": 78.3,
+      "densityPerKm2": 52.0,
+      "roadKm": 111.8,
+      "roadMinutes": 84,
+      "snappedMetres": 16
+    },
+    "Escalonilla": {
+      "population": 1497,
+      "areaKm2": 50.95,
+      "capital": "Escalonilla",
+      "distanceKm": 92.5,
+      "densityPerKm2": 29.4,
+      "roadKm": 119.2,
+      "roadMinutes": 91,
+      "snappedMetres": 12
+    },
+    "Espinoso del Rey": {
+      "population": 418,
+      "areaKm2": 48.24,
+      "capital": "Espinoso del Rey",
+      "distanceKm": 140.0,
+      "densityPerKm2": 8.7,
+      "roadKm": 169.5,
+      "roadMinutes": 150,
+      "snappedMetres": 11
+    },
+    "Esquivias": {
+      "population": 5843,
+      "areaKm2": 25.07,
+      "capital": "Esquivias",
+      "distanceKm": 50.7,
+      "densityPerKm2": 233.1,
+      "roadKm": 64.9,
+      "roadMinutes": 59,
+      "snappedMetres": 10
+    },
+    "Fuensalida": {
+      "population": 12440,
+      "areaKm2": 68.17,
+      "capital": "Fuensalida",
+      "distanceKm": 73.9,
+      "densityPerKm2": 182.5,
+      "roadKm": 92.9,
+      "roadMinutes": 75,
+      "snappedMetres": 10
+    },
+    "Gálvez": {
+      "population": 3003,
+      "areaKm2": 55,
+      "capital": "Gálvez",
+      "distanceKm": 109.1,
+      "densityPerKm2": 54.6,
+      "roadKm": 127.7,
+      "roadMinutes": 100,
+      "snappedMetres": 8
+    },
+    "Garciotum": {
+      "population": 215,
+      "areaKm2": 22.73,
+      "capital": "Garciotum",
+      "distanceKm": 100.0,
+      "densityPerKm2": 9.5,
+      "roadKm": 135.0,
+      "roadMinutes": 102,
+      "snappedMetres": 9
+    },
+    "Gerindote": {
+      "population": 2788,
+      "areaKm2": 44.24,
+      "capital": "Gerindote",
+      "distanceKm": 86.5,
+      "densityPerKm2": 63.0,
+      "roadKm": 113.0,
+      "roadMinutes": 85,
+      "snappedMetres": 10
+    },
+    "Guadamur": {
+      "population": 1779,
+      "areaKm2": 37.83,
+      "capital": "Guadamur",
+      "distanceKm": 93.1,
+      "densityPerKm2": 47.0,
+      "roadKm": 111.8,
+      "roadMinutes": 86,
+      "snappedMetres": 9
+    },
+    "Herreruela de Oropesa": {
+      "population": 335,
+      "areaKm2": 10.54,
+      "capital": "Herreruela de Oropesa",
+      "distanceKm": 155.6,
+      "densityPerKm2": 31.8,
+      "roadKm": 184.7,
+      "roadMinutes": 127,
+      "snappedMetres": 6
+    },
+    "Hinojosa de San Vicente": {
+      "population": 388,
+      "areaKm2": 31.06,
+      "capital": "Hinojosa de San Vicente",
+      "distanceKm": 105.1,
+      "densityPerKm2": 12.5,
+      "roadKm": 142.0,
+      "roadMinutes": 109,
+      "snappedMetres": 12
+    },
+    "Hontanar": {
+      "population": 152,
+      "areaKm2": 151.77,
+      "capital": "Hontanar",
+      "distanceKm": 127.7,
+      "densityPerKm2": 1.0,
+      "roadKm": 151.8,
+      "roadMinutes": 127,
+      "snappedMetres": 6
+    },
+    "Hormigos": {
+      "population": 994,
+      "areaKm2": 27.48,
+      "capital": "Hormigos",
+      "distanceKm": 85.5,
+      "densityPerKm2": 36.2,
+      "roadKm": 110.4,
+      "roadMinutes": 84,
+      "snappedMetres": 9
+    },
+    "Huecas": {
+      "population": 877,
+      "areaKm2": 27.46,
+      "capital": "Huecas",
+      "distanceKm": 76.7,
+      "densityPerKm2": 31.9,
+      "roadKm": 97.0,
+      "roadMinutes": 80,
+      "snappedMetres": 15
+    },
+    "Huerta de Valdecarábanos": {
+      "population": 1780,
+      "areaKm2": 83,
+      "capital": "Huerta de Valdecarábanos",
+      "distanceKm": 76.0,
+      "densityPerKm2": 21.4,
+      "roadKm": 86.1,
+      "roadMinutes": 75,
+      "snappedMetres": 7
+    },
+    "Illán de Vacas": {
+      "population": 2,
+      "areaKm2": 9.15,
+      "capital": "Illán de Vacas",
+      "distanceKm": 101.7,
+      "densityPerKm2": 0.2,
+      "roadKm": 123.0,
+      "roadMinutes": 94,
+      "snappedMetres": 12
+    },
+    "Illescas": {
+      "population": 32113,
+      "areaKm2": 56.75,
+      "capital": "Illescas",
+      "distanceKm": 50.8,
+      "densityPerKm2": 565.9,
+      "roadKm": 60.2,
+      "roadMinutes": 51,
+      "snappedMetres": 11
+    },
+    "La Estrella": {
+      "population": 268,
+      "areaKm2": 77.23,
+      "capital": "La Estrella",
+      "distanceKm": 157.0,
+      "densityPerKm2": 3.5,
+      "roadKm": 189.0,
+      "roadMinutes": 150,
+      "snappedMetres": 9
+    },
+    "La Guardia": {
+      "population": 2175,
+      "areaKm2": 195.59,
+      "capital": "La Guardia",
+      "distanceKm": 85.3,
+      "densityPerKm2": 11.1,
+      "roadKm": 100.3,
+      "roadMinutes": 78,
+      "snappedMetres": 7
+    },
+    "La Iglesuela del Tiétar": {
+      "population": 451,
+      "areaKm2": 69.1,
+      "capital": "La Iglesuela del Tiétar",
+      "distanceKm": 101.5,
+      "densityPerKm2": 6.5,
+      "roadKm": 125.6,
+      "roadMinutes": 118,
+      "snappedMetres": 6
+    },
+    "La Mata": {
+      "population": 915,
+      "areaKm2": 19.18,
+      "capital": "La Mata",
+      "distanceKm": 96.2,
+      "densityPerKm2": 47.7,
+      "roadKm": 115.4,
+      "roadMinutes": 87,
+      "snappedMetres": 11
+    },
+    "La Nava de Ricomalillo": {
+      "population": 521,
+      "areaKm2": 39.53,
+      "capital": "La Nava de Ricomalillo",
+      "distanceKm": 152.9,
+      "densityPerKm2": 13.2,
+      "roadKm": 186.4,
+      "roadMinutes": 137,
+      "snappedMetres": 15
+    },
+    "La Puebla de Almoradiel": {
+      "population": 4961,
+      "areaKm2": 106.13,
+      "capital": "La Puebla de Almoradiel",
+      "distanceKm": 114.1,
+      "densityPerKm2": 46.7,
+      "roadKm": 148.9,
+      "roadMinutes": 113,
+      "snappedMetres": 14
+    },
+    "La Puebla de Montalbán": {
+      "population": 8040,
+      "areaKm2": 141.34,
+      "capital": "La Puebla de Montalbán",
+      "distanceKm": 98.2,
+      "densityPerKm2": 56.9,
+      "roadKm": 126.1,
+      "roadMinutes": 99,
+      "snappedMetres": 14
+    },
+    "La Pueblanueva": {
+      "population": 2140,
+      "areaKm2": 122.33,
+      "capital": "La Pueblanueva",
+      "distanceKm": 114.0,
+      "densityPerKm2": 17.5,
+      "roadKm": 135.6,
+      "roadMinutes": 107,
+      "snappedMetres": 13
+    },
+    "La Torre de Esteban Hambrán": {
+      "population": 1937,
+      "areaKm2": 50.7,
+      "capital": "La Torre de Esteban Hambrán",
+      "distanceKm": 65.5,
+      "densityPerKm2": 38.2,
+      "roadKm": 80.8,
+      "roadMinutes": 64,
+      "snappedMetres": 12
+    },
+    "La Villa de Don Fadrique": {
+      "population": 3536,
+      "areaKm2": 83.16,
+      "capital": "La Villa de Don Fadrique",
+      "distanceKm": 109.1,
+      "densityPerKm2": 42.5,
+      "roadKm": 131.4,
+      "roadMinutes": 106,
+      "snappedMetres": 23
+    },
+    "Lagartera": {
+      "population": 1327,
+      "areaKm2": 81.19,
+      "capital": "Lagartera",
+      "distanceKm": 151.5,
+      "densityPerKm2": 16.3,
+      "roadKm": 179.6,
+      "roadMinutes": 124,
+      "snappedMetres": 9
+    },
+    "Las Herencias": {
+      "population": 793,
+      "areaKm2": 90.01,
+      "capital": "Las Herencias",
+      "distanceKm": 133.5,
+      "densityPerKm2": 8.8,
+      "roadKm": 154.1,
+      "roadMinutes": 117,
+      "snappedMetres": 8
+    },
+    "Las Ventas con Peña Aguilera": {
+      "population": 1140,
+      "areaKm2": 140.09,
+      "capital": "Las Ventas con Peña Aguilera",
+      "distanceKm": 116.0,
+      "densityPerKm2": 8.1,
+      "roadKm": 135.1,
+      "roadMinutes": 112,
+      "snappedMetres": 15
+    },
+    "Las Ventas de Retamosa": {
+      "population": 4176,
+      "areaKm2": 18.91,
+      "capital": "Las Ventas de Retamosa",
+      "distanceKm": 60.1,
+      "densityPerKm2": 220.8,
+      "roadKm": 75.0,
+      "roadMinutes": 58,
+      "snappedMetres": 15
+    },
+    "Las Ventas de San Julián": {
+      "population": 230,
+      "areaKm2": 6.53,
+      "capital": "Las Ventas de San Julián",
+      "distanceKm": 153.7,
+      "densityPerKm2": 35.2,
+      "roadKm": 189.8,
+      "roadMinutes": 135,
+      "snappedMetres": 12
+    },
+    "Layos": {
+      "population": 908,
+      "areaKm2": 18.23,
+      "capital": "Layos",
+      "distanceKm": 93.4,
+      "densityPerKm2": 49.8,
+      "roadKm": 110.7,
+      "roadMinutes": 87,
+      "snappedMetres": 6
+    },
+    "Lillo": {
+      "population": 2507,
+      "areaKm2": 151.4,
+      "capital": "Lillo",
+      "distanceKm": 95.6,
+      "densityPerKm2": 16.6,
+      "roadKm": 117.4,
+      "roadMinutes": 92,
+      "snappedMetres": 10
+    },
+    "Lominchar": {
+      "population": 2817,
+      "areaKm2": 22.26,
+      "capital": "Lominchar",
+      "distanceKm": 58.5,
+      "densityPerKm2": 126.5,
+      "roadKm": 73.3,
+      "roadMinutes": 61,
+      "snappedMetres": 8
+    },
+    "Los Cerralbos": {
+      "population": 433,
+      "areaKm2": 40.15,
+      "capital": "Los Cerralbos",
+      "distanceKm": 101.6,
+      "densityPerKm2": 10.8,
+      "roadKm": 119.2,
+      "roadMinutes": 92,
+      "snappedMetres": 12
+    },
+    "Los Navalmorales": {
+      "population": 2157,
+      "areaKm2": 104.95,
+      "capital": "Los Navalmorales",
+      "distanceKm": 125.7,
+      "densityPerKm2": 20.6,
+      "roadKm": 152.0,
+      "roadMinutes": 125,
+      "snappedMetres": 12
+    },
+    "Los Navalucillos": {
+      "population": 1894,
+      "areaKm2": 356.04,
+      "capital": "Los Navalucillos",
+      "distanceKm": 130.6,
+      "densityPerKm2": 5.3,
+      "roadKm": 158.7,
+      "roadMinutes": 134,
+      "snappedMetres": 7
+    },
+    "Los Yébenes": {
+      "population": 5735,
+      "areaKm2": 676.16,
+      "capital": "Los Yébenes",
+      "distanceKm": 109.4,
+      "densityPerKm2": 8.5,
+      "roadKm": 137.1,
+      "roadMinutes": 105,
+      "snappedMetres": 7
+    },
+    "Lucillos": {
+      "population": 641,
+      "areaKm2": 40.55,
+      "capital": "Lucillos",
+      "distanceKm": 104.5,
+      "densityPerKm2": 15.8,
+      "roadKm": 124.5,
+      "roadMinutes": 91,
+      "snappedMetres": 10
+    },
+    "Madridejos": {
+      "population": 10071,
+      "areaKm2": 262.01,
+      "capital": "Madridejos",
+      "distanceKm": 120.1,
+      "densityPerKm2": 38.4,
+      "roadKm": 136.2,
+      "roadMinutes": 101,
+      "snappedMetres": 36
+    },
+    "Magán": {
+      "population": 4101,
+      "areaKm2": 29.24,
+      "capital": "Magán",
+      "distanceKm": 70.0,
+      "densityPerKm2": 140.3,
+      "roadKm": 82.4,
+      "roadMinutes": 68,
+      "snappedMetres": 11
+    },
+    "Malpica de Tajo": {
+      "population": 1694,
+      "areaKm2": 79.59,
+      "capital": "Malpica de Tajo",
+      "distanceKm": 106.5,
+      "densityPerKm2": 21.3,
+      "roadKm": 128.2,
+      "roadMinutes": 98,
+      "snappedMetres": 14
+    },
+    "Manzaneque": {
+      "population": 410,
+      "areaKm2": 12.22,
+      "capital": "Manzaneque",
+      "distanceKm": 102.4,
+      "densityPerKm2": 33.6,
+      "roadKm": 128.6,
+      "roadMinutes": 95,
+      "snappedMetres": 9
+    },
+    "Maqueda": {
+      "population": 503,
+      "areaKm2": 73.68,
+      "capital": "Maqueda",
+      "distanceKm": 82.9,
+      "densityPerKm2": 6.8,
+      "roadKm": 99.1,
+      "roadMinutes": 71,
+      "snappedMetres": 9
+    },
+    "Marjaliza": {
+      "population": 267,
+      "areaKm2": 65.79,
+      "capital": "Marjaliza",
+      "distanceKm": 112.5,
+      "densityPerKm2": 4.1,
+      "roadKm": 144.6,
+      "roadMinutes": 112,
+      "snappedMetres": 7
+    },
+    "Marrupe": {
+      "population": 162,
+      "areaKm2": 10.5,
+      "capital": "Marrupe",
+      "distanceKm": 111.3,
+      "densityPerKm2": 15.4,
+      "roadKm": 152.6,
+      "roadMinutes": 110,
+      "snappedMetres": 13
+    },
+    "Mascaraque": {
+      "population": 428,
+      "areaKm2": 65.61,
+      "capital": "Mascaraque",
+      "distanceKm": 93.8,
+      "densityPerKm2": 6.5,
+      "roadKm": 120.4,
+      "roadMinutes": 90,
+      "snappedMetres": 12
+    },
+    "Mazarambroz": {
+      "population": 1285,
+      "areaKm2": 216.03,
+      "capital": "Mazarambroz",
+      "distanceKm": 100.5,
+      "densityPerKm2": 5.9,
+      "roadKm": 115.5,
+      "roadMinutes": 93,
+      "snappedMetres": 10
+    },
+    "Mejorada": {
+      "population": 1389,
+      "areaKm2": 46.17,
+      "capital": "Mejorada",
+      "distanceKm": 122.2,
+      "densityPerKm2": 30.1,
+      "roadKm": 150.4,
+      "roadMinutes": 106,
+      "snappedMetres": 9
+    },
+    "Menasalbas": {
+      "population": 2471,
+      "areaKm2": 179.44,
+      "capital": "Menasalbas",
+      "distanceKm": 115.3,
+      "densityPerKm2": 13.8,
+      "roadKm": 135.1,
+      "roadMinutes": 112,
+      "snappedMetres": 12
+    },
+    "Méntrida": {
+      "population": 6404,
+      "areaKm2": 83.01,
+      "capital": "Méntrida",
+      "distanceKm": 59.2,
+      "densityPerKm2": 77.1,
+      "roadKm": 77.3,
+      "roadMinutes": 62,
+      "snappedMetres": 8
+    },
+    "Mesegar de Tajo": {
+      "population": 202,
+      "areaKm2": 17.66,
+      "capital": "Mesegar de Tajo",
+      "distanceKm": 101.5,
+      "densityPerKm2": 11.4,
+      "roadKm": 124.3,
+      "roadMinutes": 94,
+      "snappedMetres": 9
+    },
+    "Miguel Esteban": {
+      "population": 4708,
+      "areaKm2": 92.96,
+      "capital": "Miguel Esteban",
+      "distanceKm": 122.9,
+      "densityPerKm2": 50.6,
+      "roadKm": 152.1,
+      "roadMinutes": 115,
+      "snappedMetres": 11
+    },
+    "Mocejón": {
+      "population": 5173,
+      "areaKm2": 30.64,
+      "capital": "Mocejón",
+      "distanceKm": 71.9,
+      "densityPerKm2": 168.8,
+      "roadKm": 86.2,
+      "roadMinutes": 72,
+      "snappedMetres": 2
+    },
+    "Mohedas de la Jara": {
+      "population": 412,
+      "areaKm2": 60.42,
+      "capital": "Mohedas de la Jara",
+      "distanceKm": 166.4,
+      "densityPerKm2": 6.8,
+      "roadKm": 200.1,
+      "roadMinutes": 163,
+      "snappedMetres": 12
+    },
+    "Montearagón": {
+      "population": 587,
+      "areaKm2": 11.97,
+      "capital": "Montearagón",
+      "distanceKm": 107.0,
+      "densityPerKm2": 49.0,
+      "roadKm": 127.7,
+      "roadMinutes": 98,
+      "snappedMetres": 5
+    },
+    "Montesclaros": {
+      "population": 372,
+      "areaKm2": 20.62,
+      "capital": "Montesclaros",
+      "distanceKm": 121.6,
+      "densityPerKm2": 18.0,
+      "roadKm": 163.8,
+      "roadMinutes": 126,
+      "snappedMetres": 14
+    },
+    "Mora": {
+      "population": 10004,
+      "areaKm2": 168.57,
+      "capital": "Mora",
+      "distanceKm": 96.7,
+      "densityPerKm2": 59.3,
+      "roadKm": 125.0,
+      "roadMinutes": 95,
+      "snappedMetres": 20
+    },
+    "Nambroca": {
+      "population": 5312,
+      "areaKm2": 82.08,
+      "capital": "Nambroca",
+      "distanceKm": 87.6,
+      "densityPerKm2": 64.7,
+      "roadKm": 104.2,
+      "roadMinutes": 80,
+      "snappedMetres": 27
+    },
+    "Navahermosa": {
+      "population": 3602,
+      "areaKm2": 129.79,
+      "capital": "Navahermosa",
+      "distanceKm": 124.5,
+      "densityPerKm2": 27.8,
+      "roadKm": 147.0,
+      "roadMinutes": 119,
+      "snappedMetres": 10
+    },
+    "Navalcán": {
+      "population": 1867,
+      "areaKm2": 60.12,
+      "capital": "Navalcán",
+      "distanceKm": 135.1,
+      "densityPerKm2": 31.1,
+      "roadKm": 176.0,
+      "roadMinutes": 131,
+      "snappedMetres": 7
+    },
+    "Navalmoralejo": {
+      "population": 55,
+      "areaKm2": 22.75,
+      "capital": "Navalmoralejo",
+      "distanceKm": 157.2,
+      "densityPerKm2": 2.4,
+      "roadKm": 193.3,
+      "roadMinutes": 148,
+      "snappedMetres": 7
+    },
+    "Navamorcuende": {
+      "population": 600,
+      "areaKm2": 110.81,
+      "capital": "Navamorcuende",
+      "distanceKm": 107.4,
+      "densityPerKm2": 5.4,
+      "roadKm": 161.1,
+      "roadMinutes": 119,
+      "snappedMetres": 10
+    },
+    "Noblejas": {
+      "population": 3935,
+      "areaKm2": 69.67,
+      "capital": "Noblejas",
+      "distanceKm": 64.7,
+      "densityPerKm2": 56.5,
+      "roadKm": 87.7,
+      "roadMinutes": 72,
+      "snappedMetres": 14
+    },
+    "Noez": {
+      "population": 1000,
+      "areaKm2": 34.22,
+      "capital": "Noez",
+      "distanceKm": 101.4,
+      "densityPerKm2": 29.2,
+      "roadKm": 120.7,
+      "roadMinutes": 95,
+      "snappedMetres": 8
+    },
+    "Nombela": {
+      "population": 897,
+      "areaKm2": 121.56,
+      "capital": "Nombela",
+      "distanceKm": 86.1,
+      "densityPerKm2": 7.4,
+      "roadKm": 121.2,
+      "roadMinutes": 95,
+      "snappedMetres": 9
+    },
+    "Novés": {
+      "population": 3483,
+      "areaKm2": 41.72,
+      "capital": "Novés",
+      "distanceKm": 78.2,
+      "densityPerKm2": 83.5,
+      "roadKm": 93.0,
+      "roadMinutes": 71,
+      "snappedMetres": 10
+    },
+    "Numancia de la Sagra": {
+      "population": 5641,
+      "areaKm2": 29.51,
+      "capital": "Numancia de la Sagra",
+      "distanceKm": 55.9,
+      "densityPerKm2": 191.2,
+      "roadKm": 64.2,
+      "roadMinutes": 53,
+      "snappedMetres": 20
+    },
+    "Nuño Gómez": {
+      "population": 170,
+      "areaKm2": 16.89,
+      "capital": "Nuño Gómez",
+      "distanceKm": 97.1,
+      "densityPerKm2": 10.1,
+      "roadKm": 138.1,
+      "roadMinutes": 107,
+      "snappedMetres": 9
+    },
+    "Ocaña": {
+      "population": 14775,
+      "areaKm2": 147.9,
+      "capital": "Ocaña",
+      "distanceKm": 66.4,
+      "densityPerKm2": 99.9,
+      "roadKm": 81.1,
+      "roadMinutes": 65,
+      "snappedMetres": 21
+    },
+    "Olías del Rey": {
+      "population": 8926,
+      "areaKm2": 40.03,
+      "capital": "Olías del Rey",
+      "distanceKm": 73.5,
+      "densityPerKm2": 223.0,
+      "roadKm": 84.6,
+      "roadMinutes": 67,
+      "snappedMetres": 11
+    },
+    "Ontígola": {
+      "population": 5006,
+      "areaKm2": 41.49,
+      "capital": "Ontígola",
+      "distanceKm": 60.7,
+      "densityPerKm2": 120.7,
+      "roadKm": 74.1,
+      "roadMinutes": 63,
+      "snappedMetres": 10
+    },
+    "Orgaz": {
+      "population": 2603,
+      "areaKm2": 154.1,
+      "capital": "Orgaz",
+      "distanceKm": 102.4,
+      "densityPerKm2": 16.9,
+      "roadKm": 128.4,
+      "roadMinutes": 96,
+      "snappedMetres": 9
+    },
+    "Oropesa": {
+      "population": 2562,
+      "areaKm2": 336.46,
+      "capital": "Oropesa",
+      "distanceKm": 149.0,
+      "densityPerKm2": 7.6,
+      "roadKm": 178.4,
+      "roadMinutes": 122,
+      "snappedMetres": 15
+    },
+    "Otero": {
+      "population": 437,
+      "areaKm2": 29.57,
+      "capital": "Otero",
+      "distanceKm": 96.9,
+      "densityPerKm2": 14.8,
+      "roadKm": 113.8,
+      "roadMinutes": 81,
+      "snappedMetres": 13
+    },
+    "Palomeque": {
+      "population": 1198,
+      "areaKm2": 22.28,
+      "capital": "Palomeque",
+      "distanceKm": 55.6,
+      "densityPerKm2": 53.8,
+      "roadKm": 75.2,
+      "roadMinutes": 61,
+      "snappedMetres": 12
+    },
+    "Pantoja": {
+      "population": 3626,
+      "areaKm2": 28.06,
+      "capital": "Pantoja",
+      "distanceKm": 58.8,
+      "densityPerKm2": 129.2,
+      "roadKm": 68.5,
+      "roadMinutes": 57,
+      "snappedMetres": 17
+    },
+    "Paredes de Escalona": {
+      "population": 130,
+      "areaKm2": 24.92,
+      "capital": "Paredes de Escalona",
+      "distanceKm": 78.1,
+      "densityPerKm2": 5.2,
+      "roadKm": 117.0,
+      "roadMinutes": 92,
+      "snappedMetres": 7
+    },
+    "Parrillas": {
+      "population": 341,
+      "areaKm2": 51.3,
+      "capital": "Parrillas",
+      "distanceKm": 133.2,
+      "densityPerKm2": 6.6,
+      "roadKm": 173.1,
+      "roadMinutes": 127,
+      "snappedMetres": 12
+    },
+    "Pelahustán": {
+      "population": 334,
+      "areaKm2": 44.34,
+      "capital": "Pelahustán",
+      "distanceKm": 92.1,
+      "densityPerKm2": 7.5,
+      "roadKm": 131.4,
+      "roadMinutes": 106,
+      "snappedMetres": 9
+    },
+    "Pepino": {
+      "population": 3270,
+      "areaKm2": 45.42,
+      "capital": "Pepino",
+      "distanceKm": 115.1,
+      "densityPerKm2": 72.0,
+      "roadKm": 145.2,
+      "roadMinutes": 102,
+      "snappedMetres": 11
+    },
+    "Polán": {
+      "population": 3944,
+      "areaKm2": 158.54,
+      "capital": "Polán",
+      "distanceKm": 96.1,
+      "densityPerKm2": 24.9,
+      "roadKm": 113.9,
+      "roadMinutes": 88,
+      "snappedMetres": 7
+    },
+    "Portillo de Toledo": {
+      "population": 2344,
+      "areaKm2": 20.04,
+      "capital": "Portillo de Toledo",
+      "distanceKm": 74.2,
+      "densityPerKm2": 117.0,
+      "roadKm": 90.5,
+      "roadMinutes": 71,
+      "snappedMetres": 11
+    },
+    "Puerto de San Vicente": {
+      "population": 148,
+      "areaKm2": 46.64,
+      "capital": "Puerto de San Vicente",
+      "distanceKm": 170.5,
+      "densityPerKm2": 3.2,
+      "roadKm": 207.1,
+      "roadMinutes": 157,
+      "snappedMetres": 8
+    },
+    "Pulgar": {
+      "population": 1613,
+      "areaKm2": 38.6,
+      "capital": "Pulgar",
+      "distanceKm": 104.9,
+      "densityPerKm2": 41.8,
+      "roadKm": 122.9,
+      "roadMinutes": 98,
+      "snappedMetres": 9
+    },
+    "Quero": {
+      "population": 1024,
+      "areaKm2": 104.38,
+      "capital": "Quero",
+      "distanceKm": 119.8,
+      "densityPerKm2": 9.8,
+      "roadKm": 145.2,
+      "roadMinutes": 119,
+      "snappedMetres": 21
+    },
+    "Quintanar de la Orden": {
+      "population": 11161,
+      "areaKm2": 87.87,
+      "capital": "Quintanar de la Orden",
+      "distanceKm": 117.3,
+      "densityPerKm2": 127.0,
+      "roadKm": 144.4,
+      "roadMinutes": 108,
+      "snappedMetres": 12
+    },
+    "Quismondo": {
+      "population": 1826,
+      "areaKm2": 15.43,
+      "capital": "Quismondo",
+      "distanceKm": 76.9,
+      "densityPerKm2": 118.3,
+      "roadKm": 92.2,
+      "roadMinutes": 68,
+      "snappedMetres": 11
+    },
+    "Recas": {
+      "population": 5183,
+      "areaKm2": 31.11,
+      "capital": "Recas",
+      "distanceKm": 63.1,
+      "densityPerKm2": 166.6,
+      "roadKm": 77.0,
+      "roadMinutes": 63,
+      "snappedMetres": 9
+    },
+    "Retamoso de la Jara": {
+      "population": 110,
+      "areaKm2": 48.24,
+      "capital": "Retamoso de la Jara",
+      "distanceKm": 131.2,
+      "densityPerKm2": 2.3,
+      "roadKm": 156.4,
+      "roadMinutes": 132,
+      "snappedMetres": 5
+    },
+    "Rielves": {
+      "population": 870,
+      "areaKm2": 32.65,
+      "capital": "Rielves",
+      "distanceKm": 81.0,
+      "densityPerKm2": 26.6,
+      "roadKm": 101.3,
+      "roadMinutes": 79,
+      "snappedMetres": 8
+    },
+    "Robledo del Mazo": {
+      "population": 252,
+      "areaKm2": 136.68,
+      "capital": "Robledo del Mazo",
+      "distanceKm": 150.7,
+      "densityPerKm2": 1.8,
+      "roadKm": 200.4,
+      "roadMinutes": 158,
+      "snappedMetres": 7
+    },
+    "San Bartolomé de las Abiertas": {
+      "population": 603,
+      "areaKm2": 56.86,
+      "capital": "San Bartolomé de las Abiertas",
+      "distanceKm": 122.4,
+      "densityPerKm2": 10.6,
+      "roadKm": 145.6,
+      "roadMinutes": 116,
+      "snappedMetres": 9
+    },
+    "San Martín de Montalbán": {
+      "population": 782,
+      "areaKm2": 133.03,
+      "capital": "San Martín de Montalbán",
+      "distanceKm": 114.2,
+      "densityPerKm2": 5.9,
+      "roadKm": 141.2,
+      "roadMinutes": 114,
+      "snappedMetres": 5
+    },
+    "San Martín de Pusa": {
+      "population": 604,
+      "areaKm2": 104.54,
+      "capital": "San Martín de Pusa",
+      "distanceKm": 120.5,
+      "densityPerKm2": 5.8,
+      "roadKm": 143.9,
+      "roadMinutes": 114,
+      "snappedMetres": 12
+    },
+    "San Pablo de los Montes": {
+      "population": 1685,
+      "areaKm2": 100.05,
+      "capital": "San Pablo de los Montes",
+      "distanceKm": 127.2,
+      "densityPerKm2": 16.8,
+      "roadKm": 147.5,
+      "roadMinutes": 130,
+      "snappedMetres": 8
+    },
+    "San Román de los Montes": {
+      "population": 2111,
+      "areaKm2": 44.85,
+      "capital": "San Román de los Montes",
+      "distanceKm": 107.8,
+      "densityPerKm2": 47.1,
+      "roadKm": 144.9,
+      "roadMinutes": 104,
+      "snappedMetres": 7
+    },
+    "Santa Ana de Pusa": {
+      "population": 343,
+      "areaKm2": 19.44,
+      "capital": "Santa Ana de Pusa",
+      "distanceKm": 126.9,
+      "densityPerKm2": 17.6,
+      "roadKm": 157.8,
+      "roadMinutes": 130,
+      "snappedMetres": 8
+    },
+    "Santa Cruz de la Zarza": {
+      "population": 4186,
+      "areaKm2": 264.29,
+      "capital": "Santa Cruz de la Zarza",
+      "distanceKm": 72.8,
+      "densityPerKm2": 15.8,
+      "roadKm": 92.2,
+      "roadMinutes": 79,
+      "snappedMetres": 9
+    },
+    "Santa Cruz del Retamar": {
+      "population": 4037,
+      "areaKm2": 130.03,
+      "capital": "Santa Cruz del Retamar",
+      "distanceKm": 70.6,
+      "densityPerKm2": 31.0,
+      "roadKm": 84.3,
+      "roadMinutes": 64,
+      "snappedMetres": 10
+    },
+    "Santa Olalla": {
+      "population": 3558,
+      "areaKm2": 72.61,
+      "capital": "Santa Olalla",
+      "distanceKm": 89.5,
+      "densityPerKm2": 49.0,
+      "roadKm": 105.2,
+      "roadMinutes": 76,
+      "snappedMetres": 9
+    },
+    "Santo Domingo-Caudilla": {
+      "population": 1232,
+      "areaKm2": 53.8,
+      "capital": "Val de Santo Domingo",
+      "distanceKm": 83.9,
+      "densityPerKm2": 22.9,
+      "roadKm": 105.8,
+      "roadMinutes": 77,
+      "snappedMetres": 13
+    },
+    "Sartajada": {
+      "population": 99,
+      "areaKm2": 15.31,
+      "capital": "Sartajada",
+      "distanceKm": 105.6,
+      "densityPerKm2": 6.5,
+      "roadKm": 130.2,
+      "roadMinutes": 128,
+      "snappedMetres": 11
+    },
+    "Segurilla": {
+      "population": 1397,
+      "areaKm2": 22.77,
+      "capital": "Segurilla",
+      "distanceKm": 120.2,
+      "densityPerKm2": 61.4,
+      "roadKm": 151.1,
+      "roadMinutes": 107,
+      "snappedMetres": 12
+    },
+    "Seseña": {
+      "population": 30078,
+      "areaKm2": 71.41,
+      "capital": "Seseña",
+      "distanceKm": 49.6,
+      "densityPerKm2": 421.2,
+      "roadKm": 58.5,
+      "roadMinutes": 52,
+      "snappedMetres": 12
+    },
+    "Sevilleja de la Jara": {
+      "population": 622,
+      "areaKm2": 234.14,
+      "capital": "Sevilleja de la Jara",
+      "distanceKm": 157.0,
+      "densityPerKm2": 2.7,
+      "roadKm": 196.3,
+      "roadMinutes": 145,
+      "snappedMetres": 17
+    },
+    "Sonseca": {
+      "population": 11296,
+      "areaKm2": 59.93,
+      "capital": "Sonseca",
+      "distanceKm": 101.4,
+      "densityPerKm2": 188.5,
+      "roadKm": 116.3,
+      "roadMinutes": 91,
+      "snappedMetres": 16
+    },
+    "Sotillo de las Palomas": {
+      "population": 184,
+      "areaKm2": 18.85,
+      "capital": "Sotillo de las Palomas",
+      "distanceKm": 113.2,
+      "densityPerKm2": 9.8,
+      "roadKm": 155.9,
+      "roadMinutes": 114,
+      "snappedMetres": 12
+    },
+    "Talavera de la Reina": {
+      "population": 85138,
+      "areaKm2": 187.12,
+      "capital": "Talavera de la Reina",
+      "distanceKm": 121.6,
+      "densityPerKm2": 455.0,
+      "roadKm": 141.5,
+      "roadMinutes": 104,
+      "snappedMetres": 36
+    },
+    "Tembleque": {
+      "population": 2030,
+      "areaKm2": 223.07,
+      "capital": "Tembleque",
+      "distanceKm": 95.0,
+      "densityPerKm2": 9.1,
+      "roadKm": 110.4,
+      "roadMinutes": 82,
+      "snappedMetres": 54
+    },
+    "Toledo": {
+      "population": 86281,
+      "areaKm2": 232.14,
+      "capital": "Toledo",
+      "distanceKm": 84.0,
+      "densityPerKm2": 371.7,
+      "roadKm": 95.1,
+      "roadMinutes": 76,
+      "snappedMetres": 20
+    },
+    "Torralba de Oropesa": {
+      "population": 193,
+      "areaKm2": 23.45,
+      "capital": "Torralba de Oropesa",
+      "distanceKm": 146.5,
+      "densityPerKm2": 8.2,
+      "roadKm": 173.7,
+      "roadMinutes": 118,
+      "snappedMetres": 10
+    },
+    "Torrecilla de la Jara": {
+      "population": 221,
+      "areaKm2": 70.61,
+      "capital": "Torrecilla de la Jara",
+      "distanceKm": 135.2,
+      "densityPerKm2": 3.1,
+      "roadKm": 162.2,
+      "roadMinutes": 141,
+      "snappedMetres": 19
+    },
+    "Torrico": {
+      "population": 707,
+      "areaKm2": 33.53,
+      "capital": "Torrico",
+      "distanceKm": 157.6,
+      "densityPerKm2": 21.1,
+      "roadKm": 192.1,
+      "roadMinutes": 140,
+      "snappedMetres": 5
+    },
+    "Torrijos": {
+      "population": 14078,
+      "areaKm2": 17.39,
+      "capital": "Torrijos",
+      "distanceKm": 84.2,
+      "densityPerKm2": 809.5,
+      "roadKm": 110.3,
+      "roadMinutes": 80,
+      "snappedMetres": 43
+    },
+    "Totanés": {
+      "population": 377,
+      "areaKm2": 26.04,
+      "capital": "Totanés",
+      "distanceKm": 106.2,
+      "densityPerKm2": 14.5,
+      "roadKm": 126.9,
+      "roadMinutes": 100,
+      "snappedMetres": 8
+    },
+    "Turleque": {
+      "population": 690,
+      "areaKm2": 100.85,
+      "capital": "Turleque",
+      "distanceKm": 105.3,
+      "densityPerKm2": 6.8,
+      "roadKm": 125.5,
+      "roadMinutes": 94,
+      "snappedMetres": 11
+    },
+    "Ugena": {
+      "population": 5866,
+      "areaKm2": 15.48,
+      "capital": "Ugena",
+      "distanceKm": 48.5,
+      "densityPerKm2": 378.9,
+      "roadKm": 62.4,
+      "roadMinutes": 55,
+      "snappedMetres": 18
+    },
+    "Urda": {
+      "population": 2480,
+      "areaKm2": 217.82,
+      "capital": "Urda",
+      "distanceKm": 126.4,
+      "densityPerKm2": 11.4,
+      "roadKm": 163.5,
+      "roadMinutes": 125,
+      "snappedMetres": 17
+    },
+    "Valdeverdeja": {
+      "population": 566,
+      "areaKm2": 67.9,
+      "capital": "Valdeverdeja",
+      "distanceKm": 161.0,
+      "densityPerKm2": 8.3,
+      "roadKm": 196.9,
+      "roadMinutes": 145,
+      "snappedMetres": 7
+    },
+    "Valmojado": {
+      "population": 4804,
+      "areaKm2": 26.18,
+      "capital": "Valmojado",
+      "distanceKm": 54.8,
+      "densityPerKm2": 183.5,
+      "roadKm": 68.0,
+      "roadMinutes": 54,
+      "snappedMetres": 15
+    },
+    "Velada": {
+      "population": 2918,
+      "areaKm2": 144.83,
+      "capital": "Velada",
+      "distanceKm": 130.9,
+      "densityPerKm2": 20.1,
+      "roadKm": 158.4,
+      "roadMinutes": 112,
+      "snappedMetres": 8
+    },
+    "Villacañas": {
+      "population": 9568,
+      "areaKm2": 268.51,
+      "capital": "Villacañas",
+      "distanceKm": 105.5,
+      "densityPerKm2": 35.6,
+      "roadKm": 128.6,
+      "roadMinutes": 101,
+      "snappedMetres": 26
+    },
+    "Villafranca de los Caballeros": {
+      "population": 4927,
+      "areaKm2": 106.69,
+      "capital": "Villafranca de los Caballeros",
+      "distanceKm": 126.7,
+      "densityPerKm2": 46.2,
+      "roadKm": 152.3,
+      "roadMinutes": 115,
+      "snappedMetres": 27
+    },
+    "Villaluenga de la Sagra": {
+      "population": 4182,
+      "areaKm2": 27.01,
+      "capital": "Villaluenga de la Sagra",
+      "distanceKm": 62.7,
+      "densityPerKm2": 154.8,
+      "roadKm": 72.9,
+      "roadMinutes": 60,
+      "snappedMetres": 29
+    },
+    "Villamiel de Toledo": {
+      "population": 1081,
+      "areaKm2": 41.63,
+      "capital": "Villamiel de Toledo",
+      "distanceKm": 75.7,
+      "densityPerKm2": 26.0,
+      "roadKm": 99.8,
+      "roadMinutes": 78,
+      "snappedMetres": 20
+    },
+    "Villaminaya": {
+      "population": 506,
+      "areaKm2": 21.28,
+      "capital": "Villaminaya",
+      "distanceKm": 95.3,
+      "densityPerKm2": 23.8,
+      "roadKm": 120.3,
+      "roadMinutes": 90,
+      "snappedMetres": 17
+    },
+    "Villamuelas": {
+      "population": 619,
+      "areaKm2": 43.36,
+      "capital": "Villamuelas",
+      "distanceKm": 81.6,
+      "densityPerKm2": 14.3,
+      "roadKm": 98.2,
+      "roadMinutes": 90,
+      "snappedMetres": 10
+    },
+    "Villanueva de Alcardete": {
+      "population": 2965,
+      "areaKm2": 147.26,
+      "capital": "Villanueva de Alcardete",
+      "distanceKm": 110.3,
+      "densityPerKm2": 20.1,
+      "roadKm": 140.2,
+      "roadMinutes": 112,
+      "snappedMetres": 10
+    },
+    "Villanueva de Bogas": {
+      "population": 680,
+      "areaKm2": 57.44,
+      "capital": "Villanueva de Bogas",
+      "distanceKm": 91.6,
+      "densityPerKm2": 11.8,
+      "roadKm": 112.6,
+      "roadMinutes": 90,
+      "snappedMetres": 8
+    },
+    "Villarejo de Montalbán": {
+      "population": 79,
+      "areaKm2": 65.37,
+      "capital": "Villarejo de Montalbán",
+      "distanceKm": 118.1,
+      "densityPerKm2": 1.2,
+      "roadKm": 150.4,
+      "roadMinutes": 124,
+      "snappedMetres": 7
+    },
+    "Villarrubia de Santiago": {
+      "population": 2553,
+      "areaKm2": 155.29,
+      "capital": "Villarrubia de Santiago",
+      "distanceKm": 66.0,
+      "densityPerKm2": 16.4,
+      "roadKm": 87.9,
+      "roadMinutes": 75,
+      "snappedMetres": 8
+    },
+    "Villaseca de la Sagra": {
+      "population": 1900,
+      "areaKm2": 31.65,
+      "capital": "Villaseca de la Sagra",
+      "distanceKm": 68.6,
+      "densityPerKm2": 60.0,
+      "roadKm": 83.0,
+      "roadMinutes": 69,
+      "snappedMetres": 16
+    },
+    "Villasequilla": {
+      "population": 2637,
+      "areaKm2": 76.95,
+      "capital": "Villasequilla",
+      "distanceKm": 75.2,
+      "densityPerKm2": 34.3,
+      "roadKm": 91.5,
+      "roadMinutes": 81,
+      "snappedMetres": 9
+    },
+    "Villatobas": {
+      "population": 2857,
+      "areaKm2": 181.58,
+      "capital": "Villatobas",
+      "distanceKm": 76.2,
+      "densityPerKm2": 15.7,
+      "roadKm": 98.8,
+      "roadMinutes": 78,
+      "snappedMetres": 25
+    },
+    "Yeles": {
+      "population": 6802,
+      "areaKm2": 20.48,
+      "capital": "Yeles",
+      "distanceKm": 49.9,
+      "densityPerKm2": 332.1,
+      "roadKm": 60.5,
+      "roadMinutes": 53,
+      "snappedMetres": 12
+    },
+    "Yepes": {
+      "population": 5621,
+      "areaKm2": 84.97,
+      "capital": "Yepes",
+      "distanceKm": 72.0,
+      "densityPerKm2": 66.2,
+      "roadKm": 81.9,
+      "roadMinutes": 71,
+      "snappedMetres": 10
+    },
+    "Yuncler": {
+      "population": 5049,
+      "areaKm2": 17.56,
+      "capital": "Yuncler",
+      "distanceKm": 60.7,
+      "densityPerKm2": 287.5,
+      "roadKm": 70.9,
+      "roadMinutes": 58,
+      "snappedMetres": 12
+    },
+    "Yunclillos": {
+      "population": 815,
+      "areaKm2": 31.28,
+      "capital": "Yunclillos",
+      "distanceKm": 66.1,
+      "densityPerKm2": 26.1,
+      "roadKm": 79.8,
+      "roadMinutes": 66,
+      "snappedMetres": 23
+    },
+    "Yuncos": {
+      "population": 13156,
+      "areaKm2": 15.25,
+      "capital": "Yuncos",
+      "distanceKm": 55.5,
+      "densityPerKm2": 862.7,
+      "roadKm": 64.4,
+      "roadMinutes": 54,
+      "snappedMetres": 16
+    }
+  }
+}

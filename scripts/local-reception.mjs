@@ -1,4 +1,6 @@
-import data from '../content/local-reception.json' with { type: 'json' };
+import northernData from '../content/local-reception.json' with { type: 'json' };
+import centralData from '../content/central-reception.json' with {type:'json'};
+const data={...northernData,zones:{...northernData.zones,...centralData.zones},towns:{...northernData.towns,...centralData.towns}};
 import { provinces } from '../content/municipios.mjs';
 import {townRegionalSignals,provinceRegionalSignals,regionalServiceName,regionalSourceList,regionalReviewed} from './regional-television.mjs';
 
@@ -83,7 +85,7 @@ function channelFinder(town, signals) {
   return `<form class="tdt-finder" data-tdt-finder hidden aria-label="Consultar la frecuencia de una cadena en ${esc(town)}"><label for="tdt-cadena">¿Qué cadena necesitas sintonizar?</label><p id="tdt-finder-help">Selecciona la cadena para consultar su canal UHF, frecuencia o información de cobertura en ${esc(town)}.</p><div class="tdt-finder-controls"><select id="tdt-cadena" name="cadena" aria-describedby="tdt-finder-help" required><option value="">Selecciona una cadena</option>${regionalOptions}${options}</select><button type="submit">Ver frecuencia</button></div><p class="tdt-finder-result" data-tdt-result role="status" aria-live="polite" aria-atomic="true">Elige una cadena y pulsa «Ver frecuencia».</p></form>`;
 }
 function receptionSources(zones, signals=[]) {
-  const links = zones.map(zone=>`<a href="https://www.antenadigital.es/tdt/${slug(zone).replaceAll('-','')}.php">${esc(zone)} en AntenaDigital</a>`);
+  const links = zones.filter(zone=>!Object.hasOwn(centralData.zones,zone)).map(zone=>`<a href="https://www.antenadigital.es/tdt/${slug(zone).replaceAll('-','')}.php">${esc(zone)} en AntenaDigital</a>`);
   const regionalLinks=regionalSourceList(signals).map(source=>`<a href="${esc(source.url)}">${esc(source.label)}</a>`).join('');
   return `<div class="tdt-sources"><span>Plan y cadenas nacionales: <time datetime="${reviewed}">${reviewedLabel}</time></span><a href="${data.sources.plan}#ai-2">Plan de frecuencias</a><a href="${coverage}">Cobertura por código postal</a>${links.join('')}${regionalLinks?`<span>Autonómicas y locales: <time datetime="${regionalReviewed}">${regionalReviewed.split('-').reverse().join('/')}</time></span>${regionalLinks}`:''}</div>`;
 }

@@ -2,13 +2,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {guides,guideRoute,extraRoutes,serviceGuideLinks,GUIDE_CSS_PATH} from './service-guides.mjs';
+import {provinces,totalTowns} from '../content/municipios.mjs';
+import {isCentral,centralEditorial} from './central-towns.mjs';
 import {getPriorityLocalContent} from './priority-local-content.mjs';
 const root='dist',base='https://antenasabaso.com';
 const build=JSON.parse(fs.readFileSync(root+'/build-manifest.json'));
 const towns=JSON.parse(fs.readFileSync(root+'/local-pages-manifest.json'));
 const htmlFor=route=>fs.readFileSync(path.join(root,route.slice(1),'index.html'),'utf8');
 const hrefs=h=>[...h.matchAll(/href="([^"]+)"/g)].map(m=>m[1].replaceAll('&amp;','&'));
-assert.equal(guides.length,9);assert.equal(new Set(extraRoutes).size,10);assert.equal(build.htmlCount,1648);
+assert.equal(guides.length,12);assert.equal(new Set(extraRoutes).size,13);assert.equal(build.htmlCount,totalTowns+provinces.length+1+extraRoutes.length+4);
 const index=htmlFor("/servicios/");
 assert(htmlFor("/").includes('href="/servicios/">Guías técnicas'));
 for(const g of guides) for(const section of g.sections) assert(hrefs(index).includes(guideRoute(g)+"#"+section.id),section.id);
@@ -21,13 +23,14 @@ for(const g of guides){
  for(const [name,url] of g.sources)assert(hrefs(h).includes(url),name);
  for(const related of g.related)assert(hrefs(h).includes('/servicios/'+related+'/'));
  assert(!/aggregateRating|reviewCount|streetAddress|latitude|longitude/.test(h));
- for(const x of hrefs(h).filter(x=>x.startsWith('tel:')))assert.equal(x,'tel:+34670042626');
- for(const x of hrefs(h).filter(x=>x.startsWith('https://wa.me/')))assert.equal(new URL(x).pathname,'/34670042626');
+ for(const x of hrefs(h).filter(x=>x.startsWith('tel:')))assert(['tel:+34670042626','tel:+34614789945'].includes(x));
+ for(const x of hrefs(h).filter(x=>x.startsWith('https://wa.me/')))assert(['/34670042626','/34614789945'].includes(new URL(x).pathname));
  report.guides.push({route:guideRoute(g),sections:g.sections.length,faq:g.faq.length,ok:true});
 }
-assert.equal(towns.length,1624);
+assert.equal(towns.length,totalTowns);
 for(const t of towns){
  const h=htmlFor(t.path);
+ if(isCentral(t.provinceSlug)){assert(centralEditorial(t.provinceSlug,t.name)); assert(h.includes('id="caso-local"')); continue;}
  const displayName=getPriorityLocalContent(t.path)?.displayName||t.name;
  assert(h.includes('Antenas, porteros y otros servicios en '+displayName));
  let count=0;
@@ -52,6 +55,6 @@ const set=new Set(routes),links=new Map(routes.map(route=>[route,hrefs(htmlFor(r
 const distance=new Map([['/',0]]),queue=['/'];
 for(let i=0;i<queue.length;i++){const p=queue[i];for(const next of links.get(p)||[]){if(distance.has(next))continue;distance.set(next,distance.get(p)+1);queue.push(next);}}
 for(const r of routes)assert(distance.has(r)&&distance.get(r)<=2,'Ruta huérfana o lejana '+r);
-report.indexableRouteCount=routes.length;assert.equal(routes.length,1644);report.maxDepth=Math.max(...distance.values());report.ok=true;
+report.indexableRouteCount=routes.length;assert.equal(routes.length,totalTowns+provinces.length+1+extraRoutes.length);report.maxDepth=Math.max(...distance.values());report.ok=true;
 fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/service-guides-build.json',JSON.stringify(report,null,2));
 console.log('GUÍAS ABASO OK:',JSON.stringify(report));

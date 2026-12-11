@@ -882,3 +882,64 @@ h1,h2,h3,.breadcrumb,.legal-copy{overflow-wrap:anywhere}
 
 /* The guide catalogue is reachable even before JavaScript initializes. */
 @media(max-width:700px){.main-nav{grid-template-columns:repeat(5,minmax(0,1fr))}.main-nav a{overflow-wrap:anywhere}}
+
+/* Centro: una ficha clara, con caso editorial propio en vez de tarjetas repetidas. */
+.central-case,.central-province-panel{padding:clamp(32px,5vw,65px) 0;background:var(--paper);border-bottom:1px solid var(--line)}
+.central-case-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);align-items:start;gap:clamp(24px,5vw,64px)}
+.central-case h2,.central-province-panel h2{margin:10px 0 16px;color:var(--navy);font-size:clamp(25px,3.3vw,37px);line-height:1.22;overflow-wrap:anywhere}
+.central-case p,.central-province-panel p{line-height:1.75;font-size:17px}
+.central-guide-aside{background:white;border:1px solid var(--line);border-radius:12px;padding:22px;min-width:0}
+.central-guide-aside h3{color:var(--navy);font-size:21px;margin:0 0 10px}
+.central-guide-links{display:grid;grid-template-columns:1fr;gap:5px}
+.central-guide-links>a{display:flex;align-items:center;justify-content:space-between;gap:14px;color:var(--blue);font-weight:700;line-height:1.45;min-height:44px;border-bottom:1px solid var(--line);padding:8px 0;overflow-wrap:anywhere}
+.central-guide-links>a span{flex:none}
+.central-province-panel .central-guide-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px}
+.central-case-link{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;padding:12px 18px;border-radius:8px;font-weight:750;background:var(--navy);color:#fff;line-height:1.4}
+.central-distance strong{display:block;font-size:clamp(19px,2vw,24px);line-height:1.4}
+@media(max-width:800px){.central-case-grid{grid-template-columns:1fr}.central-province-panel .central-guide-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.central-province-panel .central-guide-links{grid-template-columns:1fr}.central-case p,.central-province-panel p{font-size:16px}}
+
+/* Abaso · contactos regionales, mismo lenguaje visual de la cabecera. */
+.zone-contact-footer.footer-contact-card{
+  width:min(100%,430px);max-width:100%;min-width:0;padding:19px 20px;
+  gap:0;border-radius:14px;align-self:start;
+}
+.zone-contact-footer-title{margin:0 0 5px;font-size:17px;line-height:1.35;color:#fff}
+.zone-contact-zone{min-width:0;padding:15px 0 16px;border-bottom:1px solid var(--line,#d9e1e7)}
+.zone-contact-zone:last-of-type{border-bottom:0}
+.zone-contact-footer .zone-contact-zone{border-bottom-color:rgba(255,255,255,.15)}
+.zone-contact-label{display:flex;align-items:center;gap:7px;flex-wrap:wrap;line-height:1.35;font-size:15px;color:var(--navy,#18324a)}
+.zone-contact-footer .zone-contact-label{color:#f5f8fb;font-size:14px}
+.zone-contact-badge{display:inline-flex;padding:3px 7px;border-radius:999px;background:#fff0c8;color:#5f4305;font-size:10px;font-weight:800;white-space:nowrap}
+.zone-contact-number{display:inline-block;color:var(--navy,#18324a);font-size:clamp(23px,6vw,27px);font-weight:900;letter-spacing:-.035em;line-height:1.2;margin:7px 0 12px;text-decoration:none}
+.zone-contact-footer .zone-contact-number{color:#fff;font-size:24px}
+.zone-contact-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;min-width:0}
+.zone-contact-actions a{display:flex;justify-content:center;align-items:center;text-decoration:none!important;font-size:15px;font-weight:800;min-height:46px;padding:10px 8px;border-radius:8px;line-height:1.25;white-space:normal;text-align:center;transition:background .18s ease}
+.zone-contact-actions .zone-contact-call{background:var(--navy,#18324a);color:#fff!important}
+.zone-contact-footer .zone-contact-actions .zone-contact-call{background:#fff;color:#18324a!important}
+.zone-contact-actions .zone-contact-wa{background:#126844;color:#fff!important}
+.zone-contact-actions .zone-contact-wa:hover{background:#0d5737}
+.zone-contact-preference{margin:10px 0 0;background:#e5f3e9;color:#164934;border-left:4px solid #24845a;border-radius:7px;padding:12px 13px;font-size:13px;line-height:1.45}
+.zone-contact-footer .zone-contact-preference{font-size:12px}
+.zone-contact-dialog:not([open]){display:none}
+.zone-contact-dialog[open]{position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,480px);max-width:none;max-height:90vh;max-height:90dvh;border:0;padding:0;border-radius:20px 20px 0 0;background:#fff;color:var(--navy,#18324a);box-shadow:0 -15px 65px #10253b3f;overflow:auto;overscroll-behavior:contain;box-sizing:border-box}
+.zone-contact-dialog::backdrop{background:rgba(15,27,40,.63)}
+.zone-contact-sheet{padding:20px clamp(15px,5vw,25px) calc(20px + env(safe-area-inset-bottom,0px));box-sizing:border-box;min-width:0}
+.zone-contact-sheet-head{display:flex;justify-content:space-between;gap:12px;align-items:center;padding-bottom:15px;border-bottom:1px solid var(--line,#d9e1e7)}
+.zone-contact-sheet-head h2{margin:0;line-height:1.18;font-size:clamp(20px,5.5vw,26px);letter-spacing:-.035em}
+.zone-contact-close{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border:0;border-radius:50%;background:#edf1f4;color:var(--navy,#18324a);font:inherit;font-size:28px;font-weight:700;line-height:1;cursor:pointer}
+.zone-contact-close:focus-visible,.zone-contact-actions a:focus-visible,.zone-contact-number:focus-visible,.zone-contact-launch:focus-visible{outline:3px solid #bd7b05;outline-offset:3px}
+html.zone-contact-open,html.zone-contact-open body{overflow:hidden;overscroll-behavior:none}
+#abaso-contactos{scroll-margin-top:20px;scroll-margin-bottom:calc(85px + env(safe-area-inset-bottom,0px))}
+@media(min-width:641px){.zone-contact-dialog[open]{inset:0;margin:auto;max-height:min(85vh,710px);max-height:min(85dvh,710px);border-radius:18px}}
+@media(max-width:900px){.zone-contact-footer.footer-contact-card{width:100%;max-width:640px}}
+@media(max-width:640px){
+  .mobile-bar.zone-contact-bar{grid-template-columns:minmax(0,1fr);gap:0;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))}
+  .mobile-bar.zone-contact-bar a.zone-contact-launch:last-child{gap:11px;background:var(--navy,#18324a)!important;color:#fff;border-radius:8px;font-size:15px;font-weight:900;text-decoration:none}
+  .zone-contact-launch span{font-size:18px;color:var(--amber,#ffce67)}
+}
+@media(max-width:360px){.zone-contact-footer.footer-contact-card{padding:14px}.zone-contact-sheet{padding-inline:16px}.zone-contact-actions{gap:8px}.zone-contact-label{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.zone-contact-actions a{transition:none}}
+.central-distance .route-attribution{font-size:11px;display:block;margin-top:10px;line-height:1.45;color:var(--muted)}
+.central-distance .route-attribution a{font-size:inherit;color:inherit;text-decoration:underline;display:inline}
+@media(min-width:641px) and (max-width:900px){.abaso-brand-family[data-brand-family="camaras"]{grid-column:1/-1}}

@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import data from '../content/local-reception.json' with {type:'json'};
+import north from '../content/local-reception.json' with {type:'json'};
+import center from '../content/central-reception.json' with {type:'json'};
+const data={zones:{...north.zones,...center.zones}};
 import {provinces,totalTowns} from '../content/municipios.mjs';
 import {townReception,frequencyMHz,distanceKm,nearestTowns,renderTownReception,renderProvinceReception,programmes} from '../scripts/local-reception.mjs';
 
@@ -9,7 +11,7 @@ test('every published municipality has a unique INE code, coordinates and comple
   for(const p of provinces) for(const town of p.towns){
     const r=townReception(p.slug,town);
     assert.match(r.ine,/^\d{5}$/);assert(!codes.has(r.ine));codes.add(r.ine);
-    assert(r.coordinates[0]>40 && r.coordinates[0]<44);
+    assert(r.coordinates[0]>39 && r.coordinates[0]<44);
     assert(r.coordinates[1]>-8 && r.coordinates[1]<0);
     assert(r.zones.length>0);
     for(const z of r.zones){assert.equal(data.zones[z].length,8);for(const c of data.zones[z])assert(c>=21&&c<=48);}

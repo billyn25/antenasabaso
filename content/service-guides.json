@@ -539,6 +539,14 @@
         ]
       },
       {
+        "id": "potencia-contratada",
+        "heading": "Se va la luz al poner varios aparatos: potencia contratada o avería",
+        "paragraphs": [
+          "Cuando se produce un corte al coincidir el horno, la climatización y otros electrodomésticos de consumo elevado, una posibilidad es que haya actuado el control de potencia del suministro, que en instalaciones con contador inteligente puede estar integrado en el propio contador. No significa por sí solo que el diferencial o un magnetotérmico estén averiados.",
+          "Indica qué aparatos estaban funcionando y si la falta de luz afecta a toda la vivienda o solamente a un circuito. Si un automático salta repetidamente, puede existir una sobrecarga o una avería del circuito; si actúa el diferencial, debe investigarse una posible derivación o un defecto de aislamiento. La causa se determina tras revisar el suministro y la instalación. No manipules contadores, precintos ni protecciones y no aumentes la potencia contratada como sustituto de un diagnóstico."
+        ]
+      },
+      {
         "id": "diferencial",
         "heading": "El diferencial baja solo, salta por la noche o no se mantiene arriba",
         "paragraphs": [
@@ -620,7 +628,9 @@
       "control-accesos-rfid-mifare",
       "porteros-automaticos",
       "amplificadores-antena",
-      "danos-antena-portero-seguro"
+      "danos-antena-portero-seguro",
+      "instalacion-camaras-seguridad",
+      "instalacion-starlink"
     ],
     "sources": [
       [
@@ -630,6 +640,10 @@
       [
         "Schneider Electric: protección mediante automáticos y magnetotérmicos",
         "https://www.se.com/es/es/faqs/FAQ000262703/"
+      ],
+      [
+        "e-distribución: cortes de suministro y control de potencia contratada",
+        "https://www.edistribucion.com/content/edistribucion/es/averias/averias-luz.html"
       ]
     ]
   },
@@ -819,6 +833,350 @@
       [
         "Consorcio de Compensación de Seguros: documentación para solicitar indemnización por riesgos extraordinarios",
         "https://www.consorseguros.es/ambitos-de-actividad/seguros-de-riesgos-extraordinarios/solicitud-de-indemnizacion"
+      ]
+    ]
+  },
+  {
+    "slug": "instalacion-camaras-seguridad",
+    "name": "Instalación de cámaras de seguridad en viviendas y garajes",
+    "title": "Instalación de cámaras de seguridad y videovigilancia | Abaso",
+    "description": "Instalación de cámaras IP, PoE o WiFi para viviendas, garajes y comunidades. Grabación, visión nocturna y acceso móvil según el equipo y la conexión.",
+    "intro": "Una buena instalación de videovigilancia empieza por decidir qué zonas propias necesitas proteger y cómo quieres consultar las imágenes. En Antenas Abaso valoramos cámaras, cableado, grabador y conectividad según el inmueble y las condiciones de uso, en lugar de recomendar un kit igual para todos.",
+    "image": null,
+    "imageAlt": "",
+    "sections": [
+      {
+        "id": "viviendas",
+        "heading": "Cámaras para viviendas, chalets y segundas residencias",
+        "paragraphs": [
+          "En una vivienda unifamiliar suele interesar proteger los accesos propios, el porche o el garaje. Una cámara para interior no tiene necesariamente la protección ambiental que exige una fachada expuesta a lluvia, polvo o sol. Conviene determinar primero qué imágenes necesitas obtener, el espacio disponible y las condiciones de iluminación de cada zona.",
+          "Si utilizas una aplicación para consultar la vivienda cuando estás fuera, comprueba qué funciones incluye el modelo, si requiere Internet y si el almacenamiento depende de una tarjeta, un grabador o una suscripción. El presupuesto puede distinguir el equipo de los servicios contratados aparte."
+        ]
+      },
+      {
+        "id": "garajes-comunidades",
+        "heading": "Videovigilancia en garajes y comunidades de vecinos",
+        "paragraphs": [
+          "En un garaje colectivo importan las entradas compartidas, el espacio de maniobra y la iluminación cambiante al abrir la puerta. Las rampas y el paso de vehículos pueden producir contraluces o reflejos. Valoramos equipos adecuados a la iluminación real y una conexión estable, y comprobamos que el encuadre cumpla la finalidad acordada por la comunidad.",
+          "La instalación comunitaria requiere acuerdo previo de la junta de propietarios. Las imágenes deben limitarse a espacios autorizados, evitando las viviendas ajenas y la vía pública salvo la mínima franja imprescindible del acceso. Hay que informar de la videovigilancia, limitar quién puede consultar las imágenes y organizar su conservación conforme a la normativa. Para una cámara particular en una plaza, limita la captación a la plaza propia y, si es inevitable captar una franja mínima de zonas comunes, obtén la autorización previa de la junta y deja constancia en el acta."
+        ]
+      },
+      {
+        "id": "poe-wifi",
+        "heading": "Cámaras IP con PoE o conexión WiFi: diferencias prácticas",
+        "paragraphs": [
+          "Una cámara IP compatible con PoE recibe datos y alimentación por el mismo cable Ethernet desde un equipo compatible. Puede ser una opción conveniente para instalaciones fijas con varios puntos, siempre que el cableado, la capacidad disponible del equipo y las distancias se hayan previsto. No todas las cámaras IP admiten PoE.",
+          "WiFi evita tender un cable de datos hasta cada punto, pero la mayoría de cámaras necesitan igualmente alimentación eléctrica, salvo los modelos con batería u otra fuente adecuada. Una cámara que funciona junto al router puede perder conexión en un garaje separado o tras varios muros. En la visita se comprueba la cobertura y se decide si merece la pena una conexión cableada o inalámbrica."
+        ]
+      },
+      {
+        "id": "analogico-coaxial",
+        "heading": "Cámaras analógicas HD con cable coaxial: cuándo aprovechar una instalación anterior",
+        "paragraphs": [
+          "Una instalación analógica con cable coaxial no tiene que descartarse automáticamente. Existen tecnologías de alta definición sobre coaxial como HD-TVI, HDCVI y AHD, además de instalaciones antiguas CVBS. El grabador y la cámara deben admitir la misma señal, resolución y características; no basta con que el conector tenga el mismo aspecto.",
+          "Si hay canalizaciones difíciles de renovar, especialmente en garajes de comunidades o viviendas terminadas, revisamos el estado del cable y la alimentación antes de proponer una actualización. Se puede valorar una solución sobre coaxial si las pruebas lo permiten, o cableado de red nuevo si las necesidades de ampliación justifican ese cambio."
+        ]
+      },
+      {
+        "id": "dvr-nvr",
+        "heading": "DVR, XVR y NVR: qué elegir para renovar el grabador",
+        "paragraphs": [
+          "El DVR digitaliza y guarda señales procedentes de cámaras analógicas; un NVR registra flujos de vídeo de cámaras de red. Algunos grabadores XVR admiten varias tecnologías analógicas y determinados canales IP, con límites y funciones que dependen de la referencia. El número de entradas, los formatos compatibles y la capacidad de almacenamiento son aspectos diferentes.",
+          "Cuando falla el equipo antiguo, interesa inventariar las cámaras que funcionan y los canales que será necesario conservar o ampliar. Es posible renovar únicamente el grabador si las pruebas confirman la compatibilidad; no conviene comprar uno por número de canales sin comprobar el formato de vídeo. Algunas configuraciones disponen de funciones distintas según se conecten cámaras analógicas o IP."
+        ]
+      },
+      {
+        "id": "garaje-sin-wifi",
+        "heading": "Garaje sin WiFi ni Internet: visualización local o acceso desde el móvil",
+        "paragraphs": [
+          "Que un garaje no tenga WiFi no impide necesariamente instalar cámaras. Si existe suministro eléctrico y una red local cableada o un sistema de coaxial adecuado, se puede estudiar una grabación local con un monitor o equipo autorizado. No es necesario contratar acceso remoto si la comunidad solo precisa un registro local.",
+          "Para recibir imágenes fuera del garaje hay que valorar una conexión de datos adecuada. Los sótanos pueden tener cobertura móvil limitada; una tarjeta SIM no garantiza la comunicación. Antes de presupuestar acceso remoto revisamos el servicio disponible, sin prometer avisos en tiempo real cuando el lugar carece de una conexión suficiente."
+        ]
+      },
+      {
+        "id": "grabacion",
+        "heading": "Grabador NVR, memoria y grabación sin depender de Internet",
+        "paragraphs": [
+          "Un sistema IP con grabador NVR compatible puede guardar imágenes localmente mientras la red interna y la alimentación permanecen operativas. El acceso desde fuera del inmueble depende además de la conexión disponible. No hay que confundir el fallo de la aplicación en el móvil con que se hayan dejado de guardar todas las grabaciones.",
+          "La duración de las imágenes guardadas depende de la capacidad de almacenamiento, el número de cámaras, la configuración de grabación y las limitaciones legales aplicables. Antes de elegir el disco o una suscripción, aclara si buscas secuencias de determinados eventos o grabación continua cuando sea admisible. Entregamos una explicación del funcionamiento y de quién puede consultar el equipo."
+        ]
+      },
+      {
+        "id": "marcas",
+        "heading": "Hikvision, Dahua, Uniview, Nivian y EZVIZ: cómo elegir",
+        "paragraphs": [
+          "Hikvision, Dahua y Uniview ofrecen gamas de cámaras IP y grabadores de red; existen NVR concretos de estas marcas con puertos PoE, como las familias Hikvision Q, Dahua Lite y Uniview Easy. Antes de combinar equipos de diferentes fabricantes hay que verificar los modelos, funciones y compatibilidad, sin dar por supuesto que cualquier cámara IP funciona con cualquier grabador.",
+          "Nivian tiene modelos WiFi domésticos que permiten utilizar memoria microSD o grabación en la nube, según el equipo. EZVIZ dispone también de cámaras conectadas, incluyendo modelos con batería y conectividad móvil 4G. No toda cámara de una marca incluye seguimiento, visión en color nocturna, detección diferenciada, batería, SIM o almacenamiento sin cuota. Es la referencia concreta la que debe responder a las necesidades de la instalación.",
+          "Tras el montaje, interesa entregar la cuenta de usuario al titular, revisar los permisos de acceso, configurar contraseñas propias y comprobar la visualización y la grabación. No es necesario compartir credenciales por un formulario para pedir un presupuesto."
+        ]
+      },
+      {
+        "id": "averias",
+        "heading": "Una cámara no da imagen o el móvil no recibe avisos",
+        "paragraphs": [
+          "Si falla una cámara mientras las demás siguen funcionando, anota cuándo empezó y si coincide con una reforma, cambio de router o corte de corriente. Si el grabador muestra imágenes pero el móvil no, comunica que el problema aparece en el acceso remoto. Son síntomas diferentes que permiten ajustar la visita.",
+          "Si ya existe CCTV en tu vivienda o comunidad, revisamos las referencias visibles antes de plantear recambios. Cuando el fallo está en la alimentación, el cableado o la conexión, no hay motivo para presupuestar todas las cámaras nuevas sin comprobarlo."
+        ]
+      }
+    ],
+    "intake": [
+      "Municipio, tipo de inmueble y zonas propias que necesitas proteger.",
+      "Número aproximado de cámaras, si existe un grabador y si dispones de electricidad e Internet.",
+      "Si es una instalación comunitaria, quién coordina la visita y la autorización de los trabajos."
+    ],
+    "budget": "Pide que el presupuesto separe cámaras y objetivos, alimentación, cableado, grabador y disco o memoria, instalación, configuración y comprobación final. Debe aclarar las posibles cuotas de aplicaciones, almacenamiento o conectividad móvil que no estén incluidas, así como los requisitos de acceso y las condiciones del inmueble.",
+    "faq": [
+      [
+        "¿Puedo instalar cámaras sin contratar un servicio de alarma?",
+        "Puede haber sistemas de videovigilancia con grabación propia y sin servicio de alarma. Algunas funciones remotas o de almacenamiento pueden tener suscripción según el modelo. Para vigilancia conectada a una central receptora hay que valorar el servicio y los requisitos aplicables por separado."
+      ],
+      [
+        "¿Una cámara WiFi funciona si falla Internet?",
+        "Depende del producto y de cómo se haya configurado. Algunos equipos siguen guardando localmente mientras tienen electricidad y conexión interna; las notificaciones remotas pueden dejar de llegar. Conviene comprobar el comportamiento del modelo concreto."
+      ],
+      [
+        "¿Puedo conservar las cámaras antiguas si cambio el grabador?",
+        "A veces sí. Hay que verificar si son IP o analógicas, las conexiones y la compatibilidad con el nuevo equipo, además de su estado. Pide que se revise antes de decidir una sustitución completa."
+      ]
+    ],
+    "related": [
+      "camaras-fincas-sin-luz",
+      "control-accesos-rfid-mifare",
+      "averias-electricas",
+      "videoporteros"
+    ],
+    "sources": [
+      [
+        "Hikvision: documentación oficial de NVR Q con PoE",
+        "https://assets.hikvision.com/prd/normal/all/doc/m000170489/es-es/DS-7604NI-Q1-4PE_Datasheet_20250627.pdf"
+      ],
+      [
+        "Dahua: grabador NVR Lite con cuatro puertos PoE",
+        "https://www.dahuasecurity.com/es/products/network-products/network-recorders/lite-series/nvr4-4ks3-series/nvr4104-p-4ks3"
+      ],
+      [
+        "Uniview: catálogo de grabadores Easy",
+        "https://www.uniview.com/es/Products/Network_Video_Recorders/Easy_Series/"
+      ],
+      [
+        "Nivian: ejemplo de cámara IP WiFi con memoria microSD",
+        "https://www.nivianhome.com/es/producto/nvs-ipc-0s2/"
+      ],
+      [
+        "EZVIZ: cámara de batería EB8 4G",
+        "https://www.ezviz.com/es/product/eb8-4g/49627"
+      ],
+      [
+        "AEPD: videovigilancia en comunidades de propietarios",
+        "https://www.aepd.es/preguntas-frecuentes/8-videovigilancia/FAQ-0810-que-requisitos-son-necesarios-para-instalar-videocamaras-en-comunidades-de-vecinos"
+      ],
+      [
+        "AEPD: instalación de una cámara en una plaza de garaje",
+        "https://www.aepd.es/preguntas-frecuentes/8-videovigilancia/FAQ-0811-puedo-instalar-una-videocamara-en-mi-plaza-de-garaje"
+      ],
+      [
+        "Hikvision: guía de cámaras analógicas e IP y grabadores DVR",
+        "https://www.hikvision.com/content/dam/hikvision/es/cat%C3%A1logos-y-folletos/espa%C3%B1ol/Gu%C3%ADa-r%C3%A1pida-CCTV_Elige-c%C3%A1mara-en-5-pasos_HiWatch_ES.pdf"
+      ],
+      [
+        "Dahua: catálogo de cámaras HDCVI",
+        "https://www.dahuasecurity.com/es/products/hdcvi-products/hdcvi-cameras"
+      ],
+      [
+        "Uniview: catálogo oficial de grabadores XVR",
+        "https://www.uniview.com/es/Products/Digital_Video_Recorders/Digital_Video_Recorders/"
+      ]
+    ]
+  },
+  {
+    "slug": "camaras-fincas-sin-luz",
+    "name": "Cámaras 4G y solares para fincas sin luz o Internet",
+    "title": "Cámaras solares 4G para fincas sin luz ni WiFi | Antenas Abaso",
+    "description": "Videovigilancia de fincas y segundas residencias sin suministro eléctrico: cámaras 4G con SIM, batería, panel solar y opciones de grabación local.",
+    "intro": "Una finca sin red eléctrica ni fibra necesita resolver dos cuestiones distintas: cómo alimentar la cámara y cómo conectarla para recibir avisos. Las soluciones con batería, panel solar y SIM pueden ser útiles si el emplazamiento reúne las condiciones necesarias. Revisamos ambas antes de proponer el equipo.",
+    "image": null,
+    "imageAlt": "",
+    "sections": [
+      {
+        "id": "finca-sin-internet",
+        "heading": "Vigilar una finca rural sin fibra ni router WiFi",
+        "paragraphs": [
+          "Una cámara con módem 4G compatible puede utilizar una SIM con servicio de datos para transmitir imágenes y avisos sin depender de un router WiFi en la finca. Hay que comprobar la cobertura móvil disponible en el lugar y las condiciones del operador. Que un teléfono funcione en el pueblo no demuestra que la parcela tenga cobertura suficiente en todos sus puntos.",
+          "Cuando lo importante son determinados avisos y una consulta ocasional desde el móvil, el consumo de datos y de energía será diferente al de un sistema que transmite vídeo durante muchas horas. La elección depende del uso que se vaya a realizar, no solo de la resolución anunciada de la cámara."
+        ]
+      },
+      {
+        "id": "solar-bateria",
+        "heading": "Cámara con batería y panel solar: qué determina la autonomía",
+        "paragraphs": [
+          "La energía captada por un panel solar cambia con la orientación, las sombras, el tiempo y la época del año. A su vez, el consumo de una cámara puede aumentar con más grabaciones, avisos, iluminación nocturna o consultas remotas. Por eso no conviene garantizar una autonomía indefinida solo porque la batería se cargue con el sol.",
+          "En la valoración se comprueba el modelo y su panel compatible, la ubicación que recibe luz, la frecuencia esperada de uso y qué ocurre si hay varios días de baja producción. Cuando existen muchos puntos de vigilancia o se necesita grabación continua, puede ser más apropiada una alimentación dimensionada específicamente por un profesional."
+        ]
+      },
+      {
+        "id": "modelo",
+        "heading": "Qué soluciones existen: EZVIZ y Nivian como ejemplos",
+        "paragraphs": [
+          "La EZVIZ EB8 4G es un ejemplo de cámara con batería y red móvil 4G que admite paneles solares específicos compatibles. La SIM, su disponibilidad y las funciones de memoria dependen de la referencia, el mercado y las condiciones de servicio. Debe comprobarse que el modelo adquirido coincide con estas características.",
+          "La Nivian NVS-IPC-06-BAT es otro tipo de solución: emplea WiFi, batería y admite un panel solar compatible. Puede encajar donde no hay un enchufe en el punto de montaje pero sí cobertura WiFi, por ejemplo un espacio exterior próximo a una vivienda. No es equivalente a una cámara con SIM 4G. Esta distinción evita comprar una cámara autónoma en alimentación que no pueda enviar imágenes desde una finca aislada."
+        ]
+      },
+      {
+        "id": "limitaciones",
+        "heading": "Qué pasa si no hay señal móvil o se agota la batería",
+        "paragraphs": [
+          "Con un dispositivo específico que incluya almacenamiento local, podría seguir habiendo grabaciones aunque falle temporalmente la conexión móvil, mientras haya suficiente energía y el equipo esté configurado para ello. Los avisos en tiempo real necesitan conectividad. No todos los equipos graban de forma continua ni permiten recuperar las imágenes remotamente mientras están desconectados.",
+          "Si no hay una cobertura móvil aprovechable, se puede estudiar una solución de conectividad distinta, como acceso por satélite cuando exista disponibilidad y alimentación adecuada. También puede ser válido un sistema de grabación local sin consulta remota si se ajusta a tu necesidad. Evitamos garantizar conectividad o vigilancia permanente sin verificar las condiciones del lugar."
+        ]
+      },
+      {
+        "id": "garaje-sin-corriente",
+        "heading": "Cámaras con batería para garajes o trasteros sin enchufe",
+        "paragraphs": [
+          "En una plaza o trastero donde no hay un enchufe propio, una cámara de batería puede ser una alternativa si el modelo y las autorizaciones lo permiten. Un panel solar no suele aportar energía suficiente dentro de un garaje cerrado. Hay que prever recargas y verificar que el uso no afecte a zonas comunes ajenas a la finalidad acordada.",
+          "Un equipo WiFi con batería sigue necesitando una red para las funciones remotas. Si tampoco hay WiFi ni cobertura 4G, se puede valorar almacenamiento local cuando la solución concreta lo admita y la revisión presencial sea posible. No habrá notificación remota en tiempo real sin conectividad; si ese requisito es esencial, primero habrá que estudiar cómo dotar al espacio de conexión y energía."
+        ]
+      }
+    ],
+    "intake": [
+      "Municipio y tipo de finca o vivienda; qué accesos propios quieres vigilar.",
+      "Indica si existe electricidad, WiFi o cobertura de algún operador móvil en la parcela.",
+      "Aclara si quieres avisos de eventos, consulta puntual o grabación continua; eso influye en energía, memoria y datos."
+    ],
+    "budget": "El presupuesto debe identificar la cámara, panel y batería compatibles, soportes adecuados, configuración de grabación y aplicación, y cualquier coste de SIM, conectividad o almacenamiento. Si hace falta alimentación adicional o una red alternativa, conviene valorarla por separado antes de instalar.",
+    "faq": [
+      [
+        "¿Cámara 4G significa que no hay gastos de Internet?",
+        "No. Necesita una SIM o plan de datos adecuado para las funciones remotas. Comprueba los requisitos del producto y las condiciones del operador."
+      ],
+      [
+        "¿Una cámara solar graba necesariamente las 24 horas?",
+        "No. Algunas están pensadas para registrar eventos y ahorrar energía. La posibilidad de grabación continua depende del modelo, su configuración y la alimentación disponible."
+      ],
+      [
+        "¿Se puede colocar la cámara en cualquier punto de la finca?",
+        "Debe ser una ubicación autorizada, adecuada para el equipo y que respete la privacidad de terceros. La alimentación solar y, en su caso, la conectividad se comprueban en el emplazamiento antes de fijarla."
+      ]
+    ],
+    "related": [
+      "instalacion-camaras-seguridad",
+      "instalacion-starlink",
+      "averias-electricas"
+    ],
+    "sources": [
+      [
+        "EZVIZ: modelo de cámara EB8 4G",
+        "https://www.ezviz.com/es/product/eb8-4g/49627"
+      ],
+      [
+        "EZVIZ: características y autonomía según modelo",
+        "https://www.page.ezviz.com/batterycamera-es/"
+      ],
+      [
+        "Nivian: cámara WiFi con batería NVS-IPC-06-BAT",
+        "https://www.nivianhome.com/es/producto/nvs-ipc-06-bat/"
+      ],
+      [
+        "AEPD: obligaciones de la videovigilancia",
+        "https://www.aepd.es/preguntas-frecuentes/8-videovigilancia/FAQ-0802-que-obligaciones-se-deben-cumplir-para-la-instalacion-de-videocamaras"
+      ]
+    ]
+  },
+  {
+    "slug": "instalacion-starlink",
+    "name": "Instalación de antena Starlink e Internet por satélite",
+    "title": "Instalación de antena Starlink en viviendas y fincas | Abaso",
+    "description": "Montaje de Starlink para viviendas rurales y segundas residencias: revisión de obstáculos, soporte compatible, paso de cable y conexión del router.",
+    "intro": "El acceso a Internet por satélite puede ser una alternativa para viviendas donde la fibra o la conexión móvil no aportan el servicio esperado. Para instalar Starlink no basta con colocar el terminal en cualquier tejado: hay que comprobar la visibilidad del cielo, el soporte, el cableado, la alimentación y la cobertura WiFi interior.",
+    "image": null,
+    "imageAlt": "",
+    "sections": [
+      {
+        "id": "internet-rural",
+        "heading": "Starlink y otras alternativas de Internet para viviendas rurales",
+        "paragraphs": [
+          "Antes de invertir en una instalación por satélite, interesa consultar si en la dirección ya existe fibra, otra red fija o una conexión móvil con prestaciones suficientes. Los requisitos son diferentes si quieres una conexión principal para trabajar desde casa, una segunda residencia o una conexión de respaldo.",
+          "La disponibilidad y los planes de Starlink dependen de la dirección, el equipo y las condiciones del proveedor. El montaje del equipo es un trabajo distinto de la contratación mensual del servicio. No se garantiza una velocidad, una latencia o una disponibilidad exacta sin conocer el plan y las condiciones reales."
+        ]
+      },
+      {
+        "id": "visibilidad",
+        "heading": "Dónde colocar la antena Starlink y por qué importan los obstáculos",
+        "paragraphs": [
+          "A diferencia de una parabólica convencional orientada a un satélite geoestacionario de televisión, Starlink se comunica con satélites en movimiento y necesita una vista suficientemente despejada del cielo. Árboles, cornisas o construcciones cercanas pueden producir interrupciones periódicas.",
+          "Se puede utilizar la herramienta de comprobación de obstrucciones de su aplicación desde una posición segura para orientar la elección del emplazamiento. El técnico valora desde dónde realizar la comprobación, el tipo de cubierta o pared y la fijación compatible. No subas a una cubierta para buscar por tu cuenta el mejor punto."
+        ]
+      },
+      {
+        "id": "soporte-cableado",
+        "heading": "Montaje del soporte, cableado y entrada hasta el router",
+        "paragraphs": [
+          "Identificamos la generación del kit, los accesorios suministrados y qué tipo de soporte admite. No todos los equipos comparten conectores, medidas de soporte, cables o alimentación. Una instalación provisional apoyada sobre una superficie no es lo mismo que un montaje estable en una cubierta expuesta a viento y lluvia.",
+          "El presupuesto debe prever el recorrido del cable hasta el punto de alimentación y de conexión interior, evitando intervenciones innecesarias y teniendo en cuenta el paso por el inmueble. Las penetraciones y fijaciones se resuelven de acuerdo con el tipo de soporte y las instrucciones del equipo. Al finalizar comprobamos la conexión, el funcionamiento del terminal y el estado indicado por la aplicación."
+        ]
+      },
+      {
+        "id": "wifi-interior",
+        "heading": "Starlink tiene conexión pero el WiFi llega mal a otras habitaciones",
+        "paragraphs": [
+          "El enlace entre el terminal y el satélite no es lo mismo que la cobertura del router dentro de la vivienda. Si la conexión funciona cerca del router, pero una habitación en otra planta no tiene cobertura suficiente, puede ser necesario plantear cómo distribuir Internet por el interior en vez de mover la antena.",
+          "Para preparar la visita, indica el kit que tienes y dónde aparecen los cortes: en todos los dispositivos o solo en una estancia. En garajes, muros gruesos y edificaciones anexas es especialmente útil distinguir si la limitación está en el acceso a Internet o en la red doméstica."
+        ]
+      },
+      {
+        "id": "energia",
+        "heading": "¿Se puede usar Starlink en una finca sin suministro eléctrico?",
+        "paragraphs": [
+          "Starlink necesita una fuente de alimentación. Hay diferentes modelos, incluyendo equipos compactos con requisitos propios, pero ninguno se vuelve autónomo automáticamente por ser una conexión satelital. Si no hay red eléctrica, se debe valorar una batería o una alimentación adecuada según el modelo y las horas de utilización esperadas.",
+          "Si además vas a conectar videovigilancia u otros equipos, el consumo total de todos los dispositivos debe considerarse al diseñar la alimentación. Una cámara con batería y red móvil independiente puede ser más apropiada cuando solo buscas avisos puntuales. Para una conexión estable durante muchas horas, pide una valoración separada de energía y conectividad."
+        ]
+      }
+    ],
+    "intake": [
+      "Municipio, tipo de inmueble y si ya dispones del kit; indica el modelo o generación que figura en su caja o aplicación.",
+      "Si quieres instalación fija, cambio de ubicación o revisar interrupciones de una instalación existente.",
+      "Indica si hay alimentación eléctrica y dónde necesitas utilizar Internet dentro de la vivienda."
+    ],
+    "budget": "Diferencia el equipo y la suscripción del proveedor de la intervención de montaje. Solicita que el presupuesto concrete soporte, paso de cable, acceso, instalación interior, configuración y comprobaciones finales. Los accesorios deben corresponder a la generación del kit; si hay que ampliar WiFi o valorar una alimentación alternativa, identifica esa necesidad antes de concertar la intervención.",
+    "faq": [
+      [
+        "¿Es necesario cambiar mi antena TDT para instalar Starlink?",
+        "No son el mismo sistema. Starlink se utiliza para conexión a Internet por satélite y no sustituye directamente a la recepción TDT de una antena de televisión."
+      ],
+      [
+        "¿Hay que contratar Starlink para instalar una antena que ya he comprado?",
+        "El funcionamiento del servicio requiere un plan adecuado y un equipo asociado a la cuenta del titular. El propietario debe comprobar la disponibilidad y contratarlo con el proveedor. El montaje y la suscripción son conceptos distintos."
+      ],
+      [
+        "¿Se puede aprovechar un mástil de antena existente?",
+        "Solo si el soporte, su ubicación y las fijaciones son apropiados para el equipo elegido. Hay que verificar la estructura y la vista del cielo, no dar por hecho que cualquier mástil de televisión sirve."
+      ]
+    ],
+    "related": [
+      "camaras-fincas-sin-luz",
+      "antenas-parabolicas",
+      "averias-electricas"
+    ],
+    "sources": [
+      [
+        "Starlink: disponibilidad del servicio residencial",
+        "https://starlink.com/es/residential"
+      ],
+      [
+        "Starlink: comprobación de obstrucciones",
+        "https://starlink.com/en-150/support/article/bcbf0078-be81-d345-4bce-ebbcfa196f56"
+      ],
+      [
+        "Starlink: soportes y accesorios",
+        "https://starlink.com/es/support/article/b9532240-605d-a5b5-4859-f558f1e0cc97"
+      ],
+      [
+        "Starlink: consumo de los equipos",
+        "https://starlink.com/support/article/18836c7e-2d97-6153-fe67-c18427bd0558"
+      ],
+      [
+        "Starlink: guía de configuración Mini",
+        "https://starlink.com/es/support/article/2ac9f147-2938-d97b-5a39-bd1fc7f6fa10"
       ]
     ]
   }
