@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {provinces} from '../content/municipios.mjs';
-import {renderTownReception,renderProvinceReception,reviewed} from '../scripts/local-reception.mjs';
+import {renderTownReception,renderProvinceReception} from '../scripts/local-reception.mjs';
 
 const siteScript=fs.readFileSync(new URL('../site.js',import.meta.url),'utf8');
 function fixture(rows){
@@ -28,8 +28,8 @@ test('table frequencies are complete without JavaScript and the helper is initia
   assert(h.includes('<option value="MPE5">La Séptima</option>'));
   assert(h.includes('<option value="RGE2">La 1 UHD</option>'));
   assert(!h.includes('<option value="MAUT">'));
-  assert(h.includes('#ai-2'));
-  assert(h.includes(`<time datetime="${reviewed}">17/11/2026</time>`));
+  assert(!h.includes('tdt-sources'));
+  assert(!h.includes('www.boe.es')&&!h.includes('antenadigital.es'));
   assert(!renderProvinceReception(province).includes('data-tdt-finder'));
 });
 test('selecting a chain shows its local MUX, highlights matching rows and clears the previous choice',()=>{

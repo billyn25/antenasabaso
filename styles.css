@@ -951,11 +951,13 @@ html.zone-contact-open,html.zone-contact-open body{overflow:hidden;overscroll-be
 }
 @media(max-width:360px){.zone-contact-footer.footer-contact-card{padding:14px}.zone-contact-sheet{padding-inline:16px}.zone-contact-actions{gap:8px}.zone-contact-label{font-size:var(--type-meta)}}
 @media(prefers-reduced-motion:reduce){.zone-contact-actions a{transition:none}}
-.central-distance .route-attribution{font-size:var(--type-small);display:block;margin-top:10px;line-height:1.45;color:var(--muted)}
-.central-distance .route-attribution a{font-size:inherit;color:inherit;text-decoration:underline;display:inline}
 @media(min-width:641px) and (max-width:900px){.abaso-brand-family[data-brand-family="camaras"]{grid-column:1/-1}}
 
 /* Los controles y enlaces principales mantienen el tamaño del texto y su jerarquía. */
 .btn,.budget-submit,.zone-contact-actions a{font-size:var(--type-body);line-height:1.4}
 button,input,select,textarea{font-family:inherit}
 @media(max-width:640px){.brand-copy b,.brand-copy strong{font-size:var(--type-body)}.budget-form input,.budget-form select,.budget-form textarea{font-size:var(--type-body)}.header-phone strong{font-size:var(--type-lead)}.town-directory-grid a{overflow-wrap:anywhere}.zone-contact-dialog .zone-contact-label{font-size:var(--type-meta)}}
+
+/* Créditos cartográficos: una única línea legible en el pie. */
+.footer-data-credits{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;margin-top:10px;font-size:var(--type-small);line-height:1.5;color:#b8c7d1}
+.footer-data-credits a{color:inherit;text-decoration:underline;text-underline-offset:3px}

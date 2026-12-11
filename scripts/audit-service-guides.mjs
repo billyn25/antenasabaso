@@ -20,7 +20,8 @@ for(const g of guides){
  assert(h.includes('href="'+GUIDE_CSS_PATH+'"'));
  assert.equal((h.match(/<h1\b/g)||[]).length,1);
  for(const id of ['presupuesto','preguntas','localidad','contacto',...g.sections.map(s=>s.id)])assert(h.includes('id="'+id+'"'));
- for(const [name,url] of g.sources)assert(hrefs(h).includes(url),name);
+ for(const [name,url] of g.sources)assert(!hrefs(h).includes(url),'No mostrar referencia editorial: '+name);
+ assert(!h.includes('abaso-guide-sources'));
  for(const related of g.related)assert(hrefs(h).includes('/servicios/'+related+'/'));
  assert(!/aggregateRating|reviewCount|streetAddress|latitude|longitude/.test(h));
  for(const x of hrefs(h).filter(x=>x.startsWith('tel:')))assert(['tel:+34670042626','tel:+34614789945'].includes(x));
@@ -55,6 +56,25 @@ const set=new Set(routes),links=new Map(routes.map(route=>[route,hrefs(htmlFor(r
 const distance=new Map([['/',0]]),queue=['/'];
 for(let i=0;i<queue.length;i++){const p=queue[i];for(const next of links.get(p)||[]){if(distance.has(next))continue;distance.set(next,distance.get(p)+1);queue.push(next);}}
 for(const r of routes)assert(distance.has(r)&&distance.get(r)<=2,'Ruta huérfana o lejana '+r);
+// Keep editorial evidence in source data, not customer-facing blocks.
+const publicSources=new Set(['www.ign.es','creativecommons.org','www.openstreetmap.org']);
+let geographicCredits=0,osmCredits=0;
+for(const route of routes){
+ const h=htmlFor(route);
+ const main=h.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]||'';
+ const anchors=[...main.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>/g)].map(m=>new URL(m[1]).hostname);
+ assert(anchors.every(host=>host==='wa.me'||host==='antenasabaso.com'),route+' enlace de referencia en contenido');
+ assert(!/(?:Estimación OSRM|Referencias técnicas|class="tdt-sources")/.test(main),route+' texto de fuente visible');
+ const footer=h.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/)?.[1]||'';
+ const ext=[...footer.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>/g)].map(m=>new URL(m[1]).hostname).filter(host=>!['wa.me','antenasabaso.com'].includes(host));
+ assert(ext.every(host=>publicSources.has(host)),route+' fuente no obligatoria en pie');
+ const credit=(footer.match(/class="wrap footer-data-credits"/g)||[]).length;
+ const geoProvince=provinces.find(p=>route.startsWith('/'+p.slug+'/'));
+ assert.equal(credit,geoProvince?1:0,route+' crédito geográfico');
+ if(credit){geographicCredits++;assert(footer.includes('Municipios IGN 2025')&&footer.includes('CC BY 4.0'));}
+ if(geoProvince&&isCentral(geoProvince.slug)){osmCredits++;assert(footer.includes('© OpenStreetMap y colaboradores'));}else assert(!footer.includes('OpenStreetMap'),route);
+}
+report.geographicCredits=geographicCredits;report.osmCredits=osmCredits;
 report.indexableRouteCount=routes.length;assert.equal(routes.length,totalTowns+provinces.length+1+extraRoutes.length);report.maxDepth=Math.max(...distance.values());report.ok=true;
 fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/service-guides-build.json',JSON.stringify(report,null,2));
 console.log('GUÍAS ABASO OK:',JSON.stringify(report));
