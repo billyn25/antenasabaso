@@ -4,7 +4,7 @@ const data={...northernData,zones:{...northernData.zones,...centralData.zones},t
 import { provinces } from '../content/municipios.mjs';
 import {townRegionalSignals,provinceRegionalSignals,regionalServiceName,regionalSourceList,regionalReviewed} from './regional-television.mjs';
 
-export const RECEPTION_CSS_PATH = '/local-reception-20261118.css';
+export const RECEPTION_CSS_PATH = '/local-reception-20261211.css';
 export const reviewed = data.reviewed;
 const reviewedLabel = new Intl.DateTimeFormat('es-ES', {day:'2-digit',month:'2-digit',year:'numeric',timeZone:'UTC'}).format(new Date(`${reviewed}T00:00:00Z`));
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

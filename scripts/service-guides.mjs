@@ -51,29 +51,29 @@ export const GUIDE_CSS=`/* Only the new guide pages and their contextual links. 
 .service-card .abaso-guide-link{display:block;min-height:44px;margin-top:12px;padding:10px 0 0;border-top:1px solid var(--line);font-weight:750;color:var(--blue);line-height:1.45;overflow-wrap:anywhere}
 .service-card .abaso-guide-link span{white-space:nowrap}
 .abaso-guide-entry{padding:32px 0;border-top:1px solid var(--line);background:var(--paper)}
-.abaso-guide-entry h2{font-size:26px;line-height:1.25;color:var(--navy);margin:0 0 12px}
+.abaso-guide-entry h2{font-size:var(--type-section);line-height:1.25;color:var(--navy);margin:0 0 12px}
 .abaso-guide-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
 .abaso-guide-links>a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:8px;font-weight:750;color:var(--navy);line-height:1.45;overflow-wrap:anywhere}
 .abaso-guide-links>a span{flex:none}
 .abaso-guide-hero{padding:42px 0;background:var(--soft);border-bottom:1px solid var(--line)}
-.abaso-guide-hero h1{max-width:940px;font-size:clamp(30px,4vw,49px);line-height:1.12;letter-spacing:-.035em;color:var(--navy);margin:14px 0 18px;overflow-wrap:anywhere}
-.abaso-guide-lead{max-width:870px;font-size:18px;line-height:1.7;margin:0}
+.abaso-guide-hero h1{max-width:940px;font-size:var(--type-page);line-height:1.12;letter-spacing:-.035em;color:var(--navy);margin:14px 0 18px;overflow-wrap:anywhere}
+.abaso-guide-lead{max-width:870px;font-size:var(--type-lead);line-height:1.7;margin:0}
 .abaso-guide-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:44px;padding-top:38px;padding-bottom:30px}
 .abaso-guide-copy,.abaso-guide-aside{min-width:0}
 .abaso-guide-toc{display:flex;flex-direction:column;height:auto;width:100%;position:static;margin:0 0 30px;padding:18px 22px;background:var(--paper);border-left:3px solid var(--amber);gap:4px;align-items:stretch}
-.abaso-guide-toc a{display:block;padding:8px 0;min-height:40px;font-size:15px;line-height:1.5;color:var(--blue);font-weight:650;overflow-wrap:anywhere}
+.abaso-guide-toc a{display:block;padding:8px 0;min-height:40px;font-size:var(--type-meta);line-height:1.5;color:var(--blue);font-weight:650;overflow-wrap:anywhere}
 .abaso-guide-section{margin:0 0 34px;scroll-margin-top:110px}
-.abaso-guide-section h2,.abaso-guide-zone h2,.abaso-guide-sources h2{font-size:clamp(23px,2.6vw,29px);line-height:1.25;color:var(--navy);margin:0 0 16px}
-.abaso-guide-copy p{font-size:16px;line-height:1.8;margin:0 0 16px}
+.abaso-guide-section h2,.abaso-guide-zone h2,.abaso-guide-sources h2{font-size:var(--type-subsection);line-height:1.25;color:var(--navy);margin:0 0 16px}
+.abaso-guide-copy p{font-size:var(--type-body);line-height:1.8;margin:0 0 16px}
 .abaso-guide-budget{padding:24px;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:8px}
 .abaso-guide-budget p{margin-bottom:0}
 .abaso-guide-intake,.abaso-guide-related{padding:24px;border:1px solid var(--line);border-radius:10px;background:var(--paper);margin-bottom:24px}
-.abaso-guide-aside h2{font-size:21px;line-height:1.3;margin:0 0 16px;color:var(--navy)}
+.abaso-guide-aside h2{font-size:var(--type-section);line-height:1.3;margin:0 0 16px;color:var(--navy)}
 .abaso-guide-intake ul{padding-left:20px;margin:0 0 20px}
 .abaso-guide-intake li{margin-bottom:14px;line-height:1.7}
 .abaso-guide-aside figure{margin:0 0 24px}
 .abaso-guide-aside img{display:block;width:100%;height:auto;border-radius:8px}
-.abaso-guide-aside figcaption{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.6}
+.abaso-guide-aside figcaption{font-size:var(--type-small);color:var(--muted);margin-top:10px;line-height:1.6}
 .abaso-guide-related a,.abaso-guide-sources>a{display:block;min-height:44px;padding:9px 0;color:var(--blue);font-weight:650;line-height:1.5;overflow-wrap:anywhere}
 .abaso-guide-faq details{padding:18px 0;border-top:1px solid var(--line)}
 .abaso-guide-faq summary{font-weight:750;cursor:pointer;line-height:1.6;color:var(--navy)}
@@ -82,13 +82,13 @@ export const GUIDE_CSS=`/* Only the new guide pages and their contextual links. 
 .abaso-guide-sources p{max-width:870px;color:var(--muted)}
 .abaso-guide-catalogue{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-top:36px;padding-bottom:36px}
 .abaso-guide-catalogue article{min-width:0;padding:24px;border:1px solid var(--line);border-top:3px solid var(--amber);border-radius:12px}
-.abaso-guide-catalogue h2{font-size:23px;line-height:1.3;color:var(--navy);margin:0 0 14px}
+.abaso-guide-catalogue h2{font-size:var(--type-section);line-height:1.3;color:var(--navy);margin:0 0 14px}
 .abaso-guide-topics{padding-left:20px;margin:16px 0;color:var(--navy)}
 .abaso-guide-topics li{margin:6px 0;line-height:1.55}
 .abaso-guide-topics a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .abaso-guide-catalogue .abaso-guide-link{display:block;min-height:44px;padding:10px 0;color:var(--blue);font-weight:750}
 .abaso-guide-page a:focus-visible,.abaso-guide-entry a:focus-visible,.abaso-guide-link:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:900px){.abaso-guide-layout{grid-template-columns:minmax(0,1fr);gap:12px}.abaso-guide-aside{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.abaso-guide-aside>figure{display:none}.abaso-guide-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.abaso-guide-hero{padding:28px 0}.abaso-guide-hero .hero-actions{gap:10px}.abaso-guide-hero .btn{min-width:0;flex:1 1 160px;padding:12px}.abaso-guide-layout{padding-top:24px}.abaso-guide-aside,.abaso-guide-catalogue,.abaso-guide-links{grid-template-columns:minmax(0,1fr)}.abaso-guide-aside{gap:0}.abaso-guide-lead{font-size:16px}.abaso-guide-entry h2{font-size:23px}.abaso-guide-intake,.abaso-guide-related,.abaso-guide-budget{padding:20px}}
+@media(max-width:600px){.abaso-guide-hero{padding:28px 0}.abaso-guide-hero .hero-actions{gap:10px}.abaso-guide-hero .btn{min-width:0;flex:1 1 160px;padding:12px}.abaso-guide-layout{padding-top:24px}.abaso-guide-aside,.abaso-guide-catalogue,.abaso-guide-links{grid-template-columns:minmax(0,1fr)}.abaso-guide-aside{gap:0}.abaso-guide-lead{font-size:var(--type-lead)}.abaso-guide-entry h2{font-size:var(--type-section)}.abaso-guide-intake,.abaso-guide-related,.abaso-guide-budget{padding:20px}}
 `;
 export const GUIDE_CSS_PATH='/assets/abaso-guides.'+createHash('sha256').update(GUIDE_CSS).digest('hex').slice(0,12)+'.css';
