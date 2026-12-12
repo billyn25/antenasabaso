@@ -97,7 +97,7 @@
       '',
       'Servicio: '+service,
       'Provincia: '+province,
-      'Municipio: '+town,
+      (data.get('locationKind')==='district'&&province==='Madrid'?'Distrito de Madrid: ':'Municipio: ')+town,
       'Inmueble: '+property,
       'Problema: '+problem,
       '',

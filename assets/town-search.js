@@ -32,8 +32,9 @@
         province: item.province.trim(),
         provinceSlug: item.provinceSlug,
         path: url.pathname,
+        kind: item.kind==='district'?'district':'municipality',
         nameText: normalize(item.name),
-        searchText: normalize(`${item.name} ${item.province} ${item.provinceSlug}`)
+        searchText: normalize(`${item.name} ${item.province} ${item.provinceSlug} ${item.kind==='district'?item.keywords||'':''}`)
       };
     });
   }
@@ -60,7 +61,8 @@
     const results = widget.querySelector('[data-town-results]');
     if (!input || !status || !results) continue;
     const province = widget.getAttribute('data-province') || '';
-    const prompt = 'Escribe al menos dos letras del municipio.';
+    const broad = !province || province === 'madrid';
+    const prompt = 'Escribe al menos dos letras '+(broad?'del municipio o distrito.':'del municipio.');
     let revision = 0;
 
     function clearResults() {
@@ -96,17 +98,17 @@
           const item = document.createElement('li');
           const link = document.createElement('a');
           link.href = town.path;
-          link.textContent = `${town.name} · ${town.province}`;
+          link.textContent = `${town.name} · ${town.kind==='district'?'Madrid capital':town.province}`;
           item.appendChild(link);
           fragment.appendChild(item);
         }
         results.replaceChildren(fragment);
         if (!matches.length) {
-          status.textContent = 'No encontramos ese municipio. Prueba otro nombre o consulta el listado de municipios.';
+          status.textContent = broad ? 'No encontramos esa zona. Prueba otro nombre.' : 'No encontramos ese municipio. Prueba otro nombre o consulta el listado de municipios.';
         } else if (matches.length > visible.length) {
-          status.textContent = `Mostrando ${visible.length} de ${matches.length} municipios. Escribe más para concretar.`;
+          status.textContent = `Mostrando ${visible.length} de ${matches.length} ${broad?'resultados':'municipios'}. Escribe más para concretar.`;
         } else {
-          status.textContent = matches.length === 1 ? '1 municipio encontrado.' : `${matches.length} municipios encontrados.`;
+          status.textContent = matches.length === 1 ? (broad?'1 resultado.':'1 municipio encontrado.') : `${matches.length} ${broad?'resultados':'municipios encontrados'}.`;
         }
       } catch {
         if (currentRevision !== revision) return;

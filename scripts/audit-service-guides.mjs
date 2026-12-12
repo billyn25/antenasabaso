@@ -2,15 +2,17 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {guides,guideRoute,extraRoutes,serviceGuideLinks,GUIDE_CSS_PATH} from './service-guides.mjs';
+import {districts} from '../content/madrid-districts.mjs';
 import {provinces,totalTowns} from '../content/municipios.mjs';
 import {isCentral,centralEditorial} from './central-towns.mjs';
 import {getPriorityLocalContent} from './priority-local-content.mjs';
 const root='dist',base='https://antenasabaso.com';
 const build=JSON.parse(fs.readFileSync(root+'/build-manifest.json'));
-const towns=JSON.parse(fs.readFileSync(root+'/local-pages-manifest.json'));
+const coverage=JSON.parse(fs.readFileSync(root+'/local-pages-manifest.json'));
+const towns=coverage.filter(t=>t.kind!=='district');
 const htmlFor=route=>fs.readFileSync(path.join(root,route.slice(1),'index.html'),'utf8');
 const hrefs=h=>[...h.matchAll(/href="([^"]+)"/g)].map(m=>m[1].replaceAll('&amp;','&'));
-assert.equal(guides.length,12);assert.equal(new Set(extraRoutes).size,13);assert.equal(build.htmlCount,totalTowns+provinces.length+1+extraRoutes.length+4);
+assert.equal(guides.length,12);assert.equal(new Set(extraRoutes).size,13);assert.equal(build.htmlCount,districts.length+totalTowns+provinces.length+1+extraRoutes.length+4);
 const index=htmlFor("/servicios/");
 assert(htmlFor("/").includes('href="/servicios/">Guías técnicas'));
 for(const g of guides) for(const section of g.sections) assert(hrefs(index).includes(guideRoute(g)+"#"+section.id),section.id);
@@ -51,7 +53,7 @@ if(build.mode==='production'){
  assert(gpx.includes('<loc>'+base+'/gipuzkoa/eibar/</loc><lastmod>2026-11-26</lastmod>'));
 }
 // Independent breadth-first traversal of actual HTML links, not the sitemap.
-const routes=['/',...new Set(towns.map(t=>'/'+t.provinceSlug+'/')),...towns.map(t=>t.path),...extraRoutes];
+const routes=['/',...new Set(towns.map(t=>'/'+t.provinceSlug+'/')),...coverage.map(t=>t.path),...extraRoutes];
 const set=new Set(routes),links=new Map(routes.map(route=>[route,hrefs(htmlFor(route)).map(h=>new URL(h,base+route)).filter(u=>u.origin===base).map(u=>u.pathname).filter(p=>set.has(p))]));
 const distance=new Map([['/',0]]),queue=['/'];
 for(let i=0;i<queue.length;i++){const p=queue[i];for(const next of links.get(p)||[]){if(distance.has(next))continue;distance.set(next,distance.get(p)+1);queue.push(next);}}
@@ -75,6 +77,6 @@ for(const route of routes){
  if(geoProvince&&isCentral(geoProvince.slug)){osmCredits++;assert(footer.includes('© OpenStreetMap y colaboradores'));}else assert(!footer.includes('OpenStreetMap'),route);
 }
 report.geographicCredits=geographicCredits;report.osmCredits=osmCredits;
-report.indexableRouteCount=routes.length;assert.equal(routes.length,totalTowns+provinces.length+1+extraRoutes.length);report.maxDepth=Math.max(...distance.values());report.ok=true;
+report.indexableRouteCount=routes.length;assert.equal(routes.length,districts.length+totalTowns+provinces.length+1+extraRoutes.length);report.maxDepth=Math.max(...distance.values());report.ok=true;
 fs.mkdirSync('reports',{recursive:true});fs.writeFileSync('reports/service-guides-build.json',JSON.stringify(report,null,2));
 console.log('GUÍAS ABASO OK:',JSON.stringify(report));

@@ -961,3 +961,16 @@ button,input,select,textarea{font-family:inherit}
 /* Créditos cartográficos: una única línea legible en el pie. */
 .footer-data-credits{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;margin-top:10px;font-size:var(--type-small);line-height:1.5;color:#b8c7d1}
 .footer-data-credits a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* Madrid capital: las zonas son fichas de distrito, no municipios añadidos. */
+.madrid-district-directory { scroll-margin-top: 6rem; }
+.madrid-district-directory .district-links a {
+  display:flex; align-items:center; justify-content:space-between; gap:.75rem;
+  padding:.65rem .85rem; min-height:44px; margin:0;
+  border:1px solid var(--line); border-radius:9px; background:#fff;
+}
+.madrid-district-directory .district-links a:hover { border-color:var(--blue); }
+.madrid-district-directory .district-links a:focus-visible { outline:3px solid var(--blue); outline-offset:2px; }
+.district-directory-link { margin:12px auto; }
+.central-local-page > .district-directory-link { width:min(calc(100% - 32px),1160px); margin-block:24px; }
+.madrid-district-page .central-case article h3 { margin:1.2rem 0 .45rem; }

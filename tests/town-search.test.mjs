@@ -130,3 +130,23 @@ test('results cap at eight, and Escape clears without intercepting other keys', 
   assert.equal(ui.links().length, 0);
   assert.equal(ui.input.focused, true);
 });
+
+test('Madrid searches find districts, both Vallecas and useful neighbourhood aliases', async () => {
+  const data = [
+    ...municipalities,
+    {...record('San Blas-Canillejas','Madrid','madrid','san-blas-canillejas'),kind:'district',keywords:'Simancas, Las Rosas y Canillejas'},
+    {...record('Puente de Vallecas','Madrid','madrid','puente-de-vallecas'),kind:'district'},
+    {...record('Villa de Vallecas','Madrid','madrid','villa-de-vallecas'),kind:'district'}
+  ];
+  const ui = fixture({province:'madrid',responses:[data]});
+  await ui.type('San Blas');
+  assert.equal(ui.links()[0].href,'/madrid/san-blas-canillejas/');
+  assert.match(ui.links()[0].textContent,/Madrid capital/);
+  await ui.type('simancas');
+  assert.equal(ui.links()[0].href,'/madrid/san-blas-canillejas/');
+  await ui.type('vallecas');
+  assert.deepEqual(ui.links().map(link=>link.href),['/madrid/puente-de-vallecas/','/madrid/villa-de-vallecas/']);
+  const north = fixture({province:'cantabria',responses:[data]});
+  await north.type('vallecas');
+  assert.equal(north.links().length,0);
+});

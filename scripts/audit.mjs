@@ -5,6 +5,7 @@ import {nearestTowns} from './local-reception.mjs';
 import {isCentral,centralEditorial,centralMeta} from './central-towns.mjs';
 import {extraRoutes} from './service-guides.mjs';
 import {getPriorityLocalContent} from './priority-local-content.mjs';
+import {districts} from '../content/madrid-districts.mjs';
 import { provinces, totalTowns } from '../content/municipios.mjs';
 import { comarcaFor, townsInComarca, comarcaGroups } from '../content/comarcas.mjs';
 
@@ -25,7 +26,11 @@ const htmlFiles=walk(ROOT).filter(f=>f.endsWith('.html'));
 const htmlByFile=new Map(htmlFiles.map(f=>[path.relative(ROOT,f).split(path.sep).join('/'),fs.readFileSync(f,'utf8')]));
 const manifestFile=path.join(ROOT,'local-pages-manifest.json');
 if(!fs.existsSync(manifestFile)) errors.push('Falta local-pages-manifest.json');
-const manifest=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile,'utf8')):[];
+const searchManifest=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile,'utf8')):[];
+const manifest=searchManifest.filter(p=>p.kind!=='district');
+const districtManifest=searchManifest.filter(p=>p.kind==='district');
+if(districts.length!==21||districtManifest.length!==districts.length||buildInfo.districts!==districts.length) errors.push('Inventario de distritos de Madrid incorrecto');
+if(new Set(searchManifest.map(p=>p.path)).size!==searchManifest.length) errors.push('Buscador: ruta duplicada');
 const expectedCounts={madrid:71,toledo:54,guadalajara:55,bizkaia:113,gipuzkoa:88,alava:51,burgos:371,cantabria:102,palencia:191,leon:211,navarra:272,valladolid:225};
 const legalRoutes=new Set(['/aviso-legal/','/privacidad/','/cookies/']);
 const expectedTownTotal=Object.values(expectedCounts).reduce((sum,n)=>sum+n,0);
@@ -144,6 +149,16 @@ for(const [rel,html] of htmlByFile){
   }
 }
 
+const madridDirectory=htmlByFile.get('madrid/index.html')||'';
+const heads=new Set(), bodies=new Set();
+for(const d of districts){
+  const page=htmlByFile.get(d.path.slice(1)+'index.html')||'';
+  if(!districtManifest.some(m=>m.path===d.path&&m.name===d.name&&m.provinceSlug==='madrid'&&m.keywords===d.areas)) errors.push(d.path+': falta en el buscador');
+  if(!madridDirectory.includes(`href="${d.path}"`)||!page.includes('href="/madrid/#distritos-madrid"')) errors.push(d.path+': distrito sin enlace de ida o vuelta');
+  if(!page.includes('href="tel:+34614789945"')||!page.includes('https://wa.me/34614789945')||!page.includes('name="locationKind" value="district"')) errors.push(d.path+': contacto del distrito incorrecto');
+  if(heads.has(d.heading)||bodies.has(d.diagnosis)||!page.includes(d.heading)||!page.includes(d.diagnosis)||!page.includes(d.prep)) errors.push(d.path+': falta texto propio');
+  heads.add(d.heading);bodies.add(d.diagnosis);
+}
 for(const page of manifest){
   const html=htmlByFile.get(page.provinceSlug+'/'+page.slug+'/index.html');
   if(!html){errors.push(`Falta ${page.path}`);continue;}
@@ -427,16 +442,16 @@ if(production){
     const urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>decode(m[1]));
     const expectedProvince=[
       `${DOMAIN}/${province.slug}/`,
-      ...manifest.filter(page=>page.provinceSlug===province.slug).map(page=>`${DOMAIN}${page.path}`)
+      ...searchManifest.filter(page=>page.provinceSlug===province.slug).map(page=>`${DOMAIN}${page.path}`)
     ];
-    if(urls.length!==province.towns.length+1||
+    if(urls.length!==expectedProvince.length||
        new Set(urls).size!==urls.length||
        urls.some(url=>!expectedProvince.includes(url))||
-       expectedProvince.some(url=>!urls.includes(url))) errors.push(`Sitemap ${province.slug} no coincide con sus ${province.towns.length+1} URLs`);
+       expectedProvince.some(url=>!urls.includes(url))) errors.push(`Sitemap ${province.slug} no coincide con sus ${expectedProvince.length} URLs`);
     allSitemapUrls.push(...urls);
   }
   const expected=metadata.filter(m=>!legalRoutes.has(m.path)).map(m=>m.canonical);
-  const expectedIndexable=totalTowns+provinces.length+1+extraRoutes.length;
+  const expectedIndexable=districts.length+totalTowns+provinces.length+1+extraRoutes.length;
   if(allSitemapUrls.length!==expectedIndexable||
      new Set(allSitemapUrls).size!==allSitemapUrls.length||
      allSitemapUrls.some(u=>!expected.includes(u))||
@@ -455,7 +470,7 @@ for(const item of assetSources){
 }
 if(/https?:\/\/www\.antenasabaso\.com\/img\//.test(home+sourceCss)) errors.push('Quedan imágenes dependientes de la web antigua');
 for(const alias of ['Home','Antenas','videoportero','electricidad','formulario']) if(!home.includes(`id="${alias}"`)) errors.push(`Falta ancla histórica ${alias}`);
-const expectedHtmlFiles=expectedTownTotal+provinces.length+1+legalRoutes.size+1+extraRoutes.length; // locales + provincias + portada + legales + 404
+const expectedHtmlFiles=districts.length+expectedTownTotal+provinces.length+1+legalRoutes.size+1+extraRoutes.length; // locales + provincias + portada + legales + 404
 if(htmlFiles.length!==expectedHtmlFiles) errors.push(`HTML=${htmlFiles.length}; esperados ${expectedHtmlFiles}`);
 const siteJsFile=path.join(ROOT,'site.js');
 if(!fs.existsSync(siteJsFile)) errors.push('Falta site.js');

@@ -5,9 +5,11 @@
     "heading": "Renovar el videoportero de un edificio habitado",
     "paragraphs": [
       "Si se quiere sustituir un portero de audio sin dejar incomunicadas varias viviendas, interesa preparar de antemano la coordinación de los accesos y la puesta en servicio. En un edificio con varios portales hay que identificar también las placas secundarias y las llamadas a conserjería, si existen.",
-      "Una oferta útil distingue los monitores incluidos, los recambios, las modificaciones de cableado y las comprobaciones en cada terminal; consulta la compatibilidad antes de comprar un monitor individual."
+      "Una oferta útil distingue los monitores incluidos, los recambios, las modificaciones de cableado y las comprobaciones en cada terminal; consulta la compatibilidad antes de comprar un monitor individual.",
+      "Antes de dejar fuera de servicio la placa antigua, conviene acordar una franja de intervención y una prueba por tipo de terminal. Por ejemplo, si alguna vivienda conserva un telefonillo de audio y otras estrenan pantalla, hay que comprobar por separado que ambas reciben su llamada y abren desde su propia unidad."
     ],
-    "service": "videoporteros"
+    "service": "videoporteros",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -15,9 +17,11 @@
     "heading": "Cámaras en viviendas con zonas compartidas",
     "paragraphs": [
       "Para proteger un acceso privado en una urbanización, conviene precisar si la instalación atenderá únicamente a la vivienda o también a zonas comunes. Una cámara de puerta no debería captar innecesariamente el recorrido de otros residentes.",
-      "Además de la resolución, compara calidad con contraluz, avisos de movimiento y facilidad de consultar grabaciones. La comunidad debe decidir el alcance de un sistema colectivo y quién estará autorizado a ver las imágenes."
+      "Además de la resolución, compara calidad con contraluz, avisos de movimiento y facilidad de consultar grabaciones. La comunidad debe decidir el alcance de un sistema colectivo y quién estará autorizado a ver las imágenes.",
+      "Si la cámara del acceso compartido muestra directo pero el administrador no encuentra vídeo del día anterior, anota la última hora que sí aparece. La vista en tiempo real no confirma que se esté guardando: revisamos si el grabador recibe ese canal, su horario de grabación y los avisos de almacenamiento antes de cambiar la cámara."
     ],
-    "service": "camaras"
+    "service": "camaras",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -25,9 +29,11 @@
     "heading": "Se ha cortado la luz y la televisión sigue sin volver",
     "paragraphs": [
       "En una vivienda o un comercio puede restablecerse el suministro general sin que se recupere un equipo de antena, un router o un alimentador de portero. Indica cuáles conservan alimentación y si el fallo apareció a la vez que el apagón.",
-      "El diagnóstico separa la avería del cuadro o circuito de los equipos que han quedado afectados. No es necesario contratar por separado una antena nueva y una revisión eléctrica antes de comprobar las causas."
+      "El diagnóstico separa la avería del cuadro o circuito de los equipos que han quedado afectados. No es necesario contratar por separado una antena nueva y una revisión eléctrica antes de comprobar las causas.",
+      "Si además del televisor se apagan la placa del portal y el alumbrado de la escalera, compara con otro portal antes de asumir que cada equipo se ha estropeado. Esos datos ayudan a localizar un suministro compartido. Si la protección vuelve a saltar o hay olor a quemado, no insistas en rearmarla ni manipules el cuadro."
     ],
-    "service": "electricidad"
+    "service": "electricidad",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -35,9 +41,11 @@
     "heading": "Instalación de cámaras en garajes comunitarios",
     "paragraphs": [
       "En un garaje con rampas, puerta exterior y alumbrado automático, cada zona tiene contrastes de luz distintos. Conviene precisar si se pretende documentar incidencias en los accesos o proteger zonas concretas autorizadas por la comunidad.",
-      "El presupuesto puede incorporar grabación local, alimentación y conectividad. Pide que se defina qué ocurre si se corta internet, además de las condiciones de custodia y acceso a las grabaciones."
+      "El presupuesto puede incorporar grabación local, alimentación y conectividad. Pide que se defina qué ocurre si se corta internet, además de las condiciones de custodia y acceso a las grabaciones.",
+      "Cuando todos los canales del garaje se ven menos los conectados al mismo equipo de red, apunta qué cámaras se perdieron juntas y si sus grabaciones se interrumpieron a la misma hora. Revisar la alimentación o el enlace común antes de abrir varias cámaras puede evitar sustituir equipos que están bien."
     ],
-    "service": "camaras"
+    "service": "camaras",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -75,9 +83,11 @@
     "heading": "Una televisión se pixela y otra no",
     "paragraphs": [
       "En una vivienda con varias tomas, una avería en el recorrido final puede producir cortes solamente en una habitación. Anota si son las mismas cadenas las que se pierden en cada televisor y si empezó después de mover muebles, cambiar un cable o hacer una obra.",
-      "La medición permite comparar la calidad de entrada y salida de la distribución sin culpar automáticamente a la antena exterior. La reparación puede limitarse a una toma o conexión."
+      "La medición permite comparar la calidad de entrada y salida de la distribución sin culpar automáticamente a la antena exterior. La reparación puede limitarse a una toma o conexión.",
+      "Si un vecino del mismo rellano pierde exactamente las mismas cadenas, añade ese dato al aviso: la toma privada deja de ser la única sospechosa. Comparar dos viviendas del mismo rellano y una de otra planta ayuda a distinguir una conexión individual de la derivación que comparten."
     ],
-    "service": "tdt"
+    "service": "tdt",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -105,9 +115,11 @@
     "heading": "Cabecera colectiva con fallos en grupos de canales",
     "paragraphs": [
       "Si en un bloque hay vecinos que conservan algunas cadenas mientras otras se han perdido, reúne las incidencias de varias plantas. La información permite comprobar si la degradación nace en la recepción, en módulos de cabecera o en puntos de la distribución.",
-      "Pide identificar la central o los módulos actuales y las pruebas previstas tras el ajuste. No todas las cabeceras necesitan sustituirse para recuperar una emisión concreta."
+      "Pide identificar la central o los módulos actuales y las pruebas previstas tras el ajuste. No todas las cabeceras necesitan sustituirse para recuperar una emisión concreta.",
+      "Para la prueba, recoge dos o tres nombres de canales concretos que han desaparecido y otros que aún se ven. Un grupo que falla en varias plantas orienta la medición de canales agrupados en la cabecera; si el fallo solo aparece en un tramo del edificio, interesa comparar ese tramo con otro antes de resintonizar todos los televisores."
     ],
-    "service": "amplificacion"
+    "service": "amplificacion",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -115,9 +127,11 @@
     "heading": "La imagen del portal es correcta pero no se escucha al visitante",
     "paragraphs": [
       "En una comunidad que dispone de videoportero, la comunicación de voz, la imagen y la apertura pueden averiarse de forma independiente. Es útil saber si el problema aparece en todas las llamadas o únicamente desde uno de los accesos.",
-      "Antes de modificar la placa completa, se revisa la compatibilidad de sus componentes y el alcance del fallo. Si la renovación es necesaria, se acuerdan las funciones que deben conservarse."
+      "Antes de modificar la placa completa, se revisa la compatibilidad de sus componentes y el alcance del fallo. Si la renovación es necesaria, se acuerdan las funciones que deben conservarse.",
+      "Haced una llamada de prueba con dos vecinos y anotad en qué sentido falla la voz: del portal al piso, del piso al portal o en los dos. Si el mismo sentido falla en varias viviendas, esa pista ayuda más que «no se oye» para localizar si el problema está en el equipo común o en un monitor concreto."
     ],
-    "service": "videoporteros"
+    "service": "videoporteros",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -135,9 +149,11 @@
     "heading": "Cuando salta el diferencial al llover",
     "paragraphs": [
       "Los fallos que aparecen con humedad pueden afectar a luminarias, enchufes exteriores u otros circuitos, pero no siempre proceden del mismo punto. Comunica la zona donde se ha notado el problema y si reaparece en época seca.",
-      "Si hay una caja mojada, olor a quemado o chispas, evita manipularla. La revisión busca localizar el aislamiento defectuoso o la conexión deteriorada en vez de anular la protección."
+      "Si hay una caja mojada, olor a quemado o chispas, evita manipularla. La revisión busca localizar el aislamiento defectuoso o la conexión deteriorada en vez de anular la protección.",
+      "En una comunidad, apunta si el corte coincide con el encendido del alumbrado de la rampa o con el uso de otra zona exterior, sin repetir la maniobra para forzar el fallo. La hora y la zona afectada permiten planificar la comprobación de los circuitos exteriores sin dejar a oscuras todo el edificio innecesariamente."
     ],
-    "service": "electricidad"
+    "service": "electricidad",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -145,9 +161,11 @@
     "heading": "Control de un acceso con iluminación nocturna",
     "paragraphs": [
       "Para una vivienda con jardín o acceso exterior, especifica si el problema que quieres resolver es saber cuándo llega alguien, visualizar una incidencia o disponer de grabación. Las prestaciones útiles cambian según la luz disponible y el ángulo de visión.",
-      "El técnico debe valorar el modelo y su protección ambiental, evitando captar innecesariamente viviendas vecinas o zonas no autorizadas. También conviene acordar si las alertas se revisarán en un móvil o en un grabador."
+      "El técnico debe valorar el modelo y su protección ambiental, evitando captar innecesariamente viviendas vecinas o zonas no autorizadas. También conviene acordar si las alertas se revisarán en un móvil o en un grabador.",
+      "Si la imagen se vuelve blanca solo al pasar un coche, guarda la hora y describe si coincide con los faros o la luz del porche. Un problema de reflejos, orientación o exposición nocturna no se corrige necesariamente comprando una cámara con más resolución; conviene probar el encuadre con la luz habitual."
     ],
-    "service": "camaras"
+    "service": "camaras",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -215,9 +233,11 @@
     "heading": "Portero de varios portales que falla solo en una entrada",
     "paragraphs": [
       "En un edificio con entradas diferenciadas puede ocurrir que la placa del garaje continúe operativa mientras falla la del portal principal. Anota desde qué entrada se ha probado y si los vecinos pueden abrir desde el interior.",
-      "Una descripción precisa facilita verificar la placa, alimentación o comunicación del tramo afectado, sin sustituir por anticipado terminales que sí funcionan. La comunidad puede acordar una intervención puntual o una renovación según el diagnóstico."
+      "Una descripción precisa facilita verificar la placa, alimentación o comunicación del tramo afectado, sin sustituir por anticipado terminales que sí funcionan. La comunidad puede acordar una intervención puntual o una renovación según el diagnóstico.",
+      "Si el telefonillo desbloquea la puerta pero el lector no reconoce un llavero, confirma si falla solo esa credencial o también las de otros vecinos autorizados. No hace falta enviar códigos ni fotos del llavero: indica qué acceso falla y si la apertura desde el telefonillo responde."
     ],
-    "service": "porteros"
+    "service": "porteros",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -245,9 +265,11 @@
     "heading": "Sustituir una placa exterior sin perder funciones",
     "paragraphs": [
       "En una comunidad puede ser necesario renovar una placa desgastada y conservar las llamadas a los terminales existentes. Antes de elegir una alternativa, conviene conocer la cantidad de viviendas, las unidades adicionales y las funciones de acceso que se usan.",
-      "El presupuesto debe identificar la adaptación física y eléctrica, posibles nuevos equipos y pruebas de llamada, apertura e imagen. Si no es compatible, conviene justificar qué elementos requieren renovación."
+      "El presupuesto debe identificar la adaptación física y eléctrica, posibles nuevos equipos y pruebas de llamada, apertura e imagen. Si no es compatible, conviene justificar qué elementos requieren renovación.",
+      "Cuando la placa también tiene lector de llaveros, añade al presupuesto la comprobación de los permisos existentes: qué pasa con las credenciales vigentes y cómo se daría de baja una perdida. El vídeo nuevo y la gestión de acceso son requisitos distintos, aunque compartan el frontal del portal."
     ],
-    "service": "videoporteros"
+    "service": "videoporteros",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -735,9 +757,11 @@
     "heading": "Sustituir cámaras exteriores sin cambiar el sistema completo",
     "paragraphs": [
       "Si tienes un grabador que sigue funcionando y una cámara exterior ha perdido imagen, reúne las referencias de ambos elementos. La compatibilidad entre cámara y grabador depende de la tecnología empleada, no exclusivamente de la marca o la resolución.",
-      "La revisión determina si falla la cámara, la alimentación o el enlace. Si se contempla ampliar la instalación, se comprueba qué canales y grabaciones pueden conservarse."
+      "La revisión determina si falla la cámara, la alimentación o el enlace. Si se contempla ampliar la instalación, se comprueba qué canales y grabaciones pueden conservarse.",
+      "Si la cámara que falta protege una zona común, pedid comprobar también que el canal vuelve a grabar y que el equipo conserva la fecha y hora correctas. Recuperar la imagen del monitor no basta si el administrador necesita revisar después un tramo concreto de grabación."
     ],
-    "service": "camaras"
+    "service": "camaras",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -825,9 +849,11 @@
     "heading": "Monitor que se queda en negro al recibir una llamada",
     "paragraphs": [
       "Que un videoportero muestre una imagen negra cuando llama el visitante no permite atribuir inmediatamente el fallo a la pantalla. Indica si el audio sigue funcionando y si el problema sucede en llamadas de otras viviendas.",
-      "Un presupuesto de reparación debe identificar si se interviene sobre el terminal, la placa o algún elemento compartido. Conviene evitar la compra anticipada de un monitor sin verificar referencias."
+      "Un presupuesto de reparación debe identificar si se interviene sobre el terminal, la placa o algún elemento compartido. Conviene evitar la compra anticipada de un monitor sin verificar referencias.",
+      "Si la pantalla queda en negro de noche pero funciona de día, no deis por hecho que falla el monitor del piso. Indica si ocurre a varios vecinos y si coincide con el apagado del portal: la comprobación en la placa puede distinguir un problema de iluminación de otro en la señal de imagen."
     ],
-    "service": "videoporteros"
+    "service": "videoporteros",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -865,9 +891,11 @@
     "heading": "Señal de TV distribuida entre varias plantas",
     "paragraphs": [
       "En una vivienda donde las plantas tienen distinto nivel de recepción, anota en cuáles se reproducen los mismos fallos de canales. La distancia y los elementos de distribución pueden tener efectos distintos en cada salida.",
-      "El técnico comprueba los puntos de la red antes de elegir un ajuste de amplificación; un cambio indiscriminado puede afectar a las tomas que ya funcionaban correctamente."
+      "El técnico comprueba los puntos de la red antes de elegir un ajuste de amplificación; un cambio indiscriminado puede afectar a las tomas que ya funcionaban correctamente.",
+      "En un edificio con montantes, importa si los afectados están en viviendas alineadas de distintas plantas o repartidos por toda la finca. Dibujar esa distribución en el aviso ayuda a elegir puntos de medida y a comprobar si la pérdida se repite en un mismo ramal."
     ],
-    "service": "amplificacion"
+    "service": "amplificacion",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -1245,9 +1273,11 @@
     "heading": "El suministro eléctrico vuelve pero los dispositivos comunitarios permanecen apagados",
     "paragraphs": [
       "Si se ha recuperado la luz en los pisos y no en un equipo del portal, el fallo puede pertenecer al suministro de la comunidad o al equipo que presta servicio. Especifica si también está afectado el alumbrado compartido.",
-      "El administrador puede coordinar el acceso con los profesionales. La revisión separa la alimentación del sistema de portero o antena y evita sustituir equipos que simplemente no reciben corriente."
+      "El administrador puede coordinar el acceso con los profesionales. La revisión separa la alimentación del sistema de portero o antena y evita sustituir equipos que simplemente no reciben corriente.",
+      "Si el portal sigue sin servicio, apunta qué funciona todavía con normalidad: escalera, garaje, videoportero o señal de TV. La comparación orienta al técnico sobre el circuito común que falta; no hace falta desmontar tapas ni tocar cuadros compartidos para preparar la visita."
     ],
-    "service": "electricidad"
+    "service": "electricidad",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
@@ -1405,9 +1435,11 @@
     "heading": "Ampliar funciones de un monitor colectivo sin cambiar las placas",
     "paragraphs": [
       "Antes de encargar un terminal con pantalla mayor o app móvil, confirma la familia tecnológica y qué funciones admite el sistema existente. Una pantalla moderna no implica necesariamente compatibilidad con las entradas actuales.",
-      "Una revisión permite saber si la actualización afecta a una sola vivienda o al conjunto. Se acuerda quién autoriza los trabajos y qué comprobaciones serán necesarias para conservar las funciones actuales."
+      "Una revisión permite saber si la actualización afecta a una sola vivienda o al conjunto. Se acuerda quién autoriza los trabajos y qué comprobaciones serán necesarias para conservar las funciones actuales.",
+      "Si el monitor suena en casa pero el móvil dejó de avisar, separa ese fallo de una avería de placa: indica si otra persona vinculada sigue recibiendo avisos y si se cambió de teléfono, router o cuenta. Comprobar la conexión y los permisos de la app puede evitar tocar una instalación comunitaria que funciona."
     ],
-    "service": "videoporteros"
+    "service": "videoporteros",
+    "updated": "2026-12-12"
   },
   {
     "province": "madrid",
