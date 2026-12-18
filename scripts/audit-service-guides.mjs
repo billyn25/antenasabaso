@@ -60,12 +60,19 @@ for(let i=0;i<queue.length;i++){const p=queue[i];for(const next of links.get(p)|
 for(const r of routes)assert(distance.has(r)&&distance.get(r)<=2,'Ruta huérfana o lejana '+r);
 // Keep editorial evidence in source data, not customer-facing blocks.
 const publicSources=new Set(['www.ign.es','creativecommons.org','www.openstreetmap.org']);
+// These links open the broadcasters' players; they are not source credits.
+const broadcasterPlayers=new Map([
+ ['/cantabria/astillero-el/', ['https://www.canalsur.es/television/directo-television/']],
+ ['/toledo/illescas/', ['https://www.cmmplay.es/live/469/Television','https://www.telemadrid.es/emision-en-directo/']]
+]);
 let geographicCredits=0,osmCredits=0;
 for(const route of routes){
  const h=htmlFor(route);
  const main=h.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]||'';
- const anchors=[...main.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>/g)].map(m=>new URL(m[1]).hostname);
- assert(anchors.every(host=>host==='wa.me'||host==='antenasabaso.com'),route+' enlace de referencia en contenido');
+ const anchors=[...main.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>/g)].map(m=>new URL(m[1]));
+ const players=broadcasterPlayers.get(route)||[];
+ const external=anchors.filter(url=>!['wa.me','antenasabaso.com'].includes(url.hostname)).map(url=>url.href);
+ assert.deepEqual(external.sort(),[...players].sort(),route+' enlaces externos del contenido');
  assert(!/(?:Estimación OSRM|Referencias técnicas|class="tdt-sources")/.test(main),route+' texto de fuente visible');
  const footer=h.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/)?.[1]||'';
  const ext=[...footer.matchAll(/<a\b[^>]*\bhref="(https?:\/\/[^"]+)"[^>]*>/g)].map(m=>new URL(m[1]).hostname).filter(host=>!['wa.me','antenasabaso.com'].includes(host));

@@ -974,3 +974,19 @@ button,input,select,textarea{font-family:inherit}
 .district-directory-link { margin:12px auto; }
 .central-local-page > .district-directory-link { width:min(calc(100% - 32px),1160px); margin-block:24px; }
 .madrid-district-page .central-case article h3 { margin:1.2rem 0 .45rem; }
+
+/* Caso local: satélite en El Astillero. */
+.abaso-sat-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start;gap:clamp(18px,4vw,48px)}
+.abaso-sat-copy h3{margin:0 0 12px;color:var(--navy);font-size:var(--type-subheading)}
+.abaso-sat-copy p{margin:0 0 14px;line-height:1.6}
+.abaso-sat-params{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:18px 0;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.abaso-sat-params>div{min-width:0;padding:10px 12px;background:#fff}
+.abaso-sat-params dt{color:var(--muted);font-size:var(--type-meta)}
+.abaso-sat-params dd{margin:3px 0 0;color:var(--navy);font-weight:750}
+.abaso-sat-photo{margin:0;max-width:290px;justify-self:center}
+.abaso-sat-photo img{display:block;width:100%;height:auto;border-radius:8px}
+.abaso-sat-photo figcaption{margin-top:8px;color:var(--muted);font-size:var(--type-meta);line-height:1.45}
+.abaso-sat-options{margin-top:20px}
+@media(max-width:700px){.abaso-sat-layout{grid-template-columns:minmax(0,1fr)}.abaso-sat-photo{max-width:240px}}
+.abaso-recepcion-steps{padding-left:22px;margin:0 0 16px}
+.abaso-recepcion-steps li{padding-left:4px;margin-bottom:12px;line-height:1.55}
